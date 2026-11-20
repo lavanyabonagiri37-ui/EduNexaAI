@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f7fc">
+  <title>EduNexaAI — AP College Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-icon">E</span><span><b>EduNexaAI</b><small>AP COLLEGE ASSISTANT</small></span></a>
+      <div class="side-label">YOUR WORKSPACE</div>
+      <div class="side-current"><span>✳</span> College discovery</div>
+      <div class="side-label">YOUR CHATS</div>
+      <div id="recentList" class="recent-list"><small>No recent chats yet</small></div>
+      <a class="side-tip history-link" href="history.html">◷ <span>Chat history</span></a>
+      <div class="account-strip"><span id="accountEmail"></span><button id="logoutBtn" type="button">Log out</button></div>
+      <div class="side-label explore-label">EXPLORE WITH</div>
+      <button class="side-tip" data-prompt="Show me all colleges in Vijayawada">⌖ <span>Find by location</span></button>
+      <button class="side-tip" data-prompt="List all B.Tech courses">▤ <span>Browse courses</span></button>
+      <button class="side-tip" data-prompt="Compare Andhra University and VIT-AP University">⇄ <span>Compare colleges</span></button>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Dataset loaded locally<br><small>20 colleges · 1,022 records</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><div class="crumb">STUDENT TOOLS <span>/</span> COLLEGE DISCOVERY</div><h1>College discovery</h1></div>
+        <div class="top-tag"><span class="status-dot"></span> DATASET CONNECTED</div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">YOUR ANDHRA PRADESH COLLEGE GUIDE</p>
+          <h2>Find the course.<br><em>Find your direction.</em></h2>
+          <p>Explore 20 colleges and more than a thousand course records from your supplied dataset. Ask a question in your own words.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="compass">E<span>✦</span></div><i>✳</i></div>
+      </section>
+
+      <section class="quick-stats">
+        <div><strong id="collegeCount">20</strong><span>COLLEGES</span></div>
+        <div><strong id="recordCount">1,022</strong><span>COURSE RECORDS</span></div>
+        <div><strong>AP</strong><span>ANDHRA PRADESH</span></div>
+        <div class="dataset-state"><span class="status-dot"></span><span id="loadState">Loading dataset…</span></div>
+      </section>
+
+      <section class="chat-card">
+        <div class="chat-head">
+          <div class="assistant-avatar">E</div><div><b>Ask EduNexaAI</b><small>Answers are based on your CSV dataset</small></div>
+          <span class="online"><i></i> READY</span>
+        </div>
+        <div id="messages" class="messages" aria-live="polite">
+          <div class="message bot-message"><div class="avatar-small">E</div><div class="bubble"><p>Welcome! I can help you explore the colleges and course records in your dataset.</p><p>Try asking:</p><ul><li>Which colleges offer B.Tech in Vijayawada?</li><li>List M.Tech courses in Andhra Pradesh.</li><li>What courses are listed for Andhra University?</li><li>Compare two colleges.</li></ul><p class="hint">I’ll identify missing or unverified information instead of guessing.</p></div></div>
+        </div>
+        <div class="suggestions">
+          <span>QUICK QUESTIONS</span>
+          <div class="chips" id="chips">
+            <button data-prompt="Show me all colleges in Vijayawada">Colleges in Vijayawada</button>
+            <button data-prompt="List all B.Tech courses">B.Tech courses</button>
+            <button data-prompt="What courses are listed for IIT Tirupati?">IIT Tirupati courses</button>
+          </div>
+        </div>
+        <form id="chatForm" class="composer">
+          <input id="question" placeholder="Ask about colleges, courses, branches or locations…" autocomplete="off" required>
+          <button type="submit">Send <span>↗</span></button>
+        </form>
+        <p class="disclaimer">Dataset-based assistant · Always confirm current admissions and fees with the official college.</p>
+      </section>
+      <footer>EduNexaAI <span>·</span> Built around your 20-college course dataset · Chats saved in this browser</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
