@@ -1,131 +1,49 @@
-# 🎓 EduNexaAI – AP College Assistant
+# 🎓 EduNexaAI – Intelligent Student Guidance Platform
 
-### AI-Powered Student Guidance Chatbot for Andhra Pradesh Colleges
-
-EduNexaAI is a browser-based student assistance chatbot designed to help students explore college and course-related information in Andhra Pradesh.
-
-The chatbot uses a structured college course dataset (CSV) to provide information about admissions, scholarships, internships, placements, and hostel fees.
-
-It aims to make college information easier to access while avoiding unsupported or fabricated answers.
+EduNexaAI is a full-stack bilingual (English & Telugu) Student Guidance Platform featuring a FastAPI + SQLite backend, a 26-intent Scikit-Learn ML classifier (`90.91%` held-out accuracy), multi-source verified college intelligence across 20 institutions (`100` courses), interactive Leaflet campus mapping, side-by-side comparison, scholarship & deadline tracking, and an Administrator Control Center.
 
 ---
 
-## 🌟 Key Features
+## 🛠️ Tech Stack
 
-- **College Information:** Explore available Andhra Pradesh college information.
-- **Course Details:** Find courses and branches available in the supplied dataset.
-- **Admissions:** Access available admission-related information.
-- **Scholarships:** View scholarship details when provided in the dataset.
-- **Internships:** Explore available internship information.
-- **Placements:** Access placement information available in the dataset.
-- **Hostel Fees:** View hostel fee details when available.
-- **Dataset-Based Responses:** Answers are generated using the supplied CSV dataset.
-- **Information Reliability:** The chatbot does not invent missing values.
+- **Backend:** FastAPI, Uvicorn, SQLite (`WAL` mode), Python 3.12
+- **Machine Learning:** Scikit-Learn TF-IDF (`LogisticRegression`), 26 intents, confidence thresholds, and visual charts (`ml/artifacts/charts/`)
+- **Frontend:** Vanilla HTML5, CSS3 (Strawberry Pastel Light/Dark theme), ES6 JavaScript, Leaflet + OpenStreetMap
+- **Data:** SQLite (`data/edunexa.db`), curated multi-source intelligence (`data/verified_20_college_intel.json`), historical records, and Kaggle dataset catalog
 
-## 📚 Five Major Information Domains
+---
 
-| Domain | Information |
-|---|---|
-| Admissions | Admission-related details |
-| Scholarships | Scholarship information |
-| Internships | Internship opportunities |
-| Placements | Placement-related details |
-| Hostel Fees | Hostel fee information |
-
-## 🛠️ Technologies Used
-
-- HTML5 – Webpage structure
-- CSS3 – User interface and styling
-- JavaScript – Chatbot functionality and data processing
-- CSV – College and course dataset
-- Visual Studio Code – Development environment
-- Live Server / Python HTTP Server – Local hosting
-
-## 📂 Project Structure
-
-```text
-CAMPUS-COMPASS-FIVE-DOMAINS-CONNECTED/
-│
-├── index.html
-├── style.css
-├── app.js
-├── README.md
-│
-└── data/
-    └── college_course_dataset.csv
-```
-
-## ⚙️ Installation and Execution
-
-### Step 1: Clone the Repository
+## ⚙️ Running Locally
 
 ```bash
-git clone https://github.com/lavanyabonagiri37-ui/student_chatbot.git
+pip install -r requirements.txt
+uvicorn server:app --host 127.0.0.1 --port 8000
 ```
-
-### Step 2: Open the Project
-
-Open the extracted project folder in Visual Studio Code.
-
-### Step 3: Start a Local Server
-
-Using Python:
-
-```bash
-python -m http.server 8000
-```
-
-Alternatively, use the VS Code Live Server extension.
-
-### Step 4: Open in Browser
 
 Visit:
+- Student Dashboard: `http://127.0.0.1:8000/`
+- Student Login: `http://127.0.0.1:8000/login.html`
+- Admin Control Center: `http://127.0.0.1:8000/admin.html`
+- Health Check: `http://127.0.0.1:8000/api/health`
 
-```text
-http://localhost:8000
-```
-
-**Important:** Do not open `index.html` directly using `file://`. A local HTTP server is required for CSV fetching to work correctly.
-
-## 📊 Dataset Information
-
-The chatbot uses the supplied file:
-
-`data/college_course_dataset.csv`
-
-The dataset contains college and course-related information used by the chatbot.
-
-The availability of information depends on the records present in the dataset.
-
-## 🔒 Data Reliability and Limitations
-
-- The chatbot reports information available in the supplied CSV dataset.
-- Some fee, scholarship, placement, internship, hostel-fee and intake fields may be empty.
-- Missing information is not fabricated.
-- College information and verification notes should be checked against official college websites.
-- The supplied dataset should be updated periodically to maintain accuracy.
-
-## 🚀 Future Enhancements
-
-- Integration with official college websites.
-- Automatic updates of admission information.
-- Expansion of the Andhra Pradesh college database.
-- Improved natural language understanding.
-- Student registration and login.
-- Database integration.
-- AI-powered conversational responses.
-
-## 🎯 Project Objective
-
-To develop an accessible and reliable student guidance platform that simplifies the process of exploring Andhra Pradesh colleges, courses and essential student-related information.
-
-## 👩‍💻 Developer
-
-**Project:** EduNexaAI – AP College Assistant
-
-**GitHub Repository:**  
-https://github.com/lavanyabonagiri37-ui/student_chatbot
+Copy `.env.example` to `.env` if overriding `EDUNEXA_ADMIN_EMAIL`, `EDUNEXA_ADMIN_PASSWORD`, `EDUNEXA_TOKEN_SECRET`, or optional API keys (`GEMINI_API_KEY`, `KAGGLE_USERNAME`, `KAGGLE_KEY`).
 
 ---
 
-*EduNexaAI – Making College Information Easier for Every Student.*
+## ☁️ Deploying on Render (Single Web Service)
+
+Repository: `https://github.com/lavanyabonagiri37-ui/EduNexaAI` (`main` branch, root directory contains `server.py`, `requirements.txt`, and `render.yaml`)
+
+- **Build Command:** `pip install -r requirements.txt`
+- **Start Command:** `uvicorn server:app --host 0.0.0.0 --port $PORT`
+- **Health Check Path:** `/api/health`
+- **Environment Variables:**
+  - `PYTHON_VERSION=3.12.8`
+  - `EDUNEXA_PERSIST_DIR=/var/data` (binds runtime SQLite database, `.token_secret`, and `uploads/logos/` to the mounted disk)
+  - `EDUNEXA_TOKEN_SECRET` (auto-generated secret)
+  - `EDUNEXA_ADMIN_EMAIL` / `EDUNEXA_ADMIN_PASSWORD` (set in Render Dashboard)
+  - `GEMINI_API_KEY` (optional)
+
+### Database Persistence Note (SQLite vs Render Disk / PostgreSQL)
+- On first startup with `EDUNEXA_PERSIST_DIR=/var/data`, `db.py` automatically seeds `/var/data/data/edunexa.db` from the repository's `data/edunexa.db` so all 20 colleges, 100 courses, historical records, and live intelligence load immediately while persisting new student registrations, chats, feedback, uploaded logos, and admin edits across deploys.
+- **Important:** Render Free Web Services use ephemeral storage (changes reset on spin-down/redeploy) and do not support Persistent Disks. A paid Render plan with a Persistent Disk (`render.yaml` uses `plan: starter` with `1 GB` disk at `/var/data`) — or migrating to PostgreSQL if scaling across multiple instances — is required for durable persistence in production.
