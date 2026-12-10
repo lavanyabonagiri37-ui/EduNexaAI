@@ -5,3 +5,9 @@ node_modules/
 .vscode/
 .DS_Store
 Thumbs.db
+__pycache__/
+*.pyc
+ml/artifacts/.mplconfig/
+data/feedback_store.json
+data/query_logs.json
+data/.token_secret

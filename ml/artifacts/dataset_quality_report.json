@@ -1,0 +1,154 @@
+{
+  "dataset_version": "3.0.0",
+  "generated_at": "2026-12-09T04:05:49.218962+00:00",
+  "total_unique_samples": 1336,
+  "num_intents": 26,
+  "min_class_count": 40,
+  "max_class_count": 70,
+  "imbalance_ratio": 1.75,
+  "exact_or_normalized_duplicates": 0,
+  "cross_label_conflicts": 0,
+  "origin_breakdown": {
+    "original_manual": 726,
+    "curated_template": 413,
+    "curated_telugu": 107,
+    "curated_typo_tenglish": 90
+  },
+  "language_breakdown": {
+    "en": 1037,
+    "te": 209,
+    "mixed": 90
+  },
+  "per_intent_stats": {
+    "college_discovery": {
+      "count": 70,
+      "unique_groups": 27,
+      "telugu_count": 9
+    },
+    "btech_mtech_courses": {
+      "count": 67,
+      "unique_groups": 26,
+      "telugu_count": 9
+    },
+    "degree_courses": {
+      "count": 68,
+      "unique_groups": 26,
+      "telugu_count": 9
+    },
+    "college_fees": {
+      "count": 64,
+      "unique_groups": 24,
+      "telugu_count": 8
+    },
+    "hostel_fees": {
+      "count": 47,
+      "unique_groups": 18,
+      "telugu_count": 6
+    },
+    "hostel_availability": {
+      "count": 49,
+      "unique_groups": 19,
+      "telugu_count": 8
+    },
+    "admissions": {
+      "count": 56,
+      "unique_groups": 22,
+      "telugu_count": 8
+    },
+    "eligibility": {
+      "count": 51,
+      "unique_groups": 22,
+      "telugu_count": 8
+    },
+    "placements": {
+      "count": 53,
+      "unique_groups": 21,
+      "telugu_count": 8
+    },
+    "recruiting_companies": {
+      "count": 40,
+      "unique_groups": 15,
+      "telugu_count": 6
+    },
+    "internships": {
+      "count": 49,
+      "unique_groups": 20,
+      "telugu_count": 8
+    },
+    "scholarships": {
+      "count": 53,
+      "unique_groups": 23,
+      "telugu_count": 8
+    },
+    "college_locations": {
+      "count": 48,
+      "unique_groups": 20,
+      "telugu_count": 8
+    },
+    "nearby_colleges": {
+      "count": 45,
+      "unique_groups": 19,
+      "telugu_count": 8
+    },
+    "college_comparisons": {
+      "count": 45,
+      "unique_groups": 19,
+      "telugu_count": 8
+    },
+    "career_guidance": {
+      "count": 50,
+      "unique_groups": 21,
+      "telugu_count": 8
+    },
+    "entrance_examinations": {
+      "count": 44,
+      "unique_groups": 18,
+      "telugu_count": 8
+    },
+    "admission_deadlines": {
+      "count": 44,
+      "unique_groups": 18,
+      "telugu_count": 8
+    },
+    "general_student_questions": {
+      "count": 48,
+      "unique_groups": 20,
+      "telugu_count": 8
+    },
+    "greetings_small_talk": {
+      "count": 55,
+      "unique_groups": 23,
+      "telugu_count": 10
+    },
+    "follow_up_questions": {
+      "count": 56,
+      "unique_groups": 24,
+      "telugu_count": 9
+    },
+    "historical_fees_placements": {
+      "count": 51,
+      "unique_groups": 22,
+      "telugu_count": 7
+    },
+    "nirf_rankings": {
+      "count": 46,
+      "unique_groups": 19,
+      "telugu_count": 8
+    },
+    "faculty_infrastructure": {
+      "count": 44,
+      "unique_groups": 18,
+      "telugu_count": 8
+    },
+    "cutoffs_allotment": {
+      "count": 47,
+      "unique_groups": 19,
+      "telugu_count": 8
+    },
+    "fee_waiver_remission": {
+      "count": 46,
+      "unique_groups": 19,
+      "telugu_count": 8
+    }
+  }
+}

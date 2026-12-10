@@ -1,3 +1,59 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f7fc"><title>Sign in — EduNexaAI</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="login.css"></head>
-<body><main class="login-shell"><section class="login-card"><a class="brand" href="index.html"><span class="brand-icon">E</span><span><b>EduNexaAI</b><small>STUDENT LEARNING ASSISTANT</small></span></a><p class="eyebrow">WELCOME BACK</p><h1>Continue your learning journey.</h1><p class="sub">Sign in to access college discovery, study support, recent chats and history.</p><div class="tabs"><button id="signInTab" class="active" type="button">Sign in</button><button id="registerTab" type="button">Create account</button></div><form id="authForm"><label for="email">Email address</label><input id="email" type="email" placeholder="you@example.com" autocomplete="email" required><label for="password">Password</label><input id="password" type="password" placeholder="Enter password" autocomplete="current-password" minlength="6" required><button class="submit" type="submit" id="submitBtn">Sign in <span>↗</span></button><p id="authMessage" class="message" role="status"></p></form><p class="fine-print">This version stores account details and chat history in this browser only. It is a local demo, not secure server-based authentication.</p></section></main><script src="login.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>Sign in — EduNexaAI</title>
+  <script>
+    (function(){try{var t=localStorage.getItem('campusCompassTheme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='dark';document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="login-shell">
+    <section class="login-card">
+      <div class="card-top-bar">
+        <a class="brand" href="index.html">
+          <span class="brand-icon">E</span>
+          <span><b>EduNexaAI</b><small>INTELLIGENT UNIVERSITY COMPANION</small></span>
+        </a>
+        <button class="theme-pill" type="button" data-theme-toggle aria-label="Toggle theme">
+          <span data-theme-icon>🌙</span>
+          <span data-theme-label>Dark Mode</span>
+        </button>
+      </div>
+
+      <p class="eyebrow">WELCOME TO EDUNEXAAI</p>
+      <h1>Your intelligent university companion.</h1>
+      <p class="sub">Sign in to access AI student guidance, verified college profiles, interactive maps, smart comparisons, and chat history.</p>
+
+      <div class="tabs">
+        <button id="signInTab" class="active" type="button">Sign in</button>
+        <button id="registerTab" type="button">Create account</button>
+      </div>
+
+      <form id="authForm">
+        <label for="email">Email address</label>
+        <input id="email" type="email" placeholder="student@example.com" autocomplete="email" required>
+
+        <label for="password">Password</label>
+        <div class="password-wrap">
+          <input id="password" type="password" placeholder="Enter password (min 6 characters)" autocomplete="current-password" minlength="6" required>
+          <button id="togglePwdBtn" class="pwd-toggle" type="button" aria-label="Show password">Show</button>
+        </div>
+
+        <button class="submit" type="submit" id="submitBtn">Sign in <span>↗</span></button>
+        <p id="authMessage" class="message" role="status"></p>
+      </form>
+
+      <p class="fine-print">This browser-based session stores your account credentials (PBKDF2 hashed), favourites, theme, and chat history locally on this device.</p>
+    </section>
+  </main>
+  <script src="theme.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

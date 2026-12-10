@@ -1,0 +1,108 @@
+{
+  "dataset_version": "2.0.0",
+  "dataset_total_samples": 726,
+  "intent_count": 24,
+  "min_class_count": 24,
+  "max_class_count": 38,
+  "telugu_script_samples": 102,
+  "class_counts": {
+    "college_discovery": 38,
+    "btech_mtech_courses": 37,
+    "degree_courses": 35,
+    "college_fees": 35,
+    "hostel_fees": 32,
+    "admissions": 32,
+    "eligibility": 31,
+    "placements": 32,
+    "internships": 29,
+    "scholarships": 31,
+    "college_locations": 32,
+    "nearby_colleges": 29,
+    "college_comparisons": 29,
+    "career_guidance": 28,
+    "entrance_examinations": 28,
+    "admission_deadlines": 28,
+    "general_student_questions": 32,
+    "greetings_small_talk": 32,
+    "follow_up_questions": 29,
+    "historical_fees_placements": 29,
+    "nirf_rankings": 26,
+    "faculty_infrastructure": 24,
+    "cutoffs_allotment": 24,
+    "fee_waiver_remission": 24
+  },
+  "exact_duplicate_count": 0,
+  "normalized_duplicate_count": 0,
+  "cross_label_conflicts": {},
+  "baseline_accuracy": 0.7123,
+  "baseline_macro_f1": 0.7172,
+  "baseline_cv_f1": {
+    "mean": 0.6914,
+    "std": 0.0345
+  },
+  "lowest_f1_classes": [
+    [
+      "cutoffs_allotment",
+      0.4,
+      5
+    ],
+    [
+      "college_discovery",
+      0.5,
+      8
+    ],
+    [
+      "follow_up_questions",
+      0.5455,
+      6
+    ],
+    [
+      "college_fees",
+      0.5556,
+      7
+    ],
+    [
+      "hostel_fees",
+      0.6,
+      6
+    ],
+    [
+      "placements",
+      0.6154,
+      6
+    ],
+    [
+      "historical_fees_placements",
+      0.6667,
+      6
+    ],
+    [
+      "nearby_colleges",
+      0.6667,
+      6
+    ],
+    [
+      "admissions",
+      0.7143,
+      6
+    ],
+    [
+      "college_locations",
+      0.7143,
+      6
+    ]
+  ],
+  "report_keys": [
+    "model_version",
+    "trained_at",
+    "status",
+    "dataset",
+    "split",
+    "held_out_metrics",
+    "cross_validation_5fold_macro_f1",
+    "baseline_comparison",
+    "transformer_evaluation",
+    "per_class_metrics",
+    "misclassified_test_examples"
+  ]
+}

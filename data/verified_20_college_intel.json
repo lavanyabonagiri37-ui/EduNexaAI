@@ -1,0 +1,1654 @@
+{
+  "DEG001": {
+    "college_name": "Andhra Loyola College",
+    "official_website": "https://www.andhraloyolacollege.ac.in/",
+    "admission_url": "https://www.andhraloyolacollege.ac.in/admisionnew.php",
+    "nirf_rank": "NIRF College Band 101-200 · NAAC A++",
+    "fees": {
+      "academic_year": "2025-26",
+      "source_title": "Andhra Loyola College Fee & APHERMC Norms",
+      "source_url": "https://www.andhraloyolacollege.ac.in/admisionnew.php",
+      "verification_status": "Officially Published",
+      "summary": "Aided UG (BA/B.Sc): ₹10,000–₹15,000/yr; Self-Financed UG (B.Sc CS/AI/DS, B.Com CA, BBA, BCA): ₹25,000–₹50,000+/yr; PG MBA: ₹64,000–₹70,000/yr; MCA: ₹60,000–₹1,10,000/yr.",
+      "course_fee_slabs": [
+        {"course": "B.A. / Traditional B.Sc (Aided, 3 Yrs)", "annual": "₹10,000 – ₹15,000 / year", "total": "₹30,000 – ₹45,000 (3 yrs)"},
+        {"course": "B.Com (General / Computers, 3 Yrs)", "annual": "₹18,000 – ₹35,000 / year", "total": "₹54,000 – ₹1,05,000 (3 yrs)"},
+        {"course": "B.Sc Self-Financed (CS / AI / Data Science, 3 Yrs)", "annual": "₹25,000 – ₹50,000 / year", "total": "₹75,000 – ₹1,50,000 (3 yrs)"},
+        {"course": "BBA / BCA / BMS (Self-Financed, 3 Yrs)", "annual": "₹28,000 – ₹50,000+ / year", "total": "₹84,000 – ₹1,50,000+ (3 yrs)"},
+        {"course": "MBA (PG, AP ICET, 2 Yrs)", "annual": "₹64,000 – ₹70,000 / year", "total": "₹1,28,000 – ₹1,40,000 (2 yrs)"},
+        {"course": "MCA (PG, AP ICET, 2 Yrs)", "annual": "₹60,000 – ₹1,10,000 / year", "total": "₹1,20,000 – ₹2,20,000 (2 yrs)"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "₹25,000–₹50,000/yr (SF) | ₹10,000–₹15,000/yr (Aided)",
+        "B.Com": "₹18,000–₹35,000/yr",
+        "BBA": "₹28,000–₹50,000/yr",
+        "BCA": "₹30,000–₹50,000/yr",
+        "B.A.": "₹10,000–₹15,000/yr (Aided)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "Andhra Loyola College Admissions & Hostel Notice",
+      "source_url": "https://www.andhraloyolacollege.ac.in/admisionnew.php",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "Separate On-Campus Hostels for Boys & Girls (98-acre campus)",
+      "hostel_fee": "Separate mess & lodging billed annually per room block (~₹40,000–₹58,000/yr indicative; confirm exact current tariff on admission office)",
+      "mess_details": "Hygienic on-campus residential mess serving both Boys and Girls blocks",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Separate On-Campus Hostels for Boys & Girls on 98-acre campus with ventilated rooms and residential mess. Hostel fees are billed separately from tuition. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026",
+      "source_title": "ALC Student Support — CSP / STI / Semester-Long Internship",
+      "source_url": "https://www.andhraloyolacollege.ac.in/student-support.php?title=csp-mentoringstisemester-long-internship",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["TCS", "Infosys", "ITC", "Local Biotech & Financial Enterprises"],
+      "duration": "Short-Term Internship (STI) & Mandatory 6th-Semester Long Internship (SLI) + CSP",
+      "stipend": "Varies by industry host / Unpaid academic credit for mandatory CSP",
+      "eligibility": "UG/PG students per AP State Higher Education CBCS internship mandate",
+      "summary": "Mandatory Community Service Project (CSP), Short-Term Internships (STI), and Semester-Long Internships (SLI) coordinated across Science, Commerce, and Computer departments via the Placement Cell."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "Andhra Loyola College Placement Cell & NIRF Record",
+      "source_url": "https://www.andhraloyolacollege.ac.in/",
+      "verification_status": "Officially Published",
+      "highest_package": "₹5.0+ LPA (PG/Specialized Tech)",
+      "average_package": "₹3.50 LPA – ₹3.80 LPA",
+      "median_package": "₹3.30 – ₹3.60 LPA (UG) | ₹3.80 – ₹5.00 LPA (PG)",
+      "students_placed": "Reported via annual NIRF & Placement drives",
+      "placement_percentage": "Strong UG/PG placement & higher-studies conversion",
+      "top_recruiters": ["TCS", "Infosys", "Wipro", "Cognizant", "HCL", "Tech Mahindra", "ICICI Bank", "Axis Bank", "ITC", "CCL Products", "Modern Foods"],
+      "avg_lpa_num": "3.45",
+      "summary": "UG median package ₹3.30–₹3.60 LPA; PG (MBA/MCA) median ₹3.80–₹5.00+ LPA. Top recruiters: TCS, Infosys, Wipro, Cognizant, HCL, Tech Mahindra, ICICI Bank, Axis Bank, ITC, CCL Products."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "Andhra Loyola College Admissions & APSCHE OAMDC",
+      "source_url": "https://www.andhraloyolacollege.ac.in/admisionnew.php",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["AP OAMDC (10+2 Merit)", "AP ICET (MBA/MCA)"],
+      "eligibility": "UG: Pass in 10+2 (Intermediate) from recognized board. PG MBA/MCA: Graduation (50% min) + AP ICET.",
+      "summary": "UG admission strictly via APSCHE OAMDC 10+2 merit web counseling (plus Christian minority quota); MBA/MCA admissions via AP ICET counseling.",
+      "course_seats": {"B.Sc": "Merit via OAMDC", "B.Com": "Merit via OAMDC", "BBA": "240 seats", "BCA": "120 seats", "B.A.": "Merit via OAMDC"}
+    },
+    "scholarships": {
+      "academic_year": "2025-26",
+      "source_title": "AP Jnanabhumi & National Scholarship Portal",
+      "source_url": "https://jnanabhumi.ap.gov.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["Jagananna Vidya Deevena (Full Tuition Fee Reimbursement)", "Jagananna Vasathi Deevena (Hostel & Mess Assistance)", "National Scholarship Portal (NSP) Minority & Central Merit Scholarships", "ALC Jesuit Institutional Financial Aid"],
+      "summary": "Eligible AP students receive Jagananna Vidya Deevena tuition reimbursement and Vasathi Deevena hostel support via Jnanabhumi, alongside NSP Minority Scholarships and institutional need-based aid."
+    }
+  },
+  "DEG002": {
+    "college_name": "KBN College",
+    "official_website": "https://www.kbncollege.ac.in/",
+    "admission_url": "https://www.kbncollege.ac.in/admissions",
+    "nirf_rank": "NIRF Participating · NAAC A++",
+    "fees": {
+      "academic_year": "2025-26",
+      "source_title": "KBN College Official Portal & APHERMC / NIRF Fee Record",
+      "source_url": "https://www.kbncollege.ac.in/attachments/nirf/NIRF%20OVERALL%20DATA%2024-25.pdf",
+      "verification_status": "Officially Published",
+      "summary": "B.A.: ~₹7,000/yr (₹21,000 total); B.Com (General/Computers/Taxation): ~₹8,000–₹9,000/yr (₹23,000–₹26,500 total); B.Sc (CS/Data Science/AI): ~₹10,000–₹30,000/yr (₹29,400–₹90,000 total); BCA: ~₹20,000–₹24,000/yr (₹59,000–₹72,000 total); BBA (General/Analytics): ~₹10,000–₹35,000/yr (₹29,400–₹1,08,000 total).",
+      "course_fee_slabs": [
+        {"course": "B.A. (History / Political Science, 3 Yrs)", "annual": "~₹7,000 / year", "total": "~₹21,000 (3 yrs)"},
+        {"course": "B.Com (General / Computers / Logistics, 3 Yrs)", "annual": "~₹8,000 – ₹9,000 / year", "total": "₹23,000 – ₹26,500 (3 yrs)"},
+        {"course": "B.Sc (MPC / CS / Data Science / AI, 3 Yrs)", "annual": "~₹10,000 – ₹30,000 / year", "total": "₹29,400 – ₹90,000+ (3 yrs)"},
+        {"course": "BCA (Computer Applications, 3 Yrs)", "annual": "~₹20,000 – ₹24,000 / year", "total": "₹59,000 – ₹72,000 (3 yrs)"},
+        {"course": "BBA (General / Business Analytics, 3 Yrs)", "annual": "~₹10,000 – ₹35,000 / year", "total": "₹29,400 – ₹1,08,000 (3 yrs)"},
+        {"course": "MBA / M.Com / M.Sc (PG, 2 Yrs)", "annual": "APHERMC Convenor / Mgmt Slabs", "total": "Verify latest APICET/PGCET order on kbncollege.ac.in"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "₹10,000–₹30,000/yr (₹29,400–₹90,000 total)",
+        "B.Com": "₹8,000–₹9,000/yr (₹23,000–₹26,500 total)",
+        "BBA": "₹10,000–₹35,000/yr (₹29,400–₹1,08,000 total)",
+        "BCA": "₹20,000–₹24,000/yr (₹59,000–₹72,000 total)",
+        "B.A.": "~₹7,000/yr (~₹21,000 total)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026",
+      "source_title": "KBN College Girls Hostel Official Page",
+      "source_url": "https://www.kbncollege.ac.in/girlshostel",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "Dedicated Girls Hostel (Boys accommodation via affiliated/local networks)",
+      "hostel_fee": "Approx. ₹40,000 – ₹60,000 / year (indicative lodging + mess depending on room sharing)",
+      "mess_details": "On-campus hygienic girls hostel mess; Wi-Fi & study hours supervised",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "KBN College operates a dedicated, secure Girls Hostel with ventilated rooms and mess (~₹40,000–₹60,000/yr typical Vijayawada tariff). Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026",
+      "source_title": "KBN College Official Internship Cell & NITI Aayog AIM Program",
+      "source_url": "https://www.kbncollege.ac.in/internship",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["NITI Aayog (AIM Community Innovator)", "APSSDC", "Magic Bus India Foundation", "Pentagon Space"],
+      "duration": "Mandatory Final-Year / Semester Corporate Internship & Pre-Placement Training",
+      "stipend": "Stipend varies by partner (APSSDC / corporate); Not uniformly disclosed online",
+      "eligibility": "Final & Pre-final year UG/PG students across CS, Commerce & Management",
+      "summary": "KBN College hosts the NITI Aayog AIM Community Innovator Fellowship and collaborates with APSSDC, Magic Bus India Foundation, and Pentagon Space for structured internships and final-year industry projects."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "KBN College Recruiters & NIRF Overall 2024-25 Report",
+      "source_url": "https://www.kbncollege.ac.in/recruiter",
+      "verification_status": "Officially Verified",
+      "highest_package": "₹8.00 LPA (Recent Drive Offer) – up to ₹10.00 LPA",
+      "average_package": "₹2.50 LPA – ₹3.50 LPA",
+      "median_package": "₹3.80 LPA (NIRF Verified)",
+      "students_placed": "100+ offers annually across campus drives",
+      "placement_percentage": "50% – 88% (varies by stream)",
+      "top_recruiters": ["TCS", "Infosys", "Wipro", "Cognizant", "Accenture", "Tech Mahindra", "Google", "Dell", "Asian Paints", "Intellipaat", "HDFC Bank", "Axis Bank", "SBI", "LIC", "Apollo", "Angel Broking"],
+      "avg_lpa_num": "3.80",
+      "hi_lpa_num": "8.00",
+      "summary": "NIRF verified median ₹3.80 LPA; typical campus average ₹2.50–₹3.50 LPA; highest recent tech offers ₹8.00–₹10.00 LPA (Intellipaat 8 LPA). Key recruiters: TCS, Infosys, Wipro, Cognizant, Accenture, Dell, HDFC Bank, Axis Bank."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "KBN College Admissions & APSCHE OAMDC",
+      "source_url": "https://www.kbncollege.ac.in/",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["AP OAMDC (10+2 Merit)", "AP ICET (MBA/MCA)", "AP PGCET (M.Sc/M.Com)"],
+      "eligibility": "UG: Pass in 10+2 (Intermediate) from BIEAP/CBSE/ICSE. PG: Graduation + AP ICET / AP PGCET.",
+      "summary": "UG admission via APSCHE OAMDC centralized 10+2 merit allotment (Convenor + Management quotas); PG MBA/M.Sc admissions via AP ICET / AP PGCET.",
+      "course_seats": {"B.Sc": "OAMDC & Mgmt Quota", "B.Com": "OAMDC & Mgmt Quota", "BBA": "OAMDC & Mgmt Quota", "BCA": "OAMDC & Mgmt Quota", "B.A.": "OAMDC Merit"}
+    },
+    "scholarships": {
+      "academic_year": "2025-26",
+      "source_title": "AP Jnanabhumi & KBN Fee Reimbursement Schemes",
+      "source_url": "https://jnanabhumi.ap.gov.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["Jagananna Vidya Deevena (RTF Tuition Reimbursement)", "Jagananna Vasathi Deevena (MTF Boarding Allowance)", "National Scholarship Portal (NSP) Post-Matric Schemes"],
+      "summary": "Eligible students receive AP Jagananna Vidya Deevena (full tuition reimbursement under Convenor quota), Vasathi Deevena hostel allowance, and NSP Post-Matric scholarships."
+    }
+  },
+  "DEG003": {
+    "college_name": "Maris Stella College",
+    "official_website": "https://www.marisstella.ac.in/",
+    "admission_url": "https://www.marisstella.ac.in/fee-structure-2/",
+    "nirf_rank": "NAAC Re-Accredited Autonomous Women's College",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "Maris Stella College Official Fee Structure",
+      "source_url": "https://www.marisstella.ac.in/fee-structure-2/",
+      "verification_status": "Officially Verified",
+      "summary": "Fees differ between Aided & Self-Financed seats: B.A. & B.Com (Aided): ₹25,000/yr; B.Sc (Aided): ₹27,000/yr; B.A. (SF): ₹25,000/yr; B.Com & B.Sc Sciences (SF): ₹37,000/yr; B.Sc Agriculture & Rural Dev (SF): ₹45,000/yr; MBA (PG): ₹35,000/yr (₹70,000 total).",
+      "course_fee_slabs": [
+        {"course": "B.A. & B.Com (Aided, 3 Yrs)", "annual": "₹25,000 / year", "total": "₹75,000 (3 yrs)"},
+        {"course": "B.Sc (Aided, 3 Yrs)", "annual": "₹27,000 / year", "total": "₹81,000 (3 yrs)"},
+        {"course": "B.A. (Self-Financed, 3 Yrs)", "annual": "₹25,000 / year", "total": "₹75,000 (3 yrs)"},
+        {"course": "B.Com (Self-Financed, 3 Yrs)", "annual": "₹37,000 / year", "total": "₹1,11,000 (3 yrs)"},
+        {"course": "B.Sc Sciences / CS (Self-Financed, 3 Yrs)", "annual": "₹37,000 / year", "total": "₹1,11,000 (3 yrs)"},
+        {"course": "B.Sc Agriculture & Rural Dev (SF, 3 Yrs)", "annual": "₹45,000 / year", "total": "₹1,35,000 (3 yrs)"},
+        {"course": "MBA (PG, AP ICET, 2 Yrs)", "annual": "₹35,000 / year", "total": "₹70,000 total (2 yrs)"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "₹27,000/yr (Aided) | ₹37,000/yr (SF)",
+        "B.Com": "₹25,000/yr (Aided) | ₹37,000/yr (SF)",
+        "BBA": "₹37,000/yr (SF)",
+        "BCA": "₹37,000/yr (SF)",
+        "B.A.": "₹25,000/yr"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "Maris Stella College Campus Hostel Page",
+      "source_url": "https://www.marisstella.ac.in/",
+      "verification_status": "Officially Published",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Women's Hostel managed by faculty wardens",
+      "hostel_fee": "Approx. ₹40,000 – ₹60,000 / year (room & mess; varies by room type)",
+      "mess_details": "On-campus hostel mess, reading spaces, gym, and strict anti-ragging supervision",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "On-campus residential Girls Hostel managed by faculty wardens with mess, reading halls, and gymnasium (~₹40,000–₹60,000/yr typical range). Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026",
+      "source_title": "Maris Stella Training & Placement Cell",
+      "source_url": "https://www.marisstella.ac.in/training-placement-committee/",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["Regional IT, Media, Finance & Banking Firms near Benz Circle"],
+      "duration": "Mandatory 4-6 week / Semester Internship for BCA, B.Com (CA), B.Sc & MBA",
+      "stipend": "Varies by organization / Not uniformly disclosed",
+      "eligibility": "UG/PG female students per Krishna University CBCS schedule",
+      "summary": "Structured field projects and summer corporate internships coordinated via Maris Stella Training & Placement Cell across IT, Banking, Media, and MBA specializations."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "Maris Stella T&P Cell & NIRF Data",
+      "source_url": "https://www.marisstella.ac.in/training-placement-committee/",
+      "verification_status": "Officially Published",
+      "highest_package": "Not Disclosed",
+      "average_package": "₹2.50 LPA – ₹3.00 LPA",
+      "median_package": "₹2.28 LPA – ₹3.00 LPA (NIRF UG)",
+      "students_placed": "Pre-placement training & campus drives across IT/BFSI",
+      "placement_percentage": "Not Disclosed (many opt for PG/higher study)",
+      "top_recruiters": ["Infosys", "Wipro", "TCS", "ICICI Bank", "HDFC Bank", "Karvy"],
+      "avg_lpa_num": "2.60",
+      "summary": "NIRF UG median ~₹2.28–₹3.00 LPA. Pre-placement aptitude & mock interview workshops start from 2nd year. Top recruiters: Infosys, Wipro, TCS, ICICI Bank, HDFC Bank, Karvy."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "Maris Stella College OAMDC Admission Norms",
+      "source_url": "https://www.marisstella.ac.in/",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["AP OAMDC (10+2 Merit)", "AP ICET (MBA)"],
+      "eligibility": "UG: Pass in 10+2 (Intermediate) from BIEAP/CBSE/ICSE. MBA: Graduation + AP ICET.",
+      "summary": "Catholic minority women's autonomous college; UG seats allotted purely on 10+2 merit via APSCHE OAMDC; MBA seats via AP ICET.",
+      "course_seats": {"B.Sc": "OAMDC Merit", "B.Com": "OAMDC Merit", "BBA": "60 seats", "BCA": "OAMDC Merit", "B.A.": "OAMDC Merit"}
+    },
+    "scholarships": {
+      "academic_year": "2025-26",
+      "source_title": "AP Jnanabhumi & NSP Women's Scholarships",
+      "source_url": "https://jnanabhumi.ap.gov.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["Jagananna Vidya Deevena (Tuition Fee Reimbursement)", "Jagananna Vasathi Deevena (Hostel Support)", "NSP Minority & Pragati/Girl-Child Scholarships"],
+      "summary": "Eligible students receive AP Vidya Deevena tuition reimbursement, Vasathi Deevena hostel assistance, and Central NSP Minority/Merit scholarships."
+    }
+  },
+  "DEG004": {
+    "college_name": "Parvathaneni Brahmayya Siddhartha College of Arts & Science",
+    "official_website": "https://www.pbsiddhartha.ac.in/",
+    "admission_url": "https://www.pbsiddhartha.ac.in/",
+    "nirf_rank": "NAAC A+ Autonomous Institution · Established 1975",
+    "fees": {
+      "academic_year": "2025-26",
+      "source_title": "PB Siddhartha College Fee & Course Overview",
+      "source_url": "https://www.pbsiddhartha.ac.in/",
+      "verification_status": "Secondary Source",
+      "summary": "B.Com: ₹15,000–₹25,000/yr (₹45,000–₹75,000 total); B.Sc (CS/AI&ML/DS): ₹29,000–₹45,000/yr (₹85,200–₹1,30,000 total); BCA: ₹40,000/yr (₹1,20,000 total); BBA (General/Analytics): ₹40,000–₹55,500/yr (₹1,20,000–₹1,66,500 total); M.Sc/MBA: ₹30,000–₹66,000/yr (₹63,400–₹1,32,000 total); MCA: ₹24,000–₹30,000/yr.",
+      "course_fee_slabs": [
+        {"course": "B.Com (General / Computers / Tax, 3 Yrs)", "annual": "₹15,000 – ₹25,000 / year", "total": "₹45,000 – ₹75,000 (3 yrs)"},
+        {"course": "B.Sc (Regular / CS / AI & ML / Data Science, 3 Yrs)", "annual": "₹29,000 – ₹45,000 / year", "total": "₹85,200 – ₹1,30,000 (3 yrs)"},
+        {"course": "BCA (Computer Applications, 3 Yrs)", "annual": "₹40,000 / year", "total": "₹1,20,000 (3 yrs)"},
+        {"course": "BBA / BBA Honours (Business Analytics, 3 Yrs)", "annual": "₹40,000 – ₹55,500 / year", "total": "₹1,20,000 – ₹1,66,500 (3 yrs)"},
+        {"course": "M.Sc / M.A. / MBA (PG, 2 Yrs)", "annual": "₹30,000 – ₹66,000 / year", "total": "₹63,400 – ₹1,32,000 (2 yrs)"},
+        {"course": "MCA (PG, AP ICET, 2 Yrs)", "annual": "₹24,000 – ₹30,000 / year", "total": "₹48,000 – ₹60,000+ (2 yrs)"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "₹29,000–₹45,000/yr (₹85,200–₹1,30,000 total)",
+        "B.Com": "₹15,000–₹25,000/yr (₹45,000–₹75,000 total)",
+        "BBA": "₹40,000–₹55,500/yr (₹1,20,000–₹1,66,500 total)",
+        "BCA": "₹40,000/yr (₹1,20,000 total)",
+        "B.A.": "₹15,000–₹22,000/yr"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026",
+      "source_title": "PB Siddhartha Hostel & Siddhartha Academy Housing Info",
+      "source_url": "https://www.pbsiddhartha.ac.in/",
+      "verification_status": "Officially Published",
+      "facility_exists": true,
+      "hostel_type": "Siddhartha Academy Hostel allotments (Girls) + Moghalrajpuram student PGs",
+      "hostel_fee": "Siddhartha Academy Hostels: ₹80,000 – ₹1,20,000/yr (2/3/4 seater + mess); Nearby private PGs: ₹36,000 – ₹48,000/yr",
+      "mess_details": "Lodging & dining included in institutional blocks; private hostels nearby also common",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Siddhartha Academy provides hostel allotments (~₹80,000–₹1,20,000/yr incl. mess) while many Moghalrajpuram students use nearby shared PGs (₹3,000–₹4,000/month). Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026",
+      "source_title": "PB Siddhartha Placement & Training Cell",
+      "source_url": "https://www.pbsiddhartha.ac.in/Placementspbs.html",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Vijayawada & Hyderabad Corporate/IT Hubs", "Regional BFSI Partners"],
+      "duration": "Mandatory Final-Year Summer / Semester Internship (BCA, BBA, MCA, B.Sc)",
+      "stipend": "Varies by company / Not disclosed on main site",
+      "eligibility": "UG/PG students pursuing vocational, CS, Management & Science streams",
+      "summary": "Practical industry internships and capstone projects integrated across final-year BCA, BBA, MCA, and B.Sc programs in Vijayawada and Hyderabad firms."
+    },
+    "placements": {
+      "academic_year": "2026",
+      "source_title": "PB Siddhartha Placements Page",
+      "source_url": "https://www.pbsiddhartha.ac.in/Placementspbs.html",
+      "verification_status": "Officially Published",
+      "highest_package": "₹7.50 LPA (Published Highlight)",
+      "average_package": "₹2.50 LPA – ₹3.50 LPA",
+      "median_package": "₹2.40 LPA – ₹2.75 LPA",
+      "students_placed": "1,500+ total operational UG/PG capacity with active drives",
+      "placement_percentage": "Not Disclosed (significant share pursue higher education)",
+      "top_recruiters": ["TCS", "Infosys", "HCL", "Cognizant", "Accenture", "Capgemini", "Tech Mahindra", "Virtusa", "Microsoft", "Honeywell", "Deloitte", "Genpact", "HDFC Bank", "ICICI Prudential", "Capital IQ", "Karvy", "DMart"],
+      "avg_lpa_num": "2.75",
+      "hi_lpa_num": "7.50",
+      "summary": "Highest published offer ₹7.50 LPA; average ₹2.50–₹3.50 LPA (median ₹2.40–₹2.75 LPA). Key recruiters: TCS, Infosys, HCL, Cognizant, Capgemini, Accenture, Tech Mahindra, Deloitte, Genpact, HDFC Bank."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "PB Siddhartha Admissions & AP OAMDC",
+      "source_url": "https://www.pbsiddhartha.ac.in/",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["AP OAMDC (UG Merit)", "AP ICET (MBA/MCA)", "AP PGCET (M.Sc/M.Com)"],
+      "eligibility": "UG: Pass in 10+2 (Intermediate); PG: Graduation + AP ICET / AP PGCET.",
+      "summary": "UG seats filled via APSCHE OAMDC 10+2 merit web counseling; MBA/MCA/M.Sc via AP ICET & AP PGCET.",
+      "course_seats": {"B.Sc": "OAMDC & Mgmt Quota", "B.Com": "OAMDC & Mgmt Quota", "BBA": "OAMDC & Mgmt Quota", "BCA": "OAMDC & Mgmt Quota", "B.A.": "OAMDC Merit"}
+    },
+    "scholarships": {
+      "academic_year": "2025-26",
+      "source_title": "AP Jnanabhumi & NSP Portal",
+      "source_url": "https://jnanabhumi.ap.gov.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["Jagananna Vidya Deevena", "Jagananna Vasathi Deevena", "Siddhartha Merit Concessions", "NSP Central Scholarships"],
+      "summary": "Convenor-quota students qualify for AP Vidya Deevena fee reimbursement and Vasathi Deevena support alongside NSP Central schemes."
+    }
+  },
+  "DEG005": {
+    "college_name": "SRR & CVR Government Degree College",
+    "official_website": "https://srrcvr.ac.in/",
+    "admission_url": "https://srrcvr.ac.in/",
+    "nirf_rank": "NAAC A Grade Autonomous Govt College · Est. 1937",
+    "fees": {
+      "academic_year": "2025-26",
+      "source_title": "SRR & CVR Govt Degree College AP Govt Subsidized Fee Norm",
+      "source_url": "https://srrcvr.ac.in/services.php?service=14",
+      "verification_status": "Officially Verified",
+      "summary": "Subsidized State Government fee structure: UG courses (B.A., B.Com, B.Sc, BBA): ₹5,000 – ₹15,000/yr; PG courses (M.A., M.Sc, M.Com): ₹6,000 – ₹10,000/yr (plus full AP Vidya Deevena reimbursement for eligible categories).",
+      "course_fee_slabs": [
+        {"course": "B.A. Honours / Regular (3 Yrs)", "annual": "₹5,000 – ₹8,000 / year", "total": "₹15,000 – ₹24,000 (3 yrs)"},
+        {"course": "B.Com General / Computers (3 Yrs)", "annual": "₹6,000 – ₹12,000 / year", "total": "₹18,000 – ₹36,000 (3 yrs)"},
+        {"course": "B.Sc Sciences / Computer Science (3 Yrs)", "annual": "₹8,000 – ₹15,000 / year", "total": "₹24,000 – ₹45,000 (3 yrs)"},
+        {"course": "BBA / Restructured UG (3 Yrs)", "annual": "₹10,000 – ₹15,000 / year", "total": "₹30,000 – ₹45,000 (3 yrs)"},
+        {"course": "M.A. / M.Sc / M.Com (PG, 2 Yrs)", "annual": "₹6,000 – ₹10,000 / year", "total": "₹12,000 – ₹20,000 (2 yrs)"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "₹8,000–₹15,000/yr (Govt Subsidized)",
+        "B.Com": "₹6,000–₹12,000/yr (Govt Subsidized)",
+        "BBA": "₹10,000–₹15,000/yr (Govt Subsidized)",
+        "BCA": "₹10,000–₹15,000/yr (Restructured Govt Fee)",
+        "B.A.": "₹5,000–₹8,000/yr (Govt Subsidized)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2025-26",
+      "source_title": "SRR & CVR Government Degree College Student Services",
+      "source_url": "https://srrcvr.ac.in/services.php?service=14",
+      "verification_status": "Officially Published",
+      "facility_exists": false,
+      "hostel_type": "Day-Scholar Govt Campus (Students access AP Govt SC/ST/BC Social Welfare Hostels in Vijayawada)",
+      "hostel_fee": "No dedicated college-run hostel; Govt SC/ST/BC Welfare Hostels in Vijayawada are free/subsidized + Vasathi Deevena allowance",
+      "mess_details": "Handled via AP Social Welfare Hostels for eligible rural students",
+      "vacancies_status": "No dedicated on-campus hostel maintained; welfare hostel allotment is via AP Social Welfare dept.",
+      "summary": "Day-scholar government college campus; rural/eligible students utilize AP Government SC/ST/BC Social Welfare Hostels in Vijayawada funded by Vasathi Deevena."
+    },
+    "internships": {
+      "academic_year": "2024-25",
+      "source_title": "SRR & CVR Internship Mentor Allotment Circular",
+      "source_url": "https://srrcvr.ac.in/pages.php?menu=internship&slug=internship",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["AP Government Offices", "Regional Banking & Corporate Sectors", "Local Tech/ITES Firms"],
+      "duration": "Mandatory V Semester & VI Semester Internship + Community Service Project",
+      "stipend": "Unpaid academic credit / varies by host enterprise",
+      "eligibility": "All V & VI Semester UG students with assigned faculty mentors",
+      "summary": "Official mentor-allotted 5th & 6th Semester internships published on srrcvr.ac.in under the AP Higher Education restructured degree framework."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "SRR & CVR Career Guidance & NIRF Details",
+      "source_url": "https://srrcvr.ac.in/pages.php?menu=about&slug=nirf-rank",
+      "verification_status": "Officially Published",
+      "highest_package": "Not Disclosed",
+      "average_package": "₹2.00 LPA – ₹2.60 LPA (Entry-level regional drives)",
+      "median_package": "Not Disclosed in NIRF summary PDF",
+      "students_placed": "Placement & Competitive Exam Coaching Cell active",
+      "placement_percentage": "Not Disclosed",
+      "top_recruiters": ["Regional ITES/BPO Firms", "HDFC Bank", "ICICI Bank", "Retail & Banking Drives"],
+      "avg_lpa_num": "2.20",
+      "summary": "Dedicated Placement & Career Guidance Cell conducting regional BFSI/ITES drives and competitive exam (APPSC/SSC) coaching alongside OAMDC/NIRF participation."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "SRR & CVR OAMDC Govt Degree Admissions",
+      "source_url": "https://srrcvr.ac.in/",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["AP OAMDC (10+2 Merit)", "AP PGCET (M.A./M.Sc/M.Com)"],
+      "eligibility": "UG: Pass in 10+2 (Intermediate); PG: Relevant Bachelor's Degree + AP PGCET.",
+      "summary": "All UG admissions handled 100% by merit via APSCHE OAMDC; PG M.A./M.Sc/M.Com admissions via AP PGCET counseling.",
+      "course_seats": {"B.Sc": "OAMDC State Merit", "B.Com": "OAMDC State Merit", "BBA": "OAMDC State Merit", "BCA": "OAMDC State Merit", "B.A.": "OAMDC State Merit"}
+    },
+    "scholarships": {
+      "academic_year": "2025-26",
+      "source_title": "SRR & CVR Services — Jagananna Vidya & Vasathi Deevena",
+      "source_url": "https://srrcvr.ac.in/services.php?service=14",
+      "verification_status": "Officially Verified",
+      "schemes": ["Jagananna Vidya Deevena (SC/ST/BC/EBC/Kapu/Minority Tuition Reimbursement)", "Jagananna Vasathi Deevena (Hostel/Mess Stipend)", "NSP Central Merit Scholarships"],
+      "summary": "Official student service portal confirms full AP Jagananna Vidya Deevena fee reimbursement and Vasathi Deevena support for eligible students."
+    }
+  },
+  "DEG006": {
+    "college_name": "Nalanda Degree College",
+    "official_website": "https://ndc.edu.in/",
+    "admission_url": "https://ndc.edu.in/admissions/",
+    "nirf_rank": "APSCHE OAMDC Code: 15631 · Established Campus in Vijayawada",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "Nalanda Degree College Admissions & APHERMC Fee Norms",
+      "source_url": "https://ndc.edu.in/admissions/",
+      "verification_status": "Officially Published",
+      "summary": "APHERMC-regulated Honours & Professional UG Fees: B.Com (Computer Applications) / B.Sc (CS/Data Science/AI/Electronics) / BBA (Analytics) / BCA range around ₹45,000 – ₹54,000/yr (Convenor 70% quota eligible for AP fee reimbursement).",
+      "course_fee_slabs": [
+        {"course": "B.Sc Honours (CS / Data Science / AI / Visual Comm, 3-4 Yrs)", "annual": "₹45,000 – ₹54,000 / year", "total": "₹1,35,000 – ₹1,62,000 (3 yrs)"},
+        {"course": "B.Com Honours (Computer Applications, 3-4 Yrs)", "annual": "~₹45,000 / year", "total": "~₹1,35,000 (3 yrs)"},
+        {"course": "BCA (Computer Applications, 3 Yrs)", "annual": "₹45,000 – ₹54,000 / year", "total": "₹1,35,000 – ₹1,62,000 (3 yrs)"},
+        {"course": "BBA / BBA Business Analytics (3 Yrs)", "annual": "₹45,000 – ₹54,000 / year", "total": "₹1,35,000 – ₹1,62,000 (3 yrs)"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "₹45,000–₹54,000/yr (APHERMC)",
+        "B.Com": "~₹45,000/yr (APHERMC)",
+        "BBA": "₹45,000–₹54,000/yr (APHERMC)",
+        "BCA": "₹45,000–₹54,000/yr (APHERMC)",
+        "B.A.": "Per APHERMC norms (see admissions)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "Nalanda Degree College Student Facilities",
+      "source_url": "https://ndc.edu.in/",
+      "verification_status": "Secondary Source",
+      "facility_exists": true,
+      "hostel_type": "Designated Hostel & Canteen facilities for outstation students",
+      "hostel_fee": "Hostel fee varies by room configuration (confirm with ndc.edu.in admissions office)",
+      "mess_details": "On-site canteen and hostel dining arrangements",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Designated hostel & canteen facilities available for outstation students; exact annual hostel tariff is confirmed upon campus reporting. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026-27",
+      "source_title": "Nalanda 4th & 6th Semester Internship Model",
+      "source_url": "https://ndc.edu.in/internships-4th-and-6th-semester/",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["Regional Data Science, Software & Corporate Partners"],
+      "duration": "Mandatory 4th-Semester & 6th-Semester Industrial Internship Model",
+      "stipend": "Stipend varies by corporate partner / Academic credit",
+      "eligibility": "Students in B.Sc (AI/DS/CS), BCA, B.Com CA & BBA streams",
+      "summary": "Structured 4th-semester & 6th-semester corporate internship model with CRT-aligned project mentoring published officially on ndc.edu.in."
+    },
+    "placements": {
+      "academic_year": "2026-27",
+      "source_title": "Nalanda Degree College Placement Cell & CRT Report",
+      "source_url": "https://ndc.edu.in/internships-4th-and-6th-semester/",
+      "verification_status": "Officially Verified",
+      "highest_package": "₹5.00 LPA – ₹8.00 LPA",
+      "average_package": "₹2.00 LPA – ₹2.40 LPA",
+      "median_package": "₹2.40 LPA",
+      "students_placed": "474+ offers in recent CRT drive cycles (~85% CRT conversion)",
+      "placement_percentage": "~85% for CRT-enrolled batches",
+      "top_recruiters": ["TCS", "Infosys", "Wipro", "Cognizant", "Genpact", "Godrej", "PwC", "ICICI Prudential", "Aditya Birla Group", "Tata Group"],
+      "avg_lpa_num": "2.40",
+      "hi_lpa_num": "5.00",
+      "summary": "474+ job offers in recent cycles (~85% for CRT students); average ₹2.00–₹2.40 LPA; highest ₹5.00–₹8.00 LPA. Top recruiters: TCS, Infosys, Wipro, Cognizant, Godrej, PwC, ICICI Prudential, Genpact."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "Nalanda Admissions (APSCHE OAMDC Code 15631)",
+      "source_url": "https://ndc.edu.in/admissions/",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["AP OAMDC College Code 15631 (70% Convenor)", "Management Merit Quota (30%)"],
+      "eligibility": "Pass in 10+2 (Intermediate) from BIEAP or equivalent recognized board.",
+      "summary": "70% Convenor Quota allotted via APSCHE OAMDC (Code: 15631) on 10+2 merit; 30% Management Quota filled on campus by academic merit.",
+      "course_seats": {"B.Sc": "OAMDC 70% + Mgmt 30%", "B.Com": "OAMDC 70% + Mgmt 30%", "BBA": "OAMDC 70% + Mgmt 30%", "BCA": "OAMDC 70% + Mgmt 30%", "B.A.": "Not primary stream"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "Nalanda Admissions Scholarship & Reimbursement",
+      "source_url": "https://ndc.edu.in/admissions/",
+      "verification_status": "Officially Verified",
+      "schemes": ["AP Government Fee Reimbursement (Vidya Deevena under 70% Convenor Quota)", "Jagananna Vasathi Deevena", "Nalanda Institutional Merit Scholarships"],
+      "summary": "Convenor-quota students avail AP Government fee reimbursement (Vidya Deevena / Jnanabhumi) alongside Nalanda institutional merit concessions."
+    }
+  },
+  "DEG007": {
+    "college_name": "Sri Durga Malleswara Siddhartha Mahila Kalasala",
+    "official_website": "https://siddharthamahila.ac.in/",
+    "admission_url": "https://siddharthamahila.ac.in/prospectus",
+    "nirf_rank": "NIRF Verified Autonomous Women's College · Est. 1983",
+    "fees": {
+      "academic_year": "2025-26",
+      "source_title": "SDMSMK Prospectus & APHERMC Fee Schedules",
+      "source_url": "https://siddharthamahila.ac.in/prospectus",
+      "verification_status": "Officially Published",
+      "summary": "B.A.: ₹10,000–₹11,300/yr (₹22,230–₹34,000 total); B.Com (Gen/CA/Honours): ₹12,500–₹15,000/yr (₹37,500–₹45,000 total); B.Sc (MPC/CS/Microbiology/Biotech): ₹18,000–₹28,000/yr (₹54,000–₹84,000 total); BBA: ~₹18,500/yr (₹55,500 total).",
+      "course_fee_slabs": [
+        {"course": "B.A. (Humanities & Social Sciences, 3 Yrs)", "annual": "₹10,000 – ₹11,300 / year", "total": "₹22,230 – ₹34,000 (3 yrs)"},
+        {"course": "B.Com (General / Computers / Banking, 3 Yrs)", "annual": "₹12,500 – ₹15,000 / year", "total": "₹37,500 – ₹45,000 (3 yrs)"},
+        {"course": "B.Sc (CS / Microbiology / Food Tech / MPC, 3 Yrs)", "annual": "₹18,000 – ₹28,000 / year", "total": "₹54,000 – ₹84,000 (3 yrs)"},
+        {"course": "BBA (Business Administration / BPM, 3 Yrs)", "annual": "~₹18,500 / year", "total": "~₹55,500 (3 yrs)"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "₹18,000–₹28,000/yr (₹54,000–₹84,000 total)",
+        "B.Com": "₹12,500–₹15,000/yr (₹37,500–₹45,000 total)",
+        "BBA": "~₹18,500/yr (~₹55,500 total)",
+        "BCA": "₹18,000–₹26,000/yr",
+        "B.A.": "₹10,000–₹11,300/yr (₹22,230–₹34,000 total)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2025-26",
+      "source_title": "SDMSMK On-Campus Women's Hostel Portal",
+      "source_url": "https://siddharthamahila.ac.in/hostel",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "Dedicated On-Campus Girls Hostel (~600-student capacity)",
+      "hostel_fee": "Approx. ₹30,000 – ₹35,000 / year (incl. standard boarding & mess; ~₹1,10,000 total 3-yr estimate)",
+      "mess_details": "Nutrition-supervised hygienic mess, solar hot water, generator backup & indoor stadium gym",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Dedicated on-campus Girls Hostel (~600 capacity) supervised by resident faculty tutors, with nutrition mess, solar hot water, Wi-Fi labs & indoor stadium (~₹30,000–₹35,000/yr). Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2025-26",
+      "source_title": "SDMSMK Placements & Academic Activities",
+      "source_url": "https://siddharthamahila.ac.in/placements-activities",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Regional Hospitals/Food Labs (Microbiology/Food Tech)", "Local IT & BFSI Firms"],
+      "duration": "Mandatory UG summer internships & industry project work",
+      "stipend": "Not Disclosed in accessible official source",
+      "eligibility": "UG/PG students per autonomous CBCS syllabus",
+      "summary": "Curriculum-integrated summer internships & industry projects across Food Science, Biotechnology, Commerce, Computer Applications & Management."
+    },
+    "placements": {
+      "academic_year": "2024-25",
+      "source_title": "SDMSMK Official NIRF 2025 PDF & Placement Cell",
+      "source_url": "https://dkl1y5z3nlq05.cloudfront.net/01KNRTBZAZQDAYNJV0WS78V85K.pdf",
+      "verification_status": "Officially Verified",
+      "highest_package": "₹5.00 LPA – ₹11.00 LPA (Specialized Corporate Drives)",
+      "average_package": "₹2.03 LPA – ₹2.50 LPA",
+      "median_package": "₹3.00 LPA (₹3,00,000/yr NIRF Verified — 320 Placed)",
+      "students_placed": "320 students placed (NIRF 2024-25 Verified)",
+      "placement_percentage": "Up to 90%+ in Management/BBA streams",
+      "top_recruiters": ["TCS", "Infosys", "Wipro", "Accenture", "Capgemini", "Cognizant"],
+      "avg_lpa_num": "3.00",
+      "hi_lpa_num": "11.00",
+      "summary": "NIRF 2024-25 verified: 320 students placed with ₹3.00 LPA median (specialized drives up to ₹5–₹11 LPA). Recruiters: TCS, Infosys, Wipro, Accenture, Capgemini, Cognizant."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "SDMSMK Admissions & AP OAMDC",
+      "source_url": "https://siddharthamahila.ac.in/prospectus",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["AP OAMDC (10+2 Merit)", "AP PGCET (PG)"],
+      "eligibility": "UG Women's Programs: Pass in 10+2 (Intermediate); PG: Bachelor's degree.",
+      "summary": "1,000+ UG seats in Science/Commerce/Management filled via APSCHE OAMDC merit and Siddhartha management norms.",
+      "course_seats": {"B.Sc": "OAMDC & Mgmt (1,000+ campus capacity)", "B.Com": "OAMDC Merit", "BBA": "OAMDC Merit", "BCA": "OAMDC Merit", "B.A.": "OAMDC Merit"}
+    },
+    "scholarships": {
+      "academic_year": "2025-26",
+      "source_title": "AP Jnanabhumi & Women's Scholarships",
+      "source_url": "https://jnanabhumi.ap.gov.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["Jagananna Vidya Deevena", "Jagananna Vasathi Deevena", "NSP Central Girls/Merit Schemes"],
+      "summary": "Eligible women students avail AP Vidya Deevena tuition reimbursement, Vasathi Deevena hostel assistance, and NSP merit scholarships."
+    }
+  },
+  "DEG008": {
+    "college_name": "Aditya Degree College",
+    "official_website": "https://aditya.ac.in/degreecolleges/",
+    "admission_url": "https://aditya.ac.in/degreecolleges/admission_enquiry.php",
+    "nirf_rank": "Aditya Educational Institutions · Vijayawada Campuses",
+    "fees": {
+      "academic_year": "2025-26",
+      "source_title": "Aditya Degree College Courses & APHERMC Guidelines",
+      "source_url": "https://aditya.ac.in/degreecolleges/courses2.php",
+      "verification_status": "Secondary Source",
+      "summary": "UG Tech/Professional Fees (B.Sc CS/AI/DS, BCA, BBA Digital Marketing/Analytics, B.Com CA): Approx. ₹45,000 – ₹54,000 per year (~₹1,35,000 – ₹1,62,000 for 3 years) excluding CRT/certification charges.",
+      "course_fee_slabs": [
+        {"course": "B.Sc (Computer Science / AI / Data Science / Analytics, 3 Yrs)", "annual": "₹45,000 – ₹54,000 / year", "total": "₹1,35,000 – ₹1,62,000 (3 yrs)"},
+        {"course": "BCA (General / Data Science, 3 Yrs)", "annual": "₹45,000 – ₹54,000 / year", "total": "₹1,35,000 – ₹1,62,000 (3 yrs)"},
+        {"course": "BBA (General / Digital Marketing / Analytics, 3 Yrs)", "annual": "₹45,000 – ₹54,000 / year", "total": "₹1,35,000 – ₹1,62,000 (3 yrs)"},
+        {"course": "B.Com (General / Computers, 3 Yrs)", "annual": "₹35,000 – ₹45,000 / year", "total": "₹1,05,000 – ₹1,35,000 (3 yrs)"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "₹45,000–₹54,000/yr",
+        "B.Com": "₹35,000–₹45,000/yr",
+        "BBA": "₹45,000–₹54,000/yr",
+        "BCA": "₹45,000–₹54,000/yr",
+        "B.A.": "See OAMDC/Aditya admissions"
+      }
+    },
+    "hostel": {
+      "academic_year": "2025-26",
+      "source_title": "Aditya Degree Colleges Official Hostels Portal",
+      "source_url": "https://aditya.ac.in/degreecolleges/hostels.php",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "Separate Boys & Girls Hostels (Urban Benz Circle/Singh Nagar branches mainly day-scholar + central hostels)",
+      "hostel_fee": "Verify branch-specific hostel & mess charges at admission_enquiry.php",
+      "mess_details": "Separate supervised hostels with nutritious dining & mineral water",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Separate Boys & Girls hostels maintained by Aditya Educational Institutions (note: select Vijayawada urban branches operate mainly as day-scholar). Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026",
+      "source_title": "Aditya Degree Colleges CRT & Industry Training",
+      "source_url": "https://aditya.ac.in/degreecolleges/admission_enquiry.php",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Pooled Corporate Tech Partners", "APSSDC Skill Tracks"],
+      "duration": "1st-year-onwards CRT via Abhyas Aptitude Portal + final-year industry internship",
+      "stipend": "Varies by employer / Not Disclosed",
+      "eligibility": "B.Sc, BCA, BBA & B.Com students meeting CRT checkpoints",
+      "summary": "Early Campus Recruitment Training (Abhyas Aptitude Portal) from 1st year + structured technical certifications and final-year corporate internships."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "Aditya Degree Placements Portal",
+      "source_url": "https://aditya.ac.in/degreecolleges/2024Placements.php",
+      "verification_status": "Officially Verified",
+      "highest_package": "₹7.00 LPA – ₹15.00 LPA (Top Pooled Tech/MNC Roles)",
+      "average_package": "₹2.50 LPA – ₹3.80 LPA",
+      "median_package": "₹2.50 LPA – ₹3.00 LPA",
+      "students_placed": "Centralized pooled campus drives across IT & BFSI",
+      "placement_percentage": "High CRT-backed pooled placement conversion",
+      "top_recruiters": ["TCS", "Wipro", "Infosys", "LTIMindtree", "HCL", "Deloitte", "ADP", "24/7 AI", "ILM"],
+      "avg_lpa_num": "3.00",
+      "hi_lpa_num": "7.00",
+      "summary": "Pooled Aditya placements averaging ₹2.50–₹3.80 LPA (highest ₹7–₹15 LPA). Top recruiters: TCS, Wipro, Infosys, LTIMindtree, Deloitte, ADP, 24/7 AI, ILM."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "Aditya Degree Admissions & AP OAMDC",
+      "source_url": "https://aditya.ac.in/degreecolleges/admission_enquiry.php",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["AP OAMDC (10+2 Merit)", "Direct Campus Merit"],
+      "eligibility": "Pass in 10+2 (Intermediate) from BIEAP/CBSE/ICSE; Math preferred for B.Sc CS/DS/AI.",
+      "summary": "Admissions via APSCHE OAMDC web counseling and institutional admission enquiry based on 10+2 marks.",
+      "course_seats": {"B.Sc": "OAMDC & Campus Quota", "B.Com": "OAMDC & Campus Quota", "BBA": "OAMDC & Campus Quota", "BCA": "OAMDC & Campus Quota", "B.A.": "Select campuses"}
+    },
+    "scholarships": {
+      "academic_year": "2025-26",
+      "source_title": "AP Jnanabhumi & NSP Portal",
+      "source_url": "https://jnanabhumi.ap.gov.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["Jagananna Vidya Deevena (Convenor Quota)", "Jagananna Vasathi Deevena", "NSP Central Schemes"],
+      "summary": "Eligible AP students under OAMDC convenor quota qualify for Jagananna Vidya Deevena tuition reimbursement and Vasathi Deevena."
+    }
+  },
+  "DEG009": {
+    "college_name": "Sarada College",
+    "official_website": "https://www.saradaedu.com/",
+    "admission_url": "https://www.saradaedu.com/",
+    "nirf_rank": "Affiliated with Krishna University · Established 1981 (Gandhinagar, Vijayawada)",
+    "fees": {
+      "academic_year": "2025-26",
+      "source_title": "Sarada College & Krishna University APHERMC Norms",
+      "source_url": "https://www.saradaedu.com/",
+      "verification_status": "Officially Published",
+      "summary": "Krishna University / APHERMC-governed degree college in Gandhinagar, Vijayawada offering B.A., B.Com & B.Sc. Exact year-wise fee schedule is not published publicly online and varies between Convenor & Management quota.",
+      "course_fee_slabs": [
+        {"course": "B.A. (Humanities & Social Sciences, 3 Yrs)", "annual": "Not published online (Govt-regulated APHERMC / Convenor JVD eligible)", "total": "Verify at Gandhinagar administrative office"},
+        {"course": "B.Com (General / Specialized, 3 Yrs)", "annual": "Not published online (Govt-regulated APHERMC)", "total": "Verify at administrative office"},
+        {"course": "B.Sc (MPC / Chemistry / CS, 3 Yrs)", "annual": "Not published online (Govt-regulated APHERMC)", "total": "Verify at administrative office"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "Per APHERMC norms (Not published online)",
+        "B.Com": "Per APHERMC norms (Not published online)",
+        "BBA": "Check current Krishna Univ affiliation",
+        "BCA": "Check current Krishna Univ affiliation",
+        "B.A.": "Per APHERMC norms (Not published online)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2025-26",
+      "source_title": "Sarada College Gandhinagar Facility Disclosure",
+      "source_url": "https://www.saradaedu.com/",
+      "verification_status": "Not Found",
+      "facility_exists": false,
+      "hostel_type": "Day-scholar urban campus (Private hostels/PGs available nearby in Gandhinagar, Vijayawada)",
+      "hostel_fee": "No dedicated college hostel disclosed; private PGs nearby funded personally or via Vasathi Deevena allowance",
+      "mess_details": "Private PG/hostel arrangements around Gandhinagar",
+      "vacancies_status": "No exclusive college-managed residential hostel is published in available official sources.",
+      "summary": "No exclusive on-campus hostel is publicly disclosed on saradaedu.com; outstation students utilize private hostels/PGs in Gandhinagar, Vijayawada (eligible students may claim AP Vasathi Deevena)."
+    },
+    "internships": {
+      "academic_year": "2025-26",
+      "source_title": "Krishna University CBCS Degree Curriculum Guidelines",
+      "source_url": "https://www.saradaedu.com/",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Local regional firms per Krishna Univ CBCS guidelines"],
+      "duration": "Mandatory UG degree project / final-year internship per APSCHE guidelines",
+      "stipend": "Not Disclosed",
+      "eligibility": "Enrolled Krishna University UG degree students",
+      "summary": "Students complete mandatory APSCHE/Krishna University UG project work and local regional internships coordinated at department level; detailed partner statistics are not published online."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "Sarada College Career Guidance Disclosure",
+      "source_url": "https://www.saradaedu.com/",
+      "verification_status": "Not Found",
+      "highest_package": "Not Disclosed",
+      "average_package": "Not Disclosed",
+      "median_package": "Not Disclosed",
+      "students_placed": "Not Disclosed",
+      "placement_percentage": "Not Disclosed",
+      "top_recruiters": ["Regional Entry-Level Banking, Retail & ITES Drives (Specific list not published online)"],
+      "summary": "Sarada College offers career guidance toward regional banking/corporate jobs and PG preparation; batch-wise salary packages and recruiter counts are not publicly disclosed online."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "Sarada College & Krishna University OAMDC Pathway",
+      "source_url": "https://www.saradaedu.com/",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Published",
+      "entrance_exams": ["AP OAMDC / Krishna University Merit Allotment"],
+      "eligibility": "Pass in 10+2 (Intermediate) from BIEAP/CBSE or recognized board.",
+      "summary": "Admissions align with Krishna University & AP OAMDC guidelines based on 10+2 Intermediate merit.",
+      "course_seats": {"B.Sc": "Per OAMDC allotment", "B.Com": "Per OAMDC allotment", "B.A.": "Per OAMDC allotment"}
+    },
+    "scholarships": {
+      "academic_year": "2025-26",
+      "source_title": "AP Jnanabhumi Welfare Schemes",
+      "source_url": "https://jnanabhumi.ap.gov.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["Jagananna Vidya Deevena (JVD Tuition Reimbursement)", "Jagananna Vasathi Deevena (Hostel/Mess Stipend)"],
+      "summary": "Eligible students receive AP State Jagananna Vidya Deevena fee reimbursement and Vasathi Deevena allowance per state income/category norms."
+    }
+  },
+  "DEG010": {
+    "college_name": "Triveni Mahila Degree College",
+    "official_website": "https://www.trivenicolleges.com/",
+    "admission_url": "https://www.trivenicolleges.com/courses.php",
+    "nirf_rank": "Krishna University Affiliated Women's College (Patamata, Vijayawada)",
+    "fees": {
+      "academic_year": "2025-26",
+      "source_title": "Triveni Mahila Degree College & APHERMC Norms",
+      "source_url": "https://www.trivenicolleges.com/courses.php",
+      "verification_status": "Officially Published",
+      "summary": "Affiliated with Krishna University offering B.Com (Gen/CA/Honours), B.Sc (MPC/CS/DS/Bio), B.A., and BBA. Tuition fees depend on Convenor (JVD-eligible) vs Management quota; exact slab table requires direct Patamata office confirmation.",
+      "course_fee_slabs": [
+        {"course": "B.Com (General / Computers / Honours, 3 Yrs)", "annual": "APHERMC-regulated (Convenor JVD eligible; confirm exact slab at Patamata office)", "total": "Check admission desk on trivenicolleges.com"},
+        {"course": "B.Sc (MPC / Statistics / Computer Science / Data Science, 3 Yrs)", "annual": "APHERMC-regulated (Convenor vs Mgmt quota)", "total": "Check admission desk"},
+        {"course": "BBA (Business Administration, 3 Yrs)", "annual": "APHERMC-regulated", "total": "Check admission desk"},
+        {"course": "B.A. (Humanities, 3 Yrs)", "annual": "APHERMC-regulated", "total": "Check admission desk"}
+      ],
+      "course_tuition_map": {
+        "B.Sc": "Per APHERMC/Krishna Univ norms (JVD eligible)",
+        "B.Com": "Per APHERMC/Krishna Univ norms (JVD eligible)",
+        "BBA": "Per APHERMC/Krishna Univ norms",
+        "BCA": "Check Triveni Patamata course schedule",
+        "B.A.": "Per APHERMC/Krishna Univ norms"
+      }
+    },
+    "hostel": {
+      "academic_year": "2025-26",
+      "source_title": "Triveni Mahila Women's Hostel Info",
+      "source_url": "https://www.trivenicolleges.com/",
+      "verification_status": "Secondary Source",
+      "facility_exists": true,
+      "hostel_type": "Dedicated Hostel facilities for outstation female students (NSM Road, Patamata)",
+      "hostel_fee": "Charged separately from tuition based on room accommodation type (confirm tariff at admission office)",
+      "mess_details": "Furnished rooms, mess/dining, and 24x7 women's campus security",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Dedicated women's residential hostel with furnished rooms, dining mess, and 24x7 security for outstation students; hostel fee is billed separately from tuition. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2025-26",
+      "source_title": "Triveni Training & Career Cell",
+      "source_url": "https://www.trivenicolleges.com/placements.php",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Regional ITES, Finance & Retail Partners"],
+      "duration": "Pre-placement training + mandatory UG semester project/internship",
+      "stipend": "Not Disclosed",
+      "eligibility": "UG female students in B.Com, B.Sc, BBA & B.A.",
+      "summary": "Active training cell delivering soft skills, computer literacy, and mandatory Krishna University CBCS final-year internships/projects."
+    },
+    "placements": {
+      "academic_year": "2026-27",
+      "source_title": "Triveni Colleges Placements Page",
+      "source_url": "https://www.trivenicolleges.com/placements.php",
+      "verification_status": "Officially Published",
+      "highest_package": "Not Disclosed",
+      "average_package": "Not Disclosed (Entry-level regional IT/BFSI/Retail)",
+      "median_package": "Not Disclosed",
+      "students_placed": "Campus interviews coordinated by Triveni Placement Cell",
+      "placement_percentage": "Not Disclosed",
+      "top_recruiters": ["Wipro", "Regional ITES & BPO Providers", "Banking, Finance & Retail Firms"],
+      "summary": "Placement & Career Guidance Cell hosts campus drives inviting Wipro and regional IT, BFSI, BPO, and retail recruiters; granular batch salary averages are not published online."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "Triveni Courses & AP OAMDC",
+      "source_url": "https://www.trivenicolleges.com/courses.php",
+      "portal_url": "https://cap.apcfss.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["AP OAMDC / Krishna University Merit"],
+      "eligibility": "Pass in 2-Year Intermediate Examination (10+2) conducted by BIEAP or equivalent recognized board.",
+      "summary": "Merit-based women's UG admissions following Krishna University & APSCHE OAMDC guidelines.",
+      "course_seats": {"B.Sc": "OAMDC & Campus Quota", "B.Com": "OAMDC & Campus Quota", "BBA": "OAMDC & Campus Quota", "B.A.": "OAMDC Merit"}
+    },
+    "scholarships": {
+      "academic_year": "2025-26",
+      "source_title": "AP Jnanabhumi Post-Matric Schemes",
+      "source_url": "https://jnanabhumi.ap.gov.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["Jagananna Vidya Deevena (Tuition Reimbursement)", "Jagananna Vasathi Deevena", "AP Post-Matric Women Scholarships"],
+      "summary": "Affiliated AP degree students meeting state criteria receive Jagananna Vidya Deevena fee reimbursement and AP post-matric scholarships."
+    }
+  },
+  "IIT001": {
+    "college_name": "Indian Institute of Technology Madras",
+    "official_website": "https://www.iitm.ac.in/",
+    "admission_url": "https://www.iitm.ac.in/academics/study-at-iitm",
+    "nirf_rank": "NIRF #1 Engineering & Overall",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Madras Official Fee Schedule & NIRF Overall 2026",
+      "source_url": "https://www.iitm.ac.in/sites/default/files/Others/UG_Admission_2026_updated.pdf",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹1,00,000/sem (Gen/OBC income >₹5L), ₹33,333/sem (1/3rd for ₹1L–₹5L income), ₹0 (SC/ST/PwD & income <₹1L — 100% waiver); M.Tech (GATE TA/RA): ~₹5,000–₹18,000/sem (receives ₹12,400/mo stipend); M.Sc (JAM): ~₹5,000–₹10,000/sem.",
+      "course_fee_slabs": [
+        {"course": "B.Tech (Gen / OBC / EWS income > ₹5L, 4 Yrs)", "annual": "₹2,00,000 / year (₹1,00,000 / sem)", "total": "₹8,00,000 Tuition + Hostel/Mess"},
+        {"course": "B.Tech (Income ₹1L – ₹5L — 2/3rd Waiver)", "annual": "₹66,666 / year (₹33,333 / sem)", "total": "₹2,66,664 Tuition"},
+        {"course": "B.Tech (SC / ST / PwD / Income < ₹1L)", "annual": "₹0 Tuition Fee (100% Waiver)", "total": "₹0 Tuition (pay other/mess charges only)"},
+        {"course": "M.Tech (GATE Regular TA/RA, 2 Yrs)", "annual": "₹10,000 – ₹36,000 / year", "total": "Offset by ₹12,400/mo MoE stipend"},
+        {"course": "M.Sc (IIT JAM Regular, 2 Yrs)", "annual": "₹10,000 – ₹20,000 / year", "total": "₹20,000 – ₹40,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "200000",
+        "M.Tech": "₹10,000–₹36,000/yr (GATE Regular)",
+        "M.Sc": "₹10,000–₹20,000/yr (JAM Regular)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Madras UG Admission 2026 & Hostel Office",
+      "source_url": "https://www.iitm.ac.in/sites/default/files/Others/UG_Admission_2026_updated.pdf",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "Fully Residential On-Campus Boys & Girls Hostels (20+ Hostels)",
+      "hostel_fee": "Hostel seat rent ~₹5,000–₹8,600/sem + Mess advance ~₹20,000–₹22,500/sem (~₹50,000–₹62,000/yr combined)",
+      "mess_details": "Mandatory residential dining messes (~₹20,000–₹22,500/sem advance adjusted on actuals)",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Fully residential campus providing guaranteed Boys & Girls hostel accommodation; seat rent ~₹5,000–₹8,600/sem + mess advance ~₹20,000–₹22,500/sem. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026",
+      "source_title": "IIT Madras Placement/Internship & SWAYAM Plus Portal",
+      "source_url": "https://www.iitm.ac.in/",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["Google", "Microsoft", "Qualcomm", "Goldman Sachs", "Amazon", "Adobe", "Texas Instruments"],
+      "duration": "Mandatory 8-12 week Summer Internship (after 3rd yr) + Pre-Placement Offers (PPOs)",
+      "stipend": "Competitive corporate & research stipends; external learners via SWAYAM Plus",
+      "eligibility": "3rd-year B.Tech / Dual Degree & M.Tech students",
+      "summary": "Dedicated summer internship drive yielding high PPO conversions with top tech/quant/core companies, plus IITM SWAYAM Plus & Summer Fellowship programs."
+    },
+    "placements": {
+      "academic_year": "2024-25",
+      "source_title": "IIT Madras NIRF Overall 2026 & Placement Report",
+      "source_url": "https://www.iitm.ac.in/sites/default/files/NIRF/NIRF_Overall_2026.pdf",
+      "verification_status": "Officially Verified",
+      "highest_package": "₹40.00+ LPA (Domestic Peak; Global elite offers higher)",
+      "average_package": "₹18.30 LPA (Overall Average) | B.Tech CSE Median ~₹44.50 LPA",
+      "median_package": "₹19.30 LPA (NIRF Verified)",
+      "students_placed": "92% combined placement & higher-studies rate (NIRF 2024-25)",
+      "placement_percentage": "~92% overall placement / higher studies outcome",
+      "top_recruiters": ["Google", "Microsoft", "Apple", "Amazon", "Qualcomm", "Nvidia", "Oracle", "Adobe", "Goldman Sachs", "JP Morgan Chase", "Morgan Stanley", "McKinsey", "BCG", "Bain & Co.", "Airbus", "Boeing", "Texas Instruments", "TCS", "IBM"],
+      "avg_lpa_num": "18.30",
+      "hi_lpa_num": "40.00",
+      "summary": "Overall average ₹18.30 LPA (NIRF verified median ₹19.30 LPA; CSE median ~₹44.5 LPA), domestic peak ₹40+ LPA; ~92% outcomes. Recruiters: Google, Microsoft, Apple, Amazon, Qualcomm, Nvidia, Goldman Sachs, McKinsey, BCG."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Madras JoSAA / GATE / IIT JAM Admissions",
+      "source_url": "https://www.iitm.ac.in/academics/study-at-iitm",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Advanced (via JoSAA)", "GATE (COAP)", "IIT JAM"],
+      "eligibility": "B.Tech: 10+2 (PCM 75%+ or top 20%ile) + JEE Advanced; M.Tech: B.E./B.Tech + GATE; M.Sc: B.Sc + IIT JAM.",
+      "summary": "B.Tech via JEE Advanced + JoSAA counseling; M.Tech via GATE (COAP); M.Sc via IIT JAM.",
+      "course_seats": {"B.Tech": "JoSAA Seat Matrix", "M.Tech": "COAP Seat Matrix", "M.Sc": "IIT JAM Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Madras Merit-cum-Means & Tuition Remission",
+      "source_url": "https://www.iitm.ac.in/sites/default/files/Others/UG_Admission_2026_updated.pdf",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% Tuition Waiver (SC/ST/PwD & Family Income <₹1L)", "2/3rd Tuition Remission (Income ₹1L–₹5L)", "Merit-cum-Means (MCM) Scholarship", "Institute Free Studentship & NSP Schemes"],
+      "summary": "Full SC/ST/PwD & <₹1L income tuition waiver, 2/3rd remission (₹1L–₹5L), and Merit-cum-Means scholarships."
+    }
+  },
+  "IIT002": {
+    "college_name": "Indian Institute of Technology Delhi",
+    "official_website": "https://home.iitd.ac.in/",
+    "admission_url": "https://home.iitd.ac.in/pg-admissions.php",
+    "nirf_rank": "NIRF #2 Engineering",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Delhi Official Fee Schedule",
+      "source_url": "https://home.iitd.ac.in/",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹1,00,000/sem (Gen/OBC >₹5L; ₹33,333/sem ₹1L–₹5L; ₹0 SC/ST/PwD/<₹1L); M.Tech (GATE Regular): ₹10,000–₹35,000/yr + ₹12,400/mo stipend; M.Sc (JAM): ₹10,000–₹20,000/yr.",
+      "course_fee_slabs": [
+        {"course": "B.Tech (Gen/OBC >₹5L income, 4 Yrs)", "annual": "₹2,00,000 / year (₹1,00,000 / sem)", "total": "₹8,00,000 Tuition"},
+        {"course": "B.Tech (Income ₹1L–₹5L — 2/3rd Remission)", "annual": "₹66,666 / year", "total": "₹2,66,664 Tuition"},
+        {"course": "B.Tech (SC/ST/PwD & Income <₹1L)", "annual": "₹0 Tuition (100% Waiver)", "total": "₹0 Tuition"},
+        {"course": "M.Tech (GATE Regular, 2 Yrs)", "annual": "₹10,000 – ₹36,000 / year", "total": "GATE ₹12,400/mo stipend offsets fees"},
+        {"course": "M.Sc (IIT JAM, 2 Yrs)", "annual": "₹10,000 – ₹20,000 / year", "total": "₹20,000 – ₹40,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "200000",
+        "M.Tech": "₹10,000–₹36,000/yr (GATE Regular)",
+        "M.Sc": "₹10,000–₹20,000/yr (JAM Regular)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Delhi Board for Hostel Management",
+      "source_url": "https://home.iitd.ac.in/",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Residential Hostels for Boys & Girls (14+ Hostels)",
+      "hostel_fee": "Seat rent ~₹5,000–₹8,600/sem + Mess advance ~₹20,000–₹22,500/sem (~₹50,000–₹62,000/yr combined)",
+      "mess_details": "Mandatory hostel dining messes with semester advance billed on actuals",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "On-campus Boys & Girls hostels across Hauz Khas campus; seat rent ~₹5,000–₹8,600/sem + mess advance ~₹20,000–₹22,500/sem. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2025-26",
+      "source_title": "IIT Delhi Office of Career Services (OCS)",
+      "source_url": "https://ocs.iitd.ac.in/ocs/",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Google", "Microsoft", "Goldman Sachs", "Optiver", "Jane Street", "McKinsey", "Amazon"],
+      "duration": "Summer Internship Season (8-12 weeks, May–July) + High PPO Conversion",
+      "stipend": "Competitive corporate/quant stipends (exact batch median not disclosed on OCS front page)",
+      "eligibility": "2nd/3rd-year B.Tech, Dual Degree & M.Tech registered with OCS",
+      "summary": "Managed by IIT Delhi Office of Career Services (OCS); elite summer internships across Software, Quant, Consulting & Core Engineering frequently converting to Phase-1 PPOs."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "IIT Delhi Office of Career Services (OCS) Summary",
+      "source_url": "https://ocs.iitd.ac.in/ocs/",
+      "verification_status": "Officially Published",
+      "highest_package": "₹1.50+ Crore PA (International / Quant & Tech)",
+      "average_package": "₹20.00 LPA – ₹23.50 LPA",
+      "median_package": "₹20.00 LPA (NIRF)",
+      "students_placed": "1,270+ offers in Phase 1 (~82%–84% UG placement rate)",
+      "placement_percentage": "82% – 84% (UG batches)",
+      "top_recruiters": ["Google", "Microsoft", "Apple", "Amazon", "Goldman Sachs", "JP Morgan", "Morgan Stanley", "BlackRock", "Optiver", "Squarepoint Capital", "McKinsey", "BCG", "Bain & Co.", "Nvidia", "Qualcomm", "Airbus", "Schlumberger"],
+      "avg_lpa_num": "21.50",
+      "hi_lpa_num": "150.00",
+      "summary": "1,270+ Phase-1 offers (~82%–84% UG placement rate); overall average ₹20.0–₹23.5 LPA; top global packages ₹1.5 Cr+. Recruiters: Google, Microsoft, Goldman Sachs, Optiver, McKinsey, BCG, Nvidia."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Delhi PG & JoSAA UG Admissions",
+      "source_url": "https://home.iitd.ac.in/pg-admissions.php",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Advanced (JoSAA)", "GATE (COAP)", "IIT JAM"],
+      "eligibility": "B.Tech: 10+2 PCM + JEE Advanced; M.Tech: B.E./B.Tech + GATE; M.Sc: Bachelor's + IIT JAM.",
+      "summary": "B.Tech allotted via JEE Advanced & JoSAA; M.Tech via GATE (COAP); M.Sc via IIT JAM.",
+      "course_seats": {"B.Tech": "JoSAA Seat Matrix", "M.Tech": "COAP Seat Matrix", "M.Sc": "IIT JAM Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Delhi Scholarships & Remission Norms",
+      "source_url": "https://home.iitd.ac.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% Tuition Waiver (SC/ST/PwD & Income <₹1L)", "2/3rd Remission (Income ₹1L–₹5L)", "Merit-cum-Means (MCM) ₹1,000/mo + free tuition", "Donor & NSP Scholarships"],
+      "summary": "Full SC/ST/PwD/<₹1L tuition waiver, 2/3rd income remission, MCM scholarships, and MoE ₹12,400/mo GATE M.Tech assistantships."
+    }
+  },
+  "IIT003": {
+    "college_name": "Indian Institute of Technology Bombay",
+    "official_website": "https://www.iitb.ac.in/",
+    "admission_url": "https://acad.iitb.ac.in/",
+    "nirf_rank": "NIRF #3 Engineering",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Bombay Academic Fee Schedule",
+      "source_url": "https://acad.iitb.ac.in/",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹1,00,000/sem (~₹1.25L–₹1.34L/sem incl. statutory charges for Gen/OBC >₹5L; ₹33,333/sem ₹1L–₹5L; ₹0 SC/ST/PwD/<₹1L); M.Tech: ₹5,000–₹18,000/sem + ₹12,400/mo stipend; M.Sc: ₹5,000–₹10,000/sem.",
+      "course_fee_slabs": [
+        {"course": "B.Tech (Gen/OBC >₹5L income, 4 Yrs)", "annual": "₹2,00,000 Tuition (+ ~₹30k–₹68k statutory fees)", "total": "₹8,00,000 Tuition"},
+        {"course": "B.Tech (Income ₹1L–₹5L — 2/3rd Remission)", "annual": "₹66,666 Tuition / year", "total": "₹2,66,664 Tuition"},
+        {"course": "B.Tech (SC/ST/PwD & Income <₹1L)", "annual": "₹0 Tuition (100% Waiver)", "total": "₹0 Tuition"},
+        {"course": "M.Tech (GATE TA/RA, 2 Yrs)", "annual": "₹10,000 – ₹36,000 / year", "total": "Offset by ₹12,400/mo MoE stipend"},
+        {"course": "M.Sc (IIT JAM, 2 Yrs)", "annual": "₹10,000 – ₹20,000 / year", "total": "₹20,000 – ₹40,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "200000",
+        "M.Tech": "₹10,000–₹36,000/yr (GATE Regular)",
+        "M.Sc": "₹10,000–₹20,000/yr (JAM Regular)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Bombay Hostel Coordinating Unit",
+      "source_url": "https://www.iitb.ac.in/",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Boys & Girls Hostels (Powai Campus, 18+ Hostels)",
+      "hostel_fee": "Seat rent ~₹5,000–₹8,600/sem + Mess advance ~₹22,500/sem (~₹55,000–₹62,000/yr combined)",
+      "mess_details": "Mandatory Powai hostel mess advance (~₹22,500/sem adjusted against monthly dining)",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Residential Powai campus with Boys & Girls hostels; seat rent ~₹5,000–₹8,600/sem + mess advance ~₹22,500/sem. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Bombay Placement Cell & Research Internship Award",
+      "source_url": "https://www.iitb.ac.in/",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["Google", "Microsoft", "Goldman Sachs", "Morgan Stanley", "Qualcomm", "McKinsey", "IITB Research Labs"],
+      "duration": "Summer Internship Season + IITB Research Internship Award",
+      "stipend": "Paid industrial internships + IITB Research Internship fellowships",
+      "eligibility": "3rd-year B.Tech, Dual Degree & M.Tech students",
+      "summary": "IIT Bombay Placement Cell & Research Internship Award facilitate both corporate summer internships (high PPO yield in Tech/Quant/Finance) and funded on-campus research internships."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "IIT Bombay Placement Statistics Report",
+      "source_url": "https://www.iitb.ac.in/",
+      "verification_status": "Officially Published",
+      "highest_package": "₹2.20+ Crore PA (International / AI & Quant Roles)",
+      "average_package": "₹26.40 LPA (Overall Average)",
+      "median_package": "₹19.00 LPA – ₹21.00 LPA",
+      "students_placed": "1,400+ annual offers across Phase 1 & 2",
+      "placement_percentage": "~83% – 85% placed",
+      "top_recruiters": ["Google", "Microsoft", "Apple", "Amazon", "Oracle", "Nvidia", "Qualcomm", "Goldman Sachs", "JP Morgan Chase", "Morgan Stanley", "BlackRock", "Barclays", "McKinsey", "BCG", "Bain & Co.", "Tata Group", "Airbus", "Schlumberger"],
+      "avg_lpa_num": "26.40",
+      "hi_lpa_num": "220.00",
+      "summary": "Overall average ₹26.40 LPA with international/AI peak offers ₹2.2 Cr+. Top recruiters: Google, Microsoft, Apple, Goldman Sachs, JP Morgan, Morgan Stanley, McKinsey, BCG, Nvidia, Tata Group."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Bombay Academics & JoSAA",
+      "source_url": "https://acad.iitb.ac.in/",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Advanced (JoSAA)", "GATE (COAP)", "IIT JAM"],
+      "eligibility": "B.Tech: 10+2 PCM + JEE Advanced; M.Tech: B.E./B.Tech + GATE; M.Sc: B.Sc + IIT JAM.",
+      "summary": "UG admission via JEE Advanced & JoSAA; PG M.Tech via GATE (COAP) and M.Sc via IIT JAM.",
+      "course_seats": {"B.Tech": "JoSAA Seat Matrix", "M.Tech": "COAP Seat Matrix", "M.Sc": "IIT JAM Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Bombay Financial Aid & Tuition Waiver",
+      "source_url": "https://acad.iitb.ac.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% SC/ST/PwD & <₹1L Income Tuition Waiver", "2/3rd Remission (₹1L–₹5L Income)", "Merit-cum-Means (MCM) + Alumni Named Scholarships", "MoE GATE ₹12,400/mo Assistantship"],
+      "summary": "Full SC/ST/PwD & <₹1L tuition waiver, 2/3rd income remission, MCM & alumni endowments, and MoE GATE stipends."
+    }
+  },
+  "IIT004": {
+    "college_name": "Indian Institute of Technology Kanpur",
+    "official_website": "https://www.iitk.ac.in/",
+    "admission_url": "https://www.iitk.ac.in/doaa/",
+    "nirf_rank": "NIRF Top 5 Engineering",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Kanpur Official Tuition & NIRF 2026 Report",
+      "source_url": "https://www.iitk.ac.in/data/nirf/nirf-2026/Engineering-2026.pdf",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹1,00,000/sem (Gen/OBC >₹5L; ₹33,333/sem ₹1L–₹5L; ₹0 SC/ST/PwD/<₹1L); M.Tech / M.Sc Tuition: ~₹5,000–₹25,000/sem (Regular M.Tech gets ₹12,400/mo stipend).",
+      "course_fee_slabs": [
+        {"course": "B.Tech (Gen/OBC >₹5L income, 4 Yrs)", "annual": "₹2,00,000 / year (₹1,00,000 / sem)", "total": "₹8,00,000 Tuition"},
+        {"course": "B.Tech (Income ₹1L–₹5L — 2/3rd Remission)", "annual": "₹66,666 / year", "total": "₹2,66,664 Tuition"},
+        {"course": "B.Tech (SC/ST/PwD & Income <₹1L)", "annual": "₹0 Tuition (100% Waiver)", "total": "₹0 Tuition"},
+        {"course": "M.Tech (GATE Regular, 2 Yrs)", "annual": "₹10,000 – ₹50,000 / year", "total": "Offset by ₹12,400/mo MoE stipend"},
+        {"course": "M.Sc (IIT JAM, 2 Yrs)", "annual": "₹10,000 – ₹25,000 / year", "total": "₹20,000 – ₹50,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "200000",
+        "M.Tech": "₹10,000–₹50,000/yr (GATE Regular)",
+        "M.Sc": "₹10,000–₹25,000/yr (JAM Regular)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Kanpur Halls of Residence",
+      "source_url": "https://www.iitk.ac.in/",
+      "verification_status": "Officially Published",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Residential Boys & Girls Halls (13+ Halls)",
+      "hostel_fee": "Approx. ₹20,000 – ₹25,000 / semester (~₹40,000 – ₹50,000 / year incl. establishment & mess advance)",
+      "mess_details": "Mandatory Hall of Residence dining mess billed per semester",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Fully residential Kanpur campus with Boys & Girls Halls of Residence (~₹20,000–₹25,000/sem incl. mess advance). Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Kanpur Students' Placement Office (SPO)",
+      "source_url": "https://spo.iitk.ac.in/assets/IIT%20Kanpur%20Placement%20Brochure%202026-27.pdf",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["Google", "Microsoft", "Jane Street", "Tower Research", "Qualcomm", "Goldman Sachs", "Databricks"],
+      "duration": "Penultimate-year Summer Internships + SURGE Undergraduate Research",
+      "stipend": "High corporate & quant stipends + 200+ PPO conversions",
+      "eligibility": "3rd-year B.Tech / Dual Degree & M.Tech students",
+      "summary": "IIT Kanpur SPO runs formal penultimate-year internship drives yielding 200+ Pre-Placement Offers (PPOs) alongside IITK SURGE funded research internships."
+    },
+    "placements": {
+      "academic_year": "2024-25",
+      "source_title": "IIT Kanpur Placement Brochure 2026-27 & NIRF Report",
+      "source_url": "https://spo.iitk.ac.in/assets/IIT%20Kanpur%20Placement%20Brochure%202026-27.pdf",
+      "verification_status": "Officially Verified",
+      "highest_package": "₹1.20+ Crore PA",
+      "average_package": "₹24.87 LPA (Overall Average) | CSE Avg ~₹41+ LPA",
+      "median_package": "₹20.00 LPA (Overall) | ₹15.70 LPA (NIRF Verified cycle)",
+      "students_placed": "1,100–1,200+ offers (552 in NIRF UG batch cycle)",
+      "placement_percentage": "~85%+ participating batch placement",
+      "top_recruiters": ["Google", "Microsoft", "Apple", "Databricks", "Oracle", "Qualcomm", "Intel", "Texas Instruments", "Amazon", "Jane Street", "Tower Research", "Graviton", "Goldman Sachs", "Morgan Stanley", "Deutsche Bank", "McKinsey", "BCG", "Bain", "Accenture", "Micron", "Reliance"],
+      "avg_lpa_num": "24.87",
+      "hi_lpa_num": "120.00",
+      "summary": "1,100–1,200+ offers; overall average ₹24.87 LPA (median ₹20 LPA; CSE avg ~₹41+ LPA); highest ₹1.2 Cr+. Recruiters: Google, Microsoft, Databricks, Jane Street, Tower Research, Goldman Sachs, Qualcomm, Intel."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Kanpur Academic Affairs & JoSAA",
+      "source_url": "https://www.iitk.ac.in/doaa/",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Advanced (JoSAA)", "GATE (COAP)", "IIT JAM"],
+      "eligibility": "B.Tech: 10+2 PCM + JEE Advanced; M.Tech: B.E./B.Tech + GATE; M.Sc: B.Sc + IIT JAM.",
+      "summary": "B.Tech admissions via JEE Advanced (JoSAA); M.Tech via GATE (COAP); M.Sc via IIT JAM.",
+      "course_seats": {"B.Tech": "JoSAA Seat Matrix", "M.Tech": "COAP Seat Matrix", "M.Sc": "IIT JAM Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Kanpur Tuition Waivers & Donor Scholarships",
+      "source_url": "https://www.iitk.ac.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% SC/ST/PwD & <₹1L Tuition Waiver", "2/3rd Tuition Remission (₹1L–₹5L Income)", "Merit-cum-Means (MCM)", "Free-Basic-Mess for SC/ST"],
+      "summary": "100% tuition remission for SC/ST/PwD/<₹1L income, 2/3rd remission (₹1L–₹5L), MCM & SC/ST Free Basic Mess support."
+    }
+  },
+  "IIT005": {
+    "college_name": "Indian Institute of Technology Kharagpur",
+    "official_website": "https://www.iitkgp.ac.in/",
+    "admission_url": "https://www.iitkgp.ac.in/",
+    "nirf_rank": "NIRF Top 5 Engineering · NIRF Overall 2026 PDF",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Kharagpur Academic & NIRF 2026 Fee Schedule",
+      "source_url": "https://www.iitkgp.ac.in/assets/pdf/nirf26_overall.pdf",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹1,00,000/sem (Gen/OBC >₹5L; ₹33,333/sem ₹1L–₹5L; ₹0 SC/ST/PwD/<₹1L); M.Tech/M.Sc: ~₹5,000–₹25,000/sem (Regular M.Tech gets ₹12,400/mo stipend).",
+      "course_fee_slabs": [
+        {"course": "B.Tech (Gen/OBC >₹5L income, 4 Yrs)", "annual": "₹2,00,000 / year (₹1,00,000 / sem)", "total": "₹8,00,000 Tuition"},
+        {"course": "B.Tech (Income ₹1L–₹5L — 2/3rd Waiver)", "annual": "₹66,666 / year", "total": "₹2,66,664 Tuition"},
+        {"course": "B.Tech (SC/ST/PwD & Income <₹1L)", "annual": "₹0 Tuition (100% Waiver)", "total": "₹0 Tuition"},
+        {"course": "M.Tech (GATE Regular, 2 Yrs)", "annual": "₹10,000 – ₹50,000 / year", "total": "Offset by ₹12,400/mo MoE stipend"},
+        {"course": "M.Sc (IIT JAM, 2 Yrs)", "annual": "₹10,000 – ₹25,000 / year", "total": "₹20,000 – ₹50,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "200000",
+        "M.Tech": "₹10,000–₹50,000/yr (GATE Regular)",
+        "M.Sc": "₹10,000–₹25,000/yr (JAM Regular)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Kharagpur Hall Management Centre (HMC)",
+      "source_url": "https://www.iitkgp.ac.in/",
+      "verification_status": "Officially Published",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Residential Boys & Girls Halls of Residence (21+ Halls)",
+      "hostel_fee": "Approx. ₹20,000 – ₹28,000 / semester (~₹40,000 – ₹56,000 / year incl. mess & hall establishment)",
+      "mess_details": "Mandatory residential dining halls per Hall of Residence",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Fully residential Kharagpur campus with 21+ Boys & Girls Halls (~₹20,000–₹28,000/sem incl. mess advance). Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2025-26",
+      "source_title": "IIT Kharagpur Career Development Centre (CDC)",
+      "source_url": "https://www.iitkgp.ac.in/assets/pdf/nirf26_overall.pdf",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Google", "Microsoft", "Goldman Sachs", "Apple", "Qualcomm", "Tata Steel", "Bain"],
+      "duration": "CDC Mandatory Summer Internship (May–July)",
+      "stipend": "Paid industrial internships driving 450+ annual PPOs",
+      "eligibility": "Penultimate-year B.Tech, Dual Degree & M.Tech registered with CDC",
+      "summary": "Career Development Centre (CDC) orchestrates one of India's largest campus internship seasons, converting 450+ summer internships into Pre-Placement Offers."
+    },
+    "placements": {
+      "academic_year": "2024-25",
+      "source_title": "IIT Kharagpur CDC & NIRF 2026 Overall Report",
+      "source_url": "https://www.iitkgp.ac.in/assets/pdf/nirf26_overall.pdf",
+      "verification_status": "Officially Verified",
+      "highest_package": "₹2.44 Crore PA (International / Quant & Tech Peak)",
+      "average_package": "₹19.00 LPA – ₹24.00 LPA (Overall) | PG Median ₹14–₹16 LPA",
+      "median_package": "₹20.00–₹22.00 LPA (B.Tech CDC) | ₹15.00 LPA (NIRF 699 placed cycle)",
+      "students_placed": "1,500+ Phase-1 offers (450+ PPOs)",
+      "placement_percentage": "~80%+ across participating batches",
+      "top_recruiters": ["Google", "Microsoft", "Apple", "Databricks", "Oracle", "Qualcomm", "Intel", "Amazon", "Flipkart", "Jane Street", "Goldman Sachs", "Morgan Stanley", "McKinsey", "BCG", "Bain", "PwC", "EY", "Tata Steel", "Schlumberger", "Bajaj Auto", "BPCL"],
+      "avg_lpa_num": "19.80",
+      "hi_lpa_num": "244.00",
+      "summary": "1,500+ Phase-1 offers (450+ PPOs); average ₹19–₹24 LPA (UG median ₹20–₹22 LPA; NIRF verified ₹15 LPA across 699 cycle); peak ₹2.44 Cr PA. Recruiters: Google, Microsoft, Apple, Goldman Sachs, Tata Steel, BCG."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Kharagpur & JoSAA / GATE / JAM Portals",
+      "source_url": "https://josaa.nic.in/",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Advanced (JoSAA)", "GATE (COAP)", "IIT JAM"],
+      "eligibility": "B.Tech: 10+2 PCM + JEE Advanced; M.Tech: B.E./B.Tech + GATE; M.Sc: B.Sc + IIT JAM.",
+      "summary": "B.Tech via JEE Advanced + JoSAA counseling; M.Tech via GATE (COAP); M.Sc via IIT JAM.",
+      "course_seats": {"B.Tech": "JoSAA Seat Matrix", "M.Tech": "COAP Seat Matrix", "M.Sc": "IIT JAM Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "IIT Kharagpur Scholarships & Tuition Waiver",
+      "source_url": "https://www.iitkgp.ac.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% SC/ST/PwD & <₹1L Tuition Waiver", "2/3rd Remission (₹1L–₹5L Income)", "Merit-cum-Means (MCM) + Endowment Funds", "MoE GATE ₹12,400/mo Assistantship"],
+      "summary": "Standard IIT tuition waivers (100% SC/ST/PwD/<₹1L; 2/3rd ₹1L–₹5L) plus MCM and endowment awards."
+    }
+  },
+  "NIT001": {
+    "college_name": "National Institute of Technology Tiruchirappalli",
+    "official_website": "https://www.nitt.edu/",
+    "admission_url": "https://www.nitt.edu/home/admissions/",
+    "nirf_rank": "NIRF #1 NIT · Top 10 Engineering",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Trichy Official Fee Schedule & NIRF 2026 PDF",
+      "source_url": "https://www.nitt.edu/home/academics/nirf/1.%20NIRF%202026_IR-O-U-0467_Overall.pdf",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹62,500/sem (~₹5.00L total for 4 yrs; 100% waiver for SC/ST/PwD/<₹1L; 2/3rd waiver ₹1L–₹5L); M.Tech/MCA/MBA Tuition: ₹35,000/sem (~₹1.40L total); M.Sc Tuition: ₹7,500/sem (~₹30,000 total).",
+      "course_fee_slabs": [
+        {"course": "B.Tech (Gen/OBC >₹5L income, 4 Yrs)", "annual": "₹1,25,000 / year (₹62,500 / sem)", "total": "₹5,00,000 Tuition"},
+        {"course": "B.Tech (Income ₹1L–₹5L — 2/3rd Waiver)", "annual": "₹41,666 / year", "total": "₹1,66,664 Tuition"},
+        {"course": "B.Tech (SC/ST/PwD & Income <₹1L)", "annual": "₹0 Tuition (100% Waiver)", "total": "₹0 Tuition"},
+        {"course": "M.Tech / MCA / MBA (PG, 2-3 Yrs)", "annual": "₹70,000 / year (₹35,000 / sem)", "total": "₹1,40,000 Tuition (2 yrs)"},
+        {"course": "M.Sc (IIT JAM, 2 Yrs)", "annual": "₹15,000 / year (₹7,500 / sem)", "total": "₹30,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "125000",
+        "M.Tech": "₹70,000/yr (₹35,000/sem)",
+        "M.Sc": "₹15,000/yr (₹7,500/sem)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Trichy Hostels & Mess Official Fee PDF (2026-27)",
+      "source_url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/Hostel_Fees_For_Evensem_2026-27.pdf",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Residential Boys & Girls Hostels (Garnet, Opal, etc.)",
+      "hostel_fee": "~₹46,000 – ₹52,000 / year (incl. hostel est., rent, electricity & ₹22,000–₹24,000 per-sem mess advance)",
+      "mess_details": "Dedicated vegetarian/non-vegetarian residential messes (~₹22,000–₹24,000/sem advance)",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Official 2026-27 NIT Trichy Hostels & Mess PDF confirms ~₹46,000–₹52,000/yr combined hostel + mess outlay across Boys & Girls hostels. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026",
+      "source_title": "NIT Trichy Training & Placement Cell",
+      "source_url": "https://www.nitt.edu/home/academics/nirf/",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Google", "Microsoft", "Amazon", "Qualcomm", "Texas Instruments", "Goldman Sachs"],
+      "duration": "Mandatory 8-week Summer Internship after 6th Semester",
+      "stipend": "Paid industrial internships (company-dependent)",
+      "eligibility": "3rd-year B.Tech & PG students registered with T&P",
+      "summary": "Active summer internship season in Tech, Core Semiconductor & BFSI converting strongly into Phase-1 Pre-Placement Offers."
+    },
+    "placements": {
+      "academic_year": "2024-25",
+      "source_title": "NIT Trichy NIRF 2026 Report & Placement Data",
+      "source_url": "https://www.nitt.edu/home/academics/nirf/1.%20NIRF%202026_IR-O-U-0467_Overall.pdf",
+      "verification_status": "Officially Verified",
+      "highest_package": "₹50.00 LPA – ₹1.00+ Crore PA (International included)",
+      "average_package": "₹13.50 LPA – ₹15.00 LPA (CSE Avg ₹25+ LPA)",
+      "median_package": "₹9.75 LPA (NIRF 573 placed overall UG/PG cycle)",
+      "students_placed": "573+ (NIRF documented count)",
+      "placement_percentage": "~88% – 90% B.Tech",
+      "top_recruiters": ["Google", "Microsoft", "Amazon", "Apple", "Goldman Sachs", "JP Morgan", "Qualcomm", "Texas Instruments", "ExxonMobil", "ISRO", "Oracle"],
+      "avg_lpa_num": "15.76",
+      "hi_lpa_num": "52.00",
+      "summary": "Average ₹13.5–₹15.76 LPA (CSE ₹25+ LPA; NIRF verified median ₹9.75 LPA across 573 placed); highest ₹50+ LPA to ₹1 Cr+. Top recruiters: Google, Microsoft, Amazon, Apple, Goldman Sachs, Qualcomm, Texas Instruments, ISRO."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Trichy JoSAA / CSAB / CCMT / CCMN Admissions",
+      "source_url": "https://www.nitt.edu/home/admissions/",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Main (JoSAA / CSAB)", "GATE (CCMT)", "IIT JAM (CCMN)", "NIMCET (MCA)"],
+      "eligibility": "B.Tech: 10+2 PCM (75% or top 20%ile) + JEE Main; M.Tech: GATE + CCMT; M.Sc: JAM + CCMN.",
+      "summary": "B.Tech via JEE Main (JoSAA/CSAB); M.Tech via GATE (CCMT); M.Sc via IIT JAM (CCMN); MCA via NIMCET.",
+      "course_seats": {"B.Tech": "JoSAA/CSAB Seat Matrix", "M.Tech": "CCMT Seat Matrix", "M.Sc": "CCMN Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Trichy Tuition Remission & NSP",
+      "source_url": "https://www.nitt.edu/home/admissions/",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% SC/ST/PwD & <₹1L Tuition Waiver", "2/3rd Remission (Income ₹1L–₹5L)", "NSP Central Sector & State Post-Matric Schemes", "MoE GATE ₹12,400/mo Stipend"],
+      "summary": "100% SC/ST/PwD & <₹1L income tuition waiver, 2/3rd remission (₹1L–₹5L), NSP Central scholarships, and GATE M.Tech stipends."
+    }
+  },
+  "NIT002": {
+    "college_name": "National Institute of Technology Rourkela",
+    "official_website": "https://www.nitrkl.ac.in/",
+    "admission_url": "https://www.nitrkl.ac.in/Academic/Admission/",
+    "nirf_rank": "NIRF Top 20 Engineering",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Rourkela Official Fee Notice & NIRF 2026 PDF",
+      "source_url": "https://www.nitrkl.ac.in/docs/Documents/Ranking/NIRF2026/Overall-2026.pdf",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹62,500/sem (₹1,36,000 1st sem incl. one-time+mess; ~₹1,11,000/sem thereafter; full SC/ST/PwD/<₹1L waiver); M.Tech & M.Sc Tuition: ₹7,500/sem (~₹40,000–₹57,000/sem incl. hostel+mess).",
+      "course_fee_slabs": [
+        {"course": "B.Tech Tuition (Gen/OBC >₹5L income, 4 Yrs)", "annual": "₹1,25,000 Tuition/yr (~₹2.22L–₹2.47L/yr w/ hostel+mess)", "total": "₹5,00,000 Tuition"},
+        {"course": "B.Tech (Income ₹1L–₹5L — 2/3rd Waiver)", "annual": "₹41,666 Tuition / year", "total": "₹1,66,664 Tuition"},
+        {"course": "B.Tech (SC/ST/PwD & Income <₹1L)", "annual": "₹0 Tuition (100% Waiver)", "total": "₹0 Tuition"},
+        {"course": "M.Tech (GATE Regular, 2 Yrs)", "annual": "₹15,000 Tuition/yr (₹7,500/sem) + Hostel/Mess", "total": "₹30,000 Tuition (offset by GATE stipend)"},
+        {"course": "M.Sc (IIT JAM, 2 Yrs)", "annual": "₹15,000 Tuition/yr (₹7,500/sem)", "total": "₹30,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "125000",
+        "M.Tech": "₹15,000/yr tuition (₹7,500/sem)",
+        "M.Sc": "₹15,000/yr tuition (₹7,500/sem)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Rourkela Halls of Residence Announcement (2026)",
+      "source_url": "https://www.nitrkl.ac.in/docs/Announcement/14072026180430277.pdf",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Residential Boys & Girls Halls of Residence",
+      "hostel_fee": "~₹32,000 – ₹48,000 / semester combined hostel establishment & mess advance",
+      "mess_details": "Mandatory dining messes across Halls of Residence",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "Fully residential Boys & Girls Halls of Residence in Rourkela; semester hostel + mess advance (~₹32,000–₹48,000/sem) included in standard semester fee structure. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026-27",
+      "source_title": "NITR Summer Internship Programme",
+      "source_url": "https://www.nitrkl.ac.in/",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["Microsoft", "Google", "Tata Steel", "Qualcomm", "Oracle", "NITR Research Labs"],
+      "duration": "Mandatory Summer Internship + NITR Summer Research Internship Programme",
+      "stipend": "Paid industrial internships + institute fellowships where applicable",
+      "eligibility": "3rd-year B.Tech & PG students",
+      "summary": "NIT Rourkela conducts both corporate campus internships and the NITR Summer Internship Programme across engineering & sciences."
+    },
+    "placements": {
+      "academic_year": "2024-25",
+      "source_title": "NIT Rourkela NIRF 2026 Overall Report",
+      "source_url": "https://www.nitrkl.ac.in/docs/Documents/Ranking/NIRF2026/Overall-2026.pdf",
+      "verification_status": "Officially Verified",
+      "highest_package": "₹50.00 LPA – ₹80.00+ LPA",
+      "average_package": "₹12.00 LPA – ₹14.00 LPA",
+      "median_package": "₹12.50 LPA (NIRF 379 placed cycle)",
+      "students_placed": "379+ (NIRF subset) / 1,200+ overall offers",
+      "placement_percentage": "~85%+",
+      "top_recruiters": ["Microsoft", "Google", "Adobe", "Deloitte", "Tata Steel", "Schlumberger", "Qualcomm", "Oracle", "Infosys", "L&T"],
+      "avg_lpa_num": "15.25",
+      "hi_lpa_num": "80.00",
+      "summary": "Average ₹12–₹15.25 LPA (NIRF verified median ₹12.50 LPA); highest ₹50–₹80+ LPA. Recruiters: Microsoft, Google, Adobe, Deloitte, Tata Steel, Schlumberger, Qualcomm, Oracle."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Rourkela JoSAA / CCMT / CCMN",
+      "source_url": "https://josaa.nic.in/",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Main (JoSAA / CSAB)", "GATE (CCMT)", "IIT JAM (CCMN)"],
+      "eligibility": "B.Tech: 10+2 PCM + JEE Main; M.Tech: GATE + CCMT; M.Sc: JAM + CCMN.",
+      "summary": "B.Tech via JEE Main (JoSAA/CSAB); M.Tech via GATE (CCMT); M.Sc via IIT JAM (CCMN).",
+      "course_seats": {"B.Tech": "JoSAA Seat Matrix", "M.Tech": "CCMT Seat Matrix", "M.Sc": "CCMN Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Rourkela Remission & NSP",
+      "source_url": "https://www.nitrkl.ac.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% SC/ST/PwD & <₹1L Tuition Waiver", "2/3rd Remission (₹1L–₹5L Income)", "NSP Central & State Scholarships", "GATE M.Tech Assistantship"],
+      "summary": "Full tuition waiver for SC/ST/PwD/<₹1L income, 2/3rd remission (₹1L–₹5L), and NSP Central scholarships."
+    }
+  },
+  "NIT003": {
+    "college_name": "National Institute of Technology Karnataka, Surathkal",
+    "official_website": "https://www.nitk.ac.in/",
+    "admission_url": "https://www.nitk.ac.in/Academic_Admissions",
+    "nirf_rank": "NIRF Top 15 Engineering",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "NITK Surathkal Official Fee Structure",
+      "source_url": "https://www.nitk.ac.in/",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹62,500/sem (~₹5.94L total 4-yr day scholar / ~₹6.58L hosteller incl. academic fees; full SC/ST/PwD/<₹1L waiver); M.Tech/MCA: ₹35,000/sem; M.Sc: ₹7,500–₹35,000/sem.",
+      "course_fee_slabs": [
+        {"course": "B.Tech (Gen/OBC >₹5L income, 4 Yrs)", "annual": "₹1,25,000 Tuition/yr (4-yr total ~₹5.94L academic / ~₹6.58L hosteller)", "total": "₹5,00,000 Tuition"},
+        {"course": "B.Tech (Income ₹1L–₹5L — 2/3rd Waiver)", "annual": "₹41,666 Tuition / year", "total": "₹1,66,664 Tuition"},
+        {"course": "B.Tech (SC/ST/PwD & Income <₹1L)", "annual": "₹0 Tuition (100% Waiver)", "total": "₹0 Tuition"},
+        {"course": "M.Tech / MCA (PG, 2-3 Yrs)", "annual": "₹70,000 / year (₹35,000 / sem)", "total": "₹1,40,000 Tuition (2 yrs)"},
+        {"course": "M.Sc (Physics / Chemistry / Maths, 2 Yrs)", "annual": "₹15,000 – ₹70,000 / year", "total": "₹30,000 – ₹1,40,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "125000",
+        "M.Tech": "₹70,000/yr (₹35,000/sem)",
+        "M.Sc": "₹15,000–₹70,000/yr"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "NITK Surathkal Hostels & Mess Charges",
+      "source_url": "https://www.nitk.ac.in/",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Residential Boys & Girls Hostels (Beachfront Campus)",
+      "hostel_fee": "Room rent/trust fees ~₹8,000–₹12,000 + Mess advance ~₹22,000/sem (~₹60,000–₹68,000/yr combined)",
+      "mess_details": "Mandatory hostel blocks & dining messes across Boys & Girls blocks",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "On-campus Boys & Girls hostels at Surathkal; room/trust fees ~₹8,000–₹12,000 + mess advance ~₹22,000/sem (~₹60,000–₹68,000/yr). Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2026",
+      "source_title": "NITK CDC & DST-SERB / Corporate Summer Internships",
+      "source_url": "https://www.nitk.ac.in/",
+      "verification_status": "Officially Verified",
+      "companies_or_partners": ["Uber", "Amazon", "DE Shaw", "Goldman Sachs", "Cisco", "Intel", "Samsung"],
+      "duration": "Summer Internship Season + DST-SERB Project Internships",
+      "stipend": "High corporate & research stipends",
+      "eligibility": "3rd-year B.Tech & PG students",
+      "summary": "NITK Surathkal hosts robust summer corporate internship drives (Uber, DE Shaw, Goldman Sachs, Cisco, Intel) alongside DST-SERB funded project internships."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "NITK Surathkal Placement Overview",
+      "source_url": "https://www.nitk.ac.in/",
+      "verification_status": "Officially Published",
+      "highest_package": "₹50.00+ LPA to ₹1.50 Crore PA (International)",
+      "average_package": "₹14.00 LPA – ₹16.00 LPA",
+      "median_package": "₹14.00 LPA – ₹15.00 LPA",
+      "students_placed": "900+ campus offers across B.Tech & PG",
+      "placement_percentage": "~87% – 93% B.Tech",
+      "top_recruiters": ["Uber", "Amazon", "DE Shaw", "Goldman Sachs", "Cisco", "Intel", "Samsung", "Morgan Stanley", "TCS", "Adobe"],
+      "avg_lpa_num": "15.00",
+      "hi_lpa_num": "150.00",
+      "summary": "Average ₹14–₹16 LPA (among highest NITs); top international packages ₹50+ LPA to ₹1.5 Cr PA. Recruiters: Uber, Amazon, DE Shaw, Goldman Sachs, Cisco, Intel, Samsung, Morgan Stanley."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "NITK Admissions & JoSAA",
+      "source_url": "https://www.nitk.ac.in/Academic_Admissions",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Main (JoSAA / CSAB)", "GATE (CCMT)", "IIT JAM (CCMN)"],
+      "eligibility": "B.Tech: 10+2 PCM + JEE Main; M.Tech: GATE + CCMT; M.Sc: JAM + CCMN.",
+      "summary": "B.Tech via JEE Main (JoSAA/CSAB); M.Tech via GATE (CCMT); M.Sc via IIT JAM (CCMN).",
+      "course_seats": {"B.Tech": "JoSAA Seat Matrix", "M.Tech": "CCMT Seat Matrix", "M.Sc": "CCMN Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "NITK Remission & NSP",
+      "source_url": "https://www.nitk.ac.in/",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% SC/ST/PwD & <₹1L Tuition Waiver", "2/3rd Remission (₹1L–₹5L Income)", "NSP Central Schemes", "GATE M.Tech Stipend"],
+      "summary": "Full tuition waiver for SC/ST/PwD & <₹1L income, 2/3rd remission (₹1L–₹5L), plus NSP Central scholarships."
+    }
+  },
+  "NIT004": {
+    "college_name": "National Institute of Technology Calicut",
+    "official_website": "https://nitc.ac.in/",
+    "admission_url": "https://nitc.ac.in/admissions",
+    "nirf_rank": "NIRF Top 25 Engineering",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Calicut Official Fee Schedule",
+      "source_url": "https://nitc.ac.in/",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹62,500/sem (~₹5.00L total 4 yrs; 100% SC/ST/PwD/<₹1L waiver; 2/3rd ₹1L–₹5L); M.Tech: ~₹35,000/sem; M.Sc: ~₹7,500/sem (~₹30,000 total).",
+      "course_fee_slabs": [
+        {"course": "B.Tech / B.Arch (Gen/OBC >₹5L income, 4-5 Yrs)", "annual": "₹1,25,000 Tuition/yr (₹62,500 / sem)", "total": "₹5,00,000 Tuition (B.Tech)"},
+        {"course": "B.Tech (Income ₹1L–₹5L — 2/3rd Waiver)", "annual": "₹41,666 Tuition / year", "total": "₹1,66,664 Tuition"},
+        {"course": "B.Tech (SC/ST/PwD & Income <₹1L)", "annual": "₹0 Tuition (100% Waiver)", "total": "₹0 Tuition"},
+        {"course": "M.Tech / MBA (PG, 2 Yrs)", "annual": "₹70,000 / year (₹35,000 / sem)", "total": "₹1,40,000 Tuition"},
+        {"course": "M.Sc (IIT JAM, 2 Yrs)", "annual": "₹15,000 / year (₹7,500 / sem)", "total": "₹30,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "125000",
+        "M.Tech": "₹70,000/yr (₹35,000/sem)",
+        "M.Sc": "₹15,000/yr (₹7,500/sem)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Calicut Hostels & Fees Schedule",
+      "source_url": "https://nitc.ac.in/",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Residential Boys & Girls Hostels (Hostel Expansion PPP Ongoing)",
+      "hostel_fee": "Hostel establishment ~₹13,000 + seat rent ~₹12,000 + mess advance ~₹20,000–₹25,000/sem (~₹65,000–₹75,000/yr)",
+      "mess_details": "Mandatory residential dining messes billed via semester mess advance",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "On-campus Boys & Girls hostels; establishment ~₹13,000 + seat rent ~₹12,000 + mess advance ~₹20,000–₹25,000/sem. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2025-26",
+      "source_title": "NIT Calicut Centre for Career Development (CCD)",
+      "source_url": "https://nitc.ac.in/",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Qualcomm", "Intel", "SAP Labs", "JP Morgan Chase", "Goldman Sachs"],
+      "duration": "Mandatory Summer Internship (6-8+ weeks after 6th Sem)",
+      "stipend": "Paid industrial internships (company-dependent)",
+      "eligibility": "B.Tech & PG students registered with CCD",
+      "summary": "NIT Calicut CCD coordinates summer internships in semiconductors, software, and automotive core firms leading to PPO offers."
+    },
+    "placements": {
+      "academic_year": "2025-26",
+      "source_title": "NIT Calicut Placement Overview & NIRF",
+      "source_url": "https://nitc.ac.in/",
+      "verification_status": "Officially Published",
+      "highest_package": "₹50.00 LPA – ₹1.50 Crore PA",
+      "average_package": "₹11.00 LPA – ₹13.00 LPA",
+      "median_package": "₹12.50 LPA (NIRF)",
+      "students_placed": "900+ offers across UG & PG",
+      "placement_percentage": "~82% – 86%",
+      "top_recruiters": ["Qualcomm", "Intel", "SAP Labs", "JP Morgan Chase", "Bajaj Auto", "Eaton", "Goldman Sachs"],
+      "avg_lpa_num": "12.50",
+      "hi_lpa_num": "150.00",
+      "summary": "Average ₹11–₹13 LPA (NIRF median ₹12.50 LPA); highest ₹50 LPA–₹1.5 Cr PA. Recruiters: Qualcomm, Intel, SAP Labs, JP Morgan Chase, Bajaj Auto, Eaton, Goldman Sachs."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Calicut JoSAA / CCMT / CCMN",
+      "source_url": "https://nitc.ac.in/admissions",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Main (JoSAA / CSAB)", "GATE (CCMT)", "IIT JAM (CCMN)"],
+      "eligibility": "B.Tech: 10+2 PCM + JEE Main; M.Tech: GATE + CCMT; M.Sc: JAM + CCMN.",
+      "summary": "B.Tech via JEE Main (JoSAA/CSAB); M.Tech via GATE (CCMT); M.Sc via IIT JAM (CCMN).",
+      "course_seats": {"B.Tech": "JoSAA Seat Matrix", "M.Tech": "CCMT Seat Matrix", "M.Sc": "CCMN Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Calicut Scholarships & Awards",
+      "source_url": "https://nitc.ac.in/scholarship-and-awards",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% SC/ST/PwD & <₹1L Tuition Waiver", "2/3rd Remission (₹1L–₹5L Income)", "NSP Central Schemes & Institute Awards"],
+      "summary": "100% SC/ST/PwD/<₹1L tuition remission, 2/3rd income remission, NSP schemes, and NITC alumni scholarships."
+    }
+  },
+  "NIT005": {
+    "college_name": "National Institute of Technology Warangal",
+    "official_website": "https://www.nitw.ac.in/",
+    "admission_url": "https://www.nitw.ac.in/admissions",
+    "nirf_rank": "NIRF Top 25 Engineering · Established 1959",
+    "fees": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Warangal Official Fee Schedule & JoSAA",
+      "source_url": "https://www.nitw.ac.in/",
+      "verification_status": "Officially Verified",
+      "summary": "B.Tech Tuition: ₹62,500/sem (4-yr total academic+boarding ~₹8.4L–₹8.5L; 100% waiver for SC/ST/PwD/<₹1L; 2/3rd waiver ₹1L–₹5L); M.Tech/MBA: ₹35,000/sem; M.Sc: ₹7,500/sem.",
+      "course_fee_slabs": [
+        {"course": "B.Tech (Gen/OBC >₹5L income, 4 Yrs)", "annual": "₹1,25,000 Tuition/yr (Total 4-yr w/ hostel+mess ~₹8.4L–₹8.5L)", "total": "₹5,00,000 Tuition"},
+        {"course": "B.Tech (Income ₹1L–₹5L — 2/3rd Waiver)", "annual": "₹41,666 Tuition / year", "total": "₹1,66,664 Tuition"},
+        {"course": "B.Tech (SC/ST/PwD & Income <₹1L)", "annual": "₹0 Tuition (100% Waiver)", "total": "₹0 Tuition"},
+        {"course": "M.Tech / MBA (PG, 2 Yrs)", "annual": "₹70,000 / year (₹35,000 / sem)", "total": "₹1,40,000 Tuition"},
+        {"course": "M.Sc (IIT JAM, 2 Yrs)", "annual": "₹15,000 / year (₹7,500 / sem)", "total": "₹30,000 Tuition"}
+      ],
+      "course_tuition_map": {
+        "B.Tech": "125000",
+        "M.Tech": "₹70,000/yr (₹35,000/sem)",
+        "M.Sc": "₹15,000/yr (₹7,500/sem)"
+      }
+    },
+    "hostel": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Warangal DOSA / Hostel & Mess Fee Schedule",
+      "source_url": "https://www.nitw.ac.in/dosa/",
+      "verification_status": "Officially Verified",
+      "facility_exists": true,
+      "hostel_type": "On-Campus Residential Boys & Girls Hostels (1.8k Ultra Mega Hostel & Ladies Blocks)",
+      "hostel_fee": "~₹28,000 – ₹31,000 / semester (~₹56,000 – ₹62,000 / year incl. maintenance, utilities & mess advance)",
+      "mess_details": "Mandatory residential dining messes billed via semester advance",
+      "vacancies_status": "Current hostel vacancies were not published in the available official sources.",
+      "summary": "On-campus Boys & Girls residential hostels including 1.8k Mega Hostel; combined hostel & mess outlay ~₹28,000–₹31,000/sem. Current hostel vacancies were not published in the available official sources."
+    },
+    "internships": {
+      "academic_year": "2025-26",
+      "source_title": "NIT Warangal Centre for Career Planning & Development (CCPD)",
+      "source_url": "https://www.nitw.ac.in/placements",
+      "verification_status": "Officially Published",
+      "companies_or_partners": ["Atlassian", "Oracle", "Amazon", "Flipkart", "Nvidia", "Qualcomm"],
+      "duration": "Mandatory 6-8 week Summer Internship after 3rd year (6th Sem)",
+      "stipend": "Paid industrial internships (company-dependent)",
+      "eligibility": "B.Tech & PG students registered with NITW CCPD",
+      "summary": "NITW CCPD conducts summer internship drives with top product & semiconductor firms (Atlassian, Oracle, Amazon, Nvidia, Qualcomm) generating strong Phase-1 PPOs."
+    },
+    "placements": {
+      "academic_year": "2024-25",
+      "source_title": "NIT Warangal Placements & NIRF Data",
+      "source_url": "https://www.nitw.ac.in/placements",
+      "verification_status": "Officially Published",
+      "highest_package": "₹88.00 LPA – ₹1.00+ Crore PA",
+      "average_package": "₹12.50 LPA – ₹14.20 LPA",
+      "median_package": "₹14.20 LPA (NIRF)",
+      "students_placed": "1,000+ annual offers",
+      "placement_percentage": "~85%+ B.Tech",
+      "top_recruiters": ["Atlassian", "Oracle", "Amazon", "Flipkart", "Nvidia", "Qualcomm", "Tata Motors"],
+      "avg_lpa_num": "14.20",
+      "hi_lpa_num": "88.00",
+      "summary": "Average ₹12.5–₹14.2 LPA (NIRF median ₹14.20 LPA); highest ₹88 LPA–₹1 Cr PA. Recruiters: Atlassian, Oracle, Amazon, Flipkart, Nvidia, Qualcomm, Tata Motors."
+    },
+    "admissions": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Warangal JoSAA / CCMT / CCMN",
+      "source_url": "https://josaa.nic.in/",
+      "portal_url": "https://josaa.nic.in/",
+      "verification_status": "Officially Verified",
+      "entrance_exams": ["JEE Main (JoSAA / CSAB)", "GATE (CCMT)", "IIT JAM (CCMN)"],
+      "eligibility": "B.Tech: 10+2 PCM + JEE Main; M.Tech: GATE + CCMT; M.Sc: JAM + CCMN.",
+      "summary": "B.Tech via JEE Main (JoSAA/CSAB); M.Tech via GATE (CCMT); M.Sc via IIT JAM (CCMN).",
+      "course_seats": {"B.Tech": "JoSAA Seat Matrix", "M.Tech": "CCMT Seat Matrix", "M.Sc": "CCMN Seat Matrix"}
+    },
+    "scholarships": {
+      "academic_year": "2026-27",
+      "source_title": "NIT Warangal Remission & NSP",
+      "source_url": "https://www.nitw.ac.in/dosa/",
+      "verification_status": "Officially Verified",
+      "schemes": ["100% SC/ST/PwD & <₹1L Tuition Waiver", "2/3rd Remission (₹1L–₹5L Income)", "NSP Central & State Scholarships", "GATE M.Tech Assistantship"],
+      "summary": "Full tuition waiver for SC/ST/PwD/<₹1L income, 2/3rd remission (₹1L–₹5L), NSP schemes, and GATE M.Tech stipends."
+    }
+  }
+}

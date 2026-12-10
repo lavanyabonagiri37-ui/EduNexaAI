@@ -1,0 +1,136 @@
+{
+  "model_version": "edunexa-linearsvc-v3.1-20261209-040615",
+  "trained_at": "2026-12-09T04:06:15.157097+00:00",
+  "intents": [
+    {
+      "intent": "college_discovery",
+      "description": "Discovering, listing, or asking for an overview of colleges or universities",
+      "pattern_count": 65
+    },
+    {
+      "intent": "btech_mtech_courses",
+      "description": "B.Tech, M.Tech, and engineering branch availability and duration",
+      "pattern_count": 67
+    },
+    {
+      "intent": "degree_courses",
+      "description": "UG/PG degree courses (B.Sc, B.Com, BBA, BCA, B.A., M.Sc, MCA, MBA)",
+      "pattern_count": 68
+    },
+    {
+      "intent": "college_fees",
+      "description": "Course-wise tuition fees, semester costs, and academic charges",
+      "pattern_count": 63
+    },
+    {
+      "intent": "hostel_fees",
+      "description": "Hostel room rent, mess bill, and annual accommodation charges",
+      "pattern_count": 47
+    },
+    {
+      "intent": "hostel_availability",
+      "description": "Boys and girls hostel existence, applications open status, rules, and vacancies",
+      "pattern_count": 49
+    },
+    {
+      "intent": "admissions",
+      "description": "Admission process, portals, documents, and counselling pathways",
+      "pattern_count": 56
+    },
+    {
+      "intent": "eligibility",
+      "description": "Academic eligibility criteria, 10+2 requirements, and intake rules",
+      "pattern_count": 51
+    },
+    {
+      "intent": "placements",
+      "description": "Placement packages (highest, average, median), placement rate, and statistics",
+      "pattern_count": 53
+    },
+    {
+      "intent": "recruiting_companies",
+      "description": "Hiring companies, top campus recruiters, and visiting employers",
+      "pattern_count": 40
+    },
+    {
+      "intent": "internships",
+      "description": "Internship programs, partner companies, stipends, duration, and PPOs",
+      "pattern_count": 49
+    },
+    {
+      "intent": "scholarships",
+      "description": "Central, State (Jnanabhumi/NSP), merit, and need-based scholarships",
+      "pattern_count": 53
+    },
+    {
+      "intent": "college_locations",
+      "description": "College addresses, city, district, state, and campus coordinates",
+      "pattern_count": 43
+    },
+    {
+      "intent": "nearby_colleges",
+      "description": "Distance-based discovery and nearby campus search",
+      "pattern_count": 45
+    },
+    {
+      "intent": "college_comparisons",
+      "description": "Side-by-side comparison across two to four institutions",
+      "pattern_count": 38
+    },
+    {
+      "intent": "career_guidance",
+      "description": "Course selection, skill roadmaps, and future career scope",
+      "pattern_count": 50
+    },
+    {
+      "intent": "entrance_examinations",
+      "description": "Entrance tests such as JEE, AP EAPCET, GATE, JAM, and OAMDC merit",
+      "pattern_count": 44
+    },
+    {
+      "intent": "admission_deadlines",
+      "description": "Application deadlines, counseling schedules, and latest official notices",
+      "pattern_count": 44
+    },
+    {
+      "intent": "general_student_questions",
+      "description": "Computer Science, Engineering, academic concepts, and study advice",
+      "pattern_count": 48
+    },
+    {
+      "intent": "greetings_small_talk",
+      "description": "Greetings, farewells, gratitude, and polite conversational replies",
+      "pattern_count": 55
+    },
+    {
+      "intent": "follow_up_questions",
+      "description": "Contextual follow-up questions referencing earlier discussed colleges",
+      "pattern_count": 56
+    },
+    {
+      "intent": "historical_fees_placements",
+      "description": "Previous academic-year fees, placements, and archived official stats",
+      "pattern_count": 51
+    },
+    {
+      "intent": "nirf_rankings",
+      "description": "NIRF rankings, NAAC grades, NBA, and institutional accreditations",
+      "pattern_count": 46
+    },
+    {
+      "intent": "faculty_infrastructure",
+      "description": "Laboratories, libraries, campus facilities, and faculty details",
+      "pattern_count": 44
+    },
+    {
+      "intent": "cutoffs_allotment",
+      "description": "JoSAA, EAPCET, and OAMDC cutoff ranks and seat allotment rounds",
+      "pattern_count": 47
+    },
+    {
+      "intent": "fee_waiver_remission",
+      "description": "Income-based tuition remission and SC/ST/PwD fee waivers",
+      "pattern_count": 46
+    }
+  ]
+}

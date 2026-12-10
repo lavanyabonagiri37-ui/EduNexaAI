@@ -1,0 +1,581 @@
+{
+  "model_version": "edunexa-logreg-v3.1-20261208-163441",
+  "champion_algorithm": "TF-IDF + Logistic Regression",
+  "trained_at": "2026-12-08T16:34:41.175332+00:00",
+  "status": "Trained & Ready",
+  "dataset": {
+    "primary_dataset": "data\\intent_training_dataset.json",
+    "dataset_version": "3.0.0",
+    "kaggle_merged": false,
+    "kaggle_stats": {
+      "files_found": 0,
+      "raw_patterns": 0,
+      "mapped_patterns": 0,
+      "unique_added": 0
+    },
+    "approved_feedback_candidates_added": 0,
+    "total_samples": 2222,
+    "unique_groups": 521,
+    "num_intents": 26
+  },
+  "split": {
+    "strategy": "Leakage-Free StratifiedGroupKFold (60% Train / 20% Validation / 20% Untouched Test)",
+    "train_samples": 1332,
+    "validation_samples": 445,
+    "test_samples": 445,
+    "group_leakage_guaranteed_zero": true
+  },
+  "confidence_thresholds": {
+    "high": 0.5,
+    "medium": 0.32,
+    "low": 0.22,
+    "validation_accuracy_at_high": 0.9735
+  },
+  "held_out_metrics": {
+    "accuracy": 0.8157,
+    "macro_precision": 0.837,
+    "macro_recall": 0.8312,
+    "macro_f1": 0.8204,
+    "weighted_precision": 0.8402,
+    "weighted_recall": 0.8157,
+    "weighted_f1": 0.8115
+  },
+  "cross_validation_5fold_macro_f1": {
+    "mean": 0.8132,
+    "std": 0.037
+  },
+  "baseline_comparison": {
+    "tfidf_logreg": {
+      "label": "TF-IDF + Logistic Regression",
+      "accuracy": 0.8157,
+      "macro_precision": 0.837,
+      "macro_recall": 0.8312,
+      "macro_f1": 0.8204,
+      "weighted_f1": 0.8115,
+      "train_time_ms": 1875.2,
+      "avg_inference_ms": 0.1,
+      "params": {
+        "C": 2.0
+      }
+    },
+    "tfidf_linearsvc": {
+      "label": "TF-IDF + Calibrated LinearSVC",
+      "accuracy": 0.827,
+      "macro_precision": 0.8398,
+      "macro_recall": 0.8429,
+      "macro_f1": 0.8286,
+      "weighted_f1": 0.8176,
+      "train_time_ms": 1300.5,
+      "avg_inference_ms": 0.084,
+      "params": {
+        "C": 0.75
+      }
+    },
+    "tfidf_complement_nb": {
+      "label": "TF-IDF + Complement NB",
+      "accuracy": 0.7753,
+      "macro_precision": 0.8206,
+      "macro_recall": 0.7794,
+      "macro_f1": 0.7771,
+      "weighted_f1": 0.7679,
+      "train_time_ms": 174.8,
+      "avg_inference_ms": 0.083,
+      "params": {
+        "alpha": 0.7
+      }
+    },
+    "tfidf_random_forest": {
+      "label": "TF-IDF + Random Forest",
+      "accuracy": 0.7416,
+      "macro_precision": 0.7743,
+      "macro_recall": 0.7416,
+      "macro_f1": 0.7398,
+      "weighted_f1": 0.7422,
+      "train_time_ms": 1515.7,
+      "avg_inference_ms": 0.343,
+      "params": {}
+    },
+    "tfidf_hist_gb": {
+      "label": "TF-IDF (SVD) + HistGradientBoosting",
+      "accuracy": 0.7461,
+      "macro_precision": 0.7469,
+      "macro_recall": 0.7211,
+      "macro_f1": 0.7115,
+      "weighted_f1": 0.7337,
+      "train_time_ms": 16499.5,
+      "avg_inference_ms": 0.429,
+      "params": {}
+    }
+  },
+  "transformer_evaluation": {
+    "justified_currently": false,
+    "environment_note": "PyTorch CPU is present, while HuggingFace transformers weights are absent locally (no external HF download required).",
+    "reason": "Across 2222 bilingual EN/TE/mixed utterances and 26 intents under strict group-aware evaluation, TF-IDF + Logistic Regression reaches 81.57% test accuracy in <0.1ms/query without heavy transformer RAM overhead or cloud weight downloads."
+  },
+  "chart_urls": [
+    "/ml/artifacts/charts/model_comparison.png",
+    "/ml/artifacts/charts/confusion_matrix.png",
+    "/ml/artifacts/charts/per_intent_f1.png",
+    "/ml/artifacts/charts/dataset_distribution.png"
+  ],
+  "per_class_metrics": {
+    "admission_deadlines": {
+      "precision": 0.9,
+      "recall": 0.75,
+      "f1_score": 0.8182,
+      "support": 12
+    },
+    "admissions": {
+      "precision": 0.7692,
+      "recall": 1.0,
+      "f1_score": 0.8696,
+      "support": 20
+    },
+    "btech_mtech_courses": {
+      "precision": 1.0,
+      "recall": 0.65,
+      "f1_score": 0.7879,
+      "support": 20
+    },
+    "career_guidance": {
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1_score": 0.9524,
+      "support": 10
+    },
+    "college_comparisons": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 13
+    },
+    "college_discovery": {
+      "precision": 0.875,
+      "recall": 0.5833,
+      "f1_score": 0.7,
+      "support": 24
+    },
+    "college_fees": {
+      "precision": 1.0,
+      "recall": 0.8438,
+      "f1_score": 0.9153,
+      "support": 32
+    },
+    "college_locations": {
+      "precision": 0.9231,
+      "recall": 0.75,
+      "f1_score": 0.8276,
+      "support": 16
+    },
+    "cutoffs_allotment": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 15
+    },
+    "degree_courses": {
+      "precision": 0.7059,
+      "recall": 0.96,
+      "f1_score": 0.8136,
+      "support": 25
+    },
+    "eligibility": {
+      "precision": 1.0,
+      "recall": 0.9474,
+      "f1_score": 0.973,
+      "support": 19
+    },
+    "entrance_examinations": {
+      "precision": 0.8462,
+      "recall": 0.9167,
+      "f1_score": 0.88,
+      "support": 12
+    },
+    "faculty_infrastructure": {
+      "precision": 0.7,
+      "recall": 1.0,
+      "f1_score": 0.8235,
+      "support": 14
+    },
+    "fee_waiver_remission": {
+      "precision": 0.8333,
+      "recall": 1.0,
+      "f1_score": 0.9091,
+      "support": 10
+    },
+    "follow_up_questions": {
+      "precision": 0.375,
+      "recall": 0.3,
+      "f1_score": 0.3333,
+      "support": 10
+    },
+    "general_student_questions": {
+      "precision": 0.75,
+      "recall": 0.9,
+      "f1_score": 0.8182,
+      "support": 10
+    },
+    "greetings_small_talk": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1_score": 0.9474,
+      "support": 10
+    },
+    "historical_fees_placements": {
+      "precision": 0.75,
+      "recall": 0.6429,
+      "f1_score": 0.6923,
+      "support": 14
+    },
+    "hostel_availability": {
+      "precision": 0.7895,
+      "recall": 0.5,
+      "f1_score": 0.6122,
+      "support": 30
+    },
+    "hostel_fees": {
+      "precision": 0.7037,
+      "recall": 0.7917,
+      "f1_score": 0.7451,
+      "support": 24
+    },
+    "internships": {
+      "precision": 0.9412,
+      "recall": 1.0,
+      "f1_score": 0.9697,
+      "support": 16
+    },
+    "nearby_colleges": {
+      "precision": 0.8462,
+      "recall": 1.0,
+      "f1_score": 0.9167,
+      "support": 11
+    },
+    "nirf_rankings": {
+      "precision": 0.7059,
+      "recall": 0.75,
+      "f1_score": 0.7273,
+      "support": 16
+    },
+    "placements": {
+      "precision": 0.5385,
+      "recall": 0.9545,
+      "f1_score": 0.6885,
+      "support": 22
+    },
+    "recruiting_companies": {
+      "precision": 1.0,
+      "recall": 0.5238,
+      "f1_score": 0.6875,
+      "support": 21
+    },
+    "scholarships": {
+      "precision": 0.9,
+      "recall": 0.9474,
+      "f1_score": 0.9231,
+      "support": 19
+    }
+  },
+  "misclassified_test_examples": [
+    {
+      "text": "summary of __college__ campus and accreditation",
+      "true_intent": "college_discovery",
+      "predicted_intent": "nirf_rankings"
+    },
+    {
+      "text": "summary of __college__ campus and accreditation",
+      "true_intent": "college_discovery",
+      "predicted_intent": "nirf_rankings"
+    },
+    {
+      "text": "summary of __college__ campus and accreditation",
+      "true_intent": "college_discovery",
+      "predicted_intent": "nirf_rankings"
+    },
+    {
+      "text": "summary of __college__ campus and accreditation",
+      "true_intent": "college_discovery",
+      "predicted_intent": "nirf_rankings"
+    },
+    {
+      "text": "summary of __college__ campus and accreditation",
+      "true_intent": "college_discovery",
+      "predicted_intent": "nirf_rankings"
+    },
+    {
+      "text": "who runs __college__ and what type is it?",
+      "true_intent": "college_discovery",
+      "predicted_intent": "follow_up_questions"
+    },
+    {
+      "text": "who runs __college__ and what type is it?",
+      "true_intent": "college_discovery",
+      "predicted_intent": "follow_up_questions"
+    },
+    {
+      "text": "who runs __college__ and what type is it?",
+      "true_intent": "college_discovery",
+      "predicted_intent": "follow_up_questions"
+    },
+    {
+      "text": "who runs __college__ and what type is it?",
+      "true_intent": "college_discovery",
+      "predicted_intent": "follow_up_questions"
+    },
+    {
+      "text": "who runs __college__ and what type is it?",
+      "true_intent": "college_discovery",
+      "predicted_intent": "follow_up_questions"
+    },
+    {
+      "text": "m.sc mathematics at __college__",
+      "true_intent": "btech_mtech_courses",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "బీటెక్ కోర్సులు ఏమున్నాయి __college__ లో? btech",
+      "true_intent": "btech_mtech_courses",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "బీటెక్ కోర్సులు ఏమున్నాయి __college__ లో? btech",
+      "true_intent": "btech_mtech_courses",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "బీటెక్ కోర్సులు ఏమున్నాయి __college__ లో? btech",
+      "true_intent": "btech_mtech_courses",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "బీటెక్ కోర్సులు ఏమున్నాయి __college__ లో? btech",
+      "true_intent": "btech_mtech_courses",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "బీటెక్ కోర్సులు ఏమున్నాయి __college__ లో? btech",
+      "true_intent": "btech_mtech_courses",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "technical ug pg courses list",
+      "true_intent": "btech_mtech_courses",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "బిఎ ఇంగ్లీష్ కోర్సు వివరాలు",
+      "true_intent": "degree_courses",
+      "predicted_intent": "career_guidance"
+    },
+    {
+      "text": "are there tuition fee waivers at nits",
+      "true_intent": "college_fees",
+      "predicted_intent": "fee_waiver_remission"
+    },
+    {
+      "text": "annual academic charges",
+      "true_intent": "college_fees",
+      "predicted_intent": "hostel_fees"
+    },
+    {
+      "text": "is tuition waived for sc st in iit",
+      "true_intent": "college_fees",
+      "predicted_intent": "fee_waiver_remission"
+    },
+    {
+      "text": "ట్యూషన్ ఫీజు వివరాలు చెప్పండి fees",
+      "true_intent": "college_fees",
+      "predicted_intent": "historical_fees_placements"
+    },
+    {
+      "text": "బీఎస్సీ మరియు బికాం ఫీజులు ఎంత? fees bsc degree",
+      "true_intent": "college_fees",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "on campus hostel rooms",
+      "true_intent": "hostel_fees",
+      "predicted_intent": "hostel_availability"
+    },
+    {
+      "text": "residential hostel availability",
+      "true_intent": "hostel_fees",
+      "predicted_intent": "hostel_availability"
+    },
+    {
+      "text": "hostel facilities in __college__",
+      "true_intent": "hostel_fees",
+      "predicted_intent": "hostel_availability"
+    },
+    {
+      "text": "హాస్టల్ సౌకర్యం ఉందా hostel",
+      "true_intent": "hostel_fees",
+      "predicted_intent": "hostel_availability"
+    },
+    {
+      "text": "current academic year hostel tariff",
+      "true_intent": "hostel_fees",
+      "predicted_intent": "historical_fees_placements"
+    },
+    {
+      "text": "does __college__ offer men's hostel blocks?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "hostel_fees"
+    },
+    {
+      "text": "does __college__ offer men's hostel blocks?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "hostel_fees"
+    },
+    {
+      "text": "does __college__ offer men's hostel blocks?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "hostel_fees"
+    },
+    {
+      "text": "does __college__ offer men's hostel blocks?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "hostel_fees"
+    },
+    {
+      "text": "does __college__ offer men's hostel blocks?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "hostel_fees"
+    },
+    {
+      "text": "how to apply for hostel allotment at __college__ ?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "admissions"
+    },
+    {
+      "text": "how to apply for hostel allotment at __college__ ?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "admissions"
+    },
+    {
+      "text": "how to apply for hostel allotment at __college__ ?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "admissions"
+    },
+    {
+      "text": "how to apply for hostel allotment at __college__ ?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "admissions"
+    },
+    {
+      "text": "how to apply for hostel allotment at __college__ ?",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "admissions"
+    },
+    {
+      "text": "single vs double occupancy rooms at __college__",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "faculty_infrastructure"
+    },
+    {
+      "text": "single vs double occupancy rooms at __college__",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "faculty_infrastructure"
+    },
+    {
+      "text": "single vs double occupancy rooms at __college__",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "faculty_infrastructure"
+    },
+    {
+      "text": "single vs double occupancy rooms at __college__",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "faculty_infrastructure"
+    },
+    {
+      "text": "single vs double occupancy rooms at __college__",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "faculty_infrastructure"
+    },
+    {
+      "text": "సీట్లు ఎన్ని ఉన్నాయి",
+      "true_intent": "eligibility",
+      "predicted_intent": "general_student_questions"
+    },
+    {
+      "text": "package how much untundi",
+      "true_intent": "placements",
+      "predicted_intent": "hostel_fees"
+    },
+    {
+      "text": "__college__ లో ఉద్యోగాలు ఇచ్చే టాప్ కంపెనీలు ఏవి? placement companies recruit",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "__college__ లో ఉద్యోగాలు ఇచ్చే టాప్ కంపెనీలు ఏవి? placement companies recruit",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "__college__ లో ఉద్యోగాలు ఇచ్చే టాప్ కంపెనీలు ఏవి? placement companies recruit",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "__college__ లో ఉద్యోగాలు ఇచ్చే టాప్ కంపెనీలు ఏవి? placement companies recruit",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "__college__ లో ఉద్యోగాలు ఇచ్చే టాప్ కంపెనీలు ఏవి? placement companies recruit",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "what companies come for placement at __college__",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "what companies come for placement at __college__",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "what companies come for placement at __college__",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "what companies come for placement at __college__",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "what companies come for placement at __college__",
+      "true_intent": "recruiting_companies",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "nsp otr registration",
+      "true_intent": "scholarships",
+      "predicted_intent": "admission_deadlines"
+    },
+    {
+      "text": "vijyawada college list",
+      "true_intent": "college_locations",
+      "predicted_intent": "college_discovery"
+    },
+    {
+      "text": "__city__ colleges",
+      "true_intent": "college_locations",
+      "predicted_intent": "nearby_colleges"
+    },
+    {
+      "text": "find colleges by district and city",
+      "true_intent": "college_locations",
+      "predicted_intent": "nearby_colleges"
+    },
+    {
+      "text": "క్యాంపస్ లొకేషన్ వివరాలు",
+      "true_intent": "college_locations",
+      "predicted_intent": "faculty_infrastructure"
+    }
+  ]
+}

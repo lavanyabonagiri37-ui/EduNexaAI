@@ -3,77 +3,671 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f4f7fc">
-  <title>EduNexaAI — AP College Assistant</title>
+  <meta name="theme-color" content="#FFFFFF">
+  <title>EduNexaAI — Your Intelligent University Companion</title>
+  <script>
+    (function(){try{var t=localStorage.getItem('campusCompassTheme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='dark';document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){}})();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="layout">
-    <aside class="sidebar">
-      <a class="brand" href="#"><span class="brand-icon">E</span><span><b>EduNexaAI</b><small>AP COLLEGE ASSISTANT</small></span></a>
-      <div class="side-label">YOUR WORKSPACE</div>
-      <div class="side-current"><span>✳</span> College discovery</div>
-      <div class="side-label">YOUR CHATS</div>
-      <div id="recentList" class="recent-list"><small>No recent chats yet</small></div>
-      <a class="side-tip history-link" href="history.html">◷ <span>Chat history</span></a>
-      <div class="account-strip"><span id="accountEmail"></span><button id="logoutBtn" type="button">Log out</button></div>
-      <div class="side-label explore-label">EXPLORE WITH</div>
-      <button class="side-tip" data-prompt="Show me all colleges in Vijayawada">⌖ <span>Find by location</span></button>
-      <button class="side-tip" data-prompt="List all B.Tech courses">▤ <span>Browse courses</span></button>
-      <button class="side-tip" data-prompt="Compare Andhra University and VIT-AP University">⇄ <span>Compare colleges</span></button>
-      <div class="sidebar-bottom"><span class="status-dot"></span> Dataset loaded locally<br><small>20 colleges · 1,022 records</small></div>
-    </aside>
+  <div class="app-backdrop">
+    <div id="sidebarBackdrop" class="sidebar-backdrop" hidden></div>
 
-    <main class="main">
-      <header class="topbar">
-        <div><div class="crumb">STUDENT TOOLS <span>/</span> COLLEGE DISCOVERY</div><h1>College discovery</h1></div>
-        <div class="top-tag"><span class="status-dot"></span> DATASET CONNECTED</div>
-      </header>
-
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">YOUR ANDHRA PRADESH COLLEGE GUIDE</p>
-          <h2>Find the course.<br><em>Find your direction.</em></h2>
-          <p>Explore 20 colleges and more than a thousand course records from your supplied dataset. Ask a question in your own words.</p>
+    <div class="dashboard-shell">
+      <aside id="sidebar" class="sidebar" aria-label="Main navigation">
+        <div class="sidebar-top-row">
+          <a class="brand" href="#assistant" data-view="assistant">
+            <span class="brand-icon">E</span>
+            <span><b>EduNexaAI</b><small data-i18n="brandSubtitle">INTELLIGENT UNIVERSITY COMPANION</small></span>
+          </a>
+          <button id="collapseSidebarBtn" class="icon-btn desktop-only" type="button" title="Toggle sidebar" aria-label="Toggle sidebar">☰</button>
+          <button id="closeSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Close navigation">✕</button>
         </div>
-        <div class="hero-art" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="compass">E<span>✦</span></div><i>✳</i></div>
-      </section>
 
-      <section class="quick-stats">
-        <div><strong id="collegeCount">20</strong><span>COLLEGES</span></div>
-        <div><strong id="recordCount">1,022</strong><span>COURSE RECORDS</span></div>
-        <div><strong>AP</strong><span>ANDHRA PRADESH</span></div>
-        <div class="dataset-state"><span class="status-dot"></span><span id="loadState">Loading dataset…</span></div>
-      </section>
+        <button id="newChatBtn" class="new-chat-btn" type="button">
+          <span>✦</span>
+          <span data-i18n="newChatBtn">New Chat</span>
+        </button>
 
-      <section class="chat-card">
-        <div class="chat-head">
-          <div class="assistant-avatar">E</div><div><b>Ask EduNexaAI</b><small>Answers are based on your CSV dataset</small></div>
-          <span class="online"><i></i> READY</span>
-        </div>
-        <div id="messages" class="messages" aria-live="polite">
-          <div class="message bot-message"><div class="avatar-small">E</div><div class="bubble"><p>Welcome! I can help you explore the colleges and course records in your dataset.</p><p>Try asking:</p><ul><li>Which colleges offer B.Tech in Vijayawada?</li><li>List M.Tech courses in Andhra Pradesh.</li><li>What courses are listed for Andhra University?</li><li>Compare two colleges.</li></ul><p class="hint">I’ll identify missing or unverified information instead of guessing.</p></div></div>
-        </div>
-        <div class="suggestions">
-          <span>QUICK QUESTIONS</span>
-          <div class="chips" id="chips">
-            <button data-prompt="Show me all colleges in Vijayawada">Colleges in Vijayawada</button>
-            <button data-prompt="List all B.Tech courses">B.Tech courses</button>
-            <button data-prompt="What courses are listed for IIT Tirupati?">IIT Tirupati courses</button>
+        <div class="side-label" data-i18n="workspaceLabel">WORKSPACE</div>
+        <nav class="side-nav">
+          <button class="side-nav-btn active" type="button" data-view="assistant">
+            <span class="nav-ico">✨</span>
+            <span class="nav-text" data-i18n="navAssistant">AI Assistant</span>
+          </button>
+          <button class="side-nav-btn" type="button" data-view="discovery">
+            <span class="nav-ico">🎓</span>
+            <span class="nav-text" data-i18n="navDiscovery">College Discovery</span>
+          </button>
+          <button class="side-nav-btn" type="button" data-view="map">
+            <span class="nav-ico">🗺️</span>
+            <span class="nav-text" data-i18n="navMap">Location Explorer</span>
+          </button>
+          <button class="side-nav-btn" type="button" data-view="compare">
+            <span class="nav-ico">⚖️</span>
+            <span class="nav-text" data-i18n="navCompare">Smart Comparison</span>
+            <span id="compareNavBadge" class="nav-badge" hidden>0</span>
+          </button>
+          <button class="side-nav-btn" type="button" data-view="career">
+            <span class="nav-ico">🧭</span>
+            <span class="nav-text" data-i18n="navCareer">Career Guidance</span>
+          </button>
+          <button class="side-nav-btn" type="button" data-view="scholarships">
+            <span class="nav-ico">🏅</span>
+            <span class="nav-text" data-i18n="navScholarships">Scholarship Finder</span>
+          </button>
+          <button class="side-nav-btn" type="button" data-view="deadlines">
+            <span class="nav-ico">📅</span>
+            <span class="nav-text" data-i18n="navDeadlines">Admission Deadlines</span>
+          </button>
+          <button class="side-nav-btn" type="button" data-view="favourites">
+            <span class="nav-ico">♥</span>
+            <span class="nav-text" data-i18n="navFavourites">Favourite Colleges</span>
+            <span id="favNavBadge" class="nav-badge" hidden>0</span>
+          </button>
+          <a class="side-nav-btn history-link" href="history.html">
+            <span class="nav-ico">◷</span>
+            <span class="nav-text" data-i18n="historyLink">Chat History</span>
+          </a>
+          <a class="side-nav-btn" href="admin.html">
+            <span class="nav-ico">🛡️</span>
+            <span class="nav-text" data-i18n="navAdmin">Admin Dashboard</span>
+          </a>
+        </nav>
+
+        <div class="side-label recent-label" data-i18n="recentChatsLabel">RECENT CHATS</div>
+        <div id="recentList" class="recent-list"><small>No recent chats yet</small></div>
+
+        <div class="sidebar-footer">
+          <div class="lang-switch" role="group" aria-label="Language selection">
+            <button type="button" data-lang-btn="en" class="active">English</button>
+            <button type="button" data-lang-btn="te">తెలుగు</button>
+          </div>
+
+          <div class="sidebar-utility-row">
+            <button id="openProfileModalBtn" class="util-btn" type="button" title="Student Profile">
+              <span>👤</span> <span data-i18n="profileLabel">Profile</span>
+            </button>
+            <button id="openSettingsModalBtn" class="util-btn" type="button" title="Settings">
+              <span>⚙️</span> <span data-i18n="settingsLabel">Settings</span>
+            </button>
+            <button class="util-btn" type="button" data-theme-toggle aria-label="Toggle theme">
+              <span data-theme-icon>🌙</span> <span data-theme-label>Dark</span>
+            </button>
+          </div>
+
+          <div class="account-strip">
+            <span id="accountEmail"></span>
+            <button id="logoutBtn" type="button" data-i18n="logoutBtn">Log out</button>
+          </div>
+
+          <div class="sidebar-dataset-pill">
+            <span class="status-dot"></span>
+            <small id="sidebarDatasetSummary">20 colleges · Verified CSV</small>
           </div>
         </div>
-        <form id="chatForm" class="composer">
-          <input id="question" placeholder="Ask about colleges, courses, branches or locations…" autocomplete="off" required>
-          <button type="submit">Send <span>↗</span></button>
-        </form>
-        <p class="disclaimer">Dataset-based assistant · Always confirm current admissions and fees with the official college.</p>
-      </section>
-      <footer>EduNexaAI <span>·</span> Built around your 20-college course dataset · Chats saved in this browser</footer>
-    </main>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button id="openSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Open navigation">☰</button>
+            <div class="crumb-group">
+              <div class="crumb"><span data-i18n="crumbPrefix">EDUNEXAAI</span> <span>/</span> <span id="activeCrumb">AI ASSISTANT</span></div>
+              <h1 id="activeHeading">AI Assistant</h1>
+            </div>
+          </div>
+
+          <div class="topbar-center">
+            <form id="globalSearchForm" class="global-search" role="search">
+              <span class="search-ico">🔍</span>
+              <input id="globalSearchInput" type="search" data-i18n-placeholder="globalSearchPlaceholder" placeholder="Search colleges, cities, districts, or courses…">
+            </form>
+          </div>
+
+          <div class="topbar-right">
+            <div class="lang-switch compact-lang" role="group" aria-label="Quick language toggle">
+              <button type="button" data-lang-btn="en" class="active">EN</button>
+              <button type="button" data-lang-btn="te">తెలుగు</button>
+            </div>
+
+            <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light or dark theme" title="Toggle theme">
+              <span data-theme-icon>🌙</span>
+            </button>
+
+            <div class="popover-anchor">
+              <button id="notifBtn" class="icon-btn" type="button" aria-label="Notifications" aria-expanded="false">
+                🔔<span id="notifDot" class="notif-dot"></span>
+              </button>
+              <div id="notifPopover" class="popover-menu" hidden>
+                <div class="popover-head">
+                  <strong>Notifications</strong>
+                  <small>Verified portal updates</small>
+                </div>
+                <div id="notifList" class="popover-list"></div>
+              </div>
+            </div>
+
+            <button id="quickFavBtn" class="top-action-btn" type="button" data-view-jump="favourites" title="Favourite Colleges">
+              ♥ <span id="quickFavCount">0</span>
+            </button>
+
+            <div class="popover-anchor">
+              <button id="accountMenuBtn" class="avatar-menu-btn" type="button" aria-label="Account menu" aria-expanded="false">
+                <span id="userAvatar" class="user-avatar">ST</span>
+              </button>
+              <div id="accountPopover" class="popover-menu" hidden>
+                <div class="popover-head">
+                  <strong id="accountPopoverEmail">Student</strong>
+                  <small>Local EduNexaAI account</small>
+                </div>
+                <button type="button" class="popover-item" id="menuProfileBtn">👤 Student Profile</button>
+                <button type="button" class="popover-item" id="menuSettingsBtn">⚙️ Preferences &amp; Theme</button>
+                <a class="popover-item" href="admin.html">🛡️ Admin Dashboard</a>
+                <a class="popover-item" href="history.html">◷ Chat History</a>
+                <button type="button" class="popover-item danger" id="menuLogoutBtn">↪ Log out</button>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Mobile quick view strip -->
+        <div class="mobile-view-tabs" role="tablist" aria-label="Quick sections">
+          <button type="button" class="active" data-view="assistant">AI Chat</button>
+          <button type="button" data-view="discovery">Colleges</button>
+          <button type="button" data-view="map">Map</button>
+          <button type="button" data-view="compare">Compare</button>
+          <button type="button" data-view="career">Career</button>
+          <button type="button" data-view="scholarships">Scholarships</button>
+          <button type="button" data-view="deadlines">Deadlines</button>
+          <button type="button" data-view="favourites">Saved</button>
+          <a class="mobile-admin-link" href="admin.html" style="flex:none;border:1px solid var(--line);background:var(--card);color:var(--primary);border-radius:999px;padding:7px 13px;font-size:11.5px;font-weight:700;text-decoration:none">Admin</a>
+        </div>
+
+        <!-- VIEW 1: CENTRAL AI ASSISTANT -->
+        <section id="view-assistant" class="view-panel active">
+          <section class="welcome-orb-hero">
+            <div class="ai-orb-wrap" aria-hidden="true">
+              <div class="ai-orb-halo"></div>
+              <div class="ai-orb"><span>✦</span></div>
+            </div>
+            <h2 data-i18n="welcomeHeading">Welcome to EduNexaAI</h2>
+            <p class="welcome-sub" data-i18n="welcomeSubtitle">Your intelligent companion for every step of your university journey.</p>
+            <div class="hero-metrics">
+              <div class="metric-pill"><strong id="collegeCount">20</strong> <span data-i18n="statColleges">COLLEGES</span></div>
+              <div class="metric-pill"><strong id="recordCount">100</strong> <span data-i18n="statRecords">COURSE RECORDS</span></div>
+              <div class="metric-pill"><span class="status-dot"></span><span id="loadState">Loading dataset…</span></div>
+            </div>
+          </section>
+
+          <!-- Phase 3: Six Colorful Pastel Feature Cards -->
+          <section class="feature-cards-grid" aria-label="Student guidance tools">
+            <button type="button" class="feature-card fc-lavender" data-focus-chat>
+              <span class="fc-icon">💬</span>
+              <strong data-i18n="cardChatTitle">AI Chat</strong>
+              <small data-i18n="cardChatDesc">Ask about colleges, courses, fees, admissions, or study notes.</small>
+            </button>
+            <button type="button" class="feature-card fc-sky" data-view="discovery">
+              <span class="fc-icon">🎓</span>
+              <strong data-i18n="cardDiscTitle">College Discovery</strong>
+              <small data-i18n="cardDiscDesc">Explore verified official profiles, logos, branches, and portals.</small>
+            </button>
+            <button type="button" class="feature-card fc-mint" data-view="map">
+              <span class="fc-icon">📍</span>
+              <strong data-i18n="cardMapTitle">Location Explorer</strong>
+              <small data-i18n="cardMapDesc">Browse Andhra Pradesh &amp; national campuses on an interactive map.</small>
+            </button>
+            <button type="button" class="feature-card fc-peach" data-view="compare">
+              <span class="fc-icon">⚖️</span>
+              <strong data-i18n="cardCmpTitle">Smart Comparison</strong>
+              <small data-i18n="cardCmpDesc">Compare up to 4 institutions side by side with verified sources.</small>
+            </button>
+            <button type="button" class="feature-card fc-rose" data-view="career">
+              <span class="fc-icon">🧭</span>
+              <strong data-i18n="cardCareerTitle">Career Guidance</strong>
+              <small data-i18n="cardCareerDesc">Match your interests and skills to courses and career paths.</small>
+            </button>
+            <button type="button" class="feature-card fc-indigo" data-view="scholarships">
+              <span class="fc-icon">🏅</span>
+              <strong data-i18n="cardScholTitle">Scholarships</strong>
+              <small data-i18n="cardScholDesc">Find official state, national NSP, and AICTE scholarship portals.</small>
+            </button>
+          </section>
+
+          <!-- Chat Workspace -->
+          <section class="chat-card" id="chatCard">
+            <div class="chat-head">
+              <div class="assistant-avatar">E</div>
+              <div>
+                <b data-i18n="chatTitle">EduNexaAI Student Assistant</b>
+                <small data-i18n="chatSub">Context-aware · English &amp; Telugu · Verified sources only</small>
+              </div>
+              <div class="chat-head-actions">
+                <span id="chatContextPill" class="context-pill" hidden></span>
+                <span class="online"><i></i> <span data-i18n="chatReady">READY</span></span>
+              </div>
+            </div>
+
+            <div id="messages" class="messages" aria-live="polite"></div>
+
+            <div class="suggestions">
+              <span>SUGGESTED STUDENT QUESTIONS</span>
+              <div class="chips" id="chips">
+                <button type="button" data-prompt="Find the best colleges for B.Tech.">Find the best colleges for B.Tech.</button>
+                <button type="button" data-prompt="Show colleges near Vijayawada.">Show colleges near Vijayawada.</button>
+                <button type="button" data-prompt="Compare two universities.">Compare two universities.</button>
+                <button type="button" data-prompt="Find scholarships.">Find scholarships.</button>
+                <button type="button" data-prompt="Explain admission procedures.">Explain admission procedures.</button>
+                <button type="button" data-prompt="Recommend career paths.">Recommend career paths.</button>
+              </div>
+            </div>
+
+            <form id="chatForm" class="composer">
+              <textarea id="question" rows="1" data-i18n-placeholder="chatPlaceholder" placeholder="Ask EduNexaAI anything about colleges, courses, fees, scholarships, or study topics… (Shift+Enter for new line)" autocomplete="off" required></textarea>
+              <button id="micBtn" class="composer-icon-btn" type="button" title="Voice input" aria-label="Voice input">🎙️</button>
+              <button id="sendBtn" class="composer-send-btn" type="submit"><span data-i18n="sendBtn">Send</span> <span>↗</span></button>
+            </form>
+            <p class="disclaimer" data-i18n="disclaimer">Verified-data guidance · Unavailable figures are marked transparently and never fabricated.</p>
+          </section>
+
+          <!-- Featured & Recently Explored Colleges -->
+          <section class="showcase-section">
+            <div class="showcase-head">
+              <h3 data-i18n="featuredTitle">Featured Colleges</h3>
+              <button type="button" class="link-btn" data-view="discovery">Explore all 20 colleges →</button>
+            </div>
+            <div id="featuredCollegesRow" class="mini-college-grid"></div>
+          </section>
+
+          <section class="showcase-section" id="recentExploredSection" hidden>
+            <div class="showcase-head">
+              <h3 data-i18n="recentExploredTitle">Recently Explored Colleges</h3>
+            </div>
+            <div id="recentExploredRow" class="mini-college-grid"></div>
+          </section>
+        </section>
+
+        <!-- VIEW 2: COLLEGE DISCOVERY -->
+        <section id="view-discovery" class="view-panel" hidden>
+          <div class="panel-header-card">
+            <div>
+              <h2>College Discovery</h2>
+              <p>Browse official college profiles, verified logos, locations, courses, branches, and fee/placement status sourced transparently.</p>
+            </div>
+            <div id="discoveryStats" class="pill-stat">20 colleges</div>
+          </div>
+
+          <div class="filter-bar">
+            <input id="discSearch" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Search college, address, city, district, or branch…">
+            <select id="discDistrict" aria-label="Filter by district"></select>
+            <select id="discCity" aria-label="Filter by city"></select>
+            <select id="discType" aria-label="Filter by college type"></select>
+            <select id="discLevel" aria-label="Filter by degree level"></select>
+            <select id="discCourse" aria-label="Filter by course"></select>
+            <select id="discBranch" aria-label="Filter by branch"></select>
+            <label class="toggle-chip">
+              <input id="discApOnly" type="checkbox">
+              <span data-i18n="apOnlyLabel">Andhra Pradesh Only</span>
+            </label>
+            <button id="discReset" class="btn-secondary" type="button">Reset</button>
+          </div>
+
+          <div id="discoveryLoading" class="loading-box">
+            <div class="spinner"></div>
+            <span data-i18n="loadingText">Loading verified college dataset…</span>
+          </div>
+
+          <div id="discoveryGrid" class="college-grid"></div>
+          <div id="discoveryEmpty" class="empty-state" hidden>
+            <p data-i18n="emptyColleges">No colleges match the selected filters. Try resetting one or more filters.</p>
+          </div>
+        </section>
+
+        <!-- VIEW 3: INTERACTIVE COLLEGE LOCATION EXPLORER -->
+        <section id="view-map" class="view-panel" hidden>
+          <div class="panel-header-card">
+            <div>
+              <h2>Interactive College Location Explorer</h2>
+              <p>Explore Andhra Pradesh colleges and national IIT/NIT campuses on OpenStreetMap with nearby discovery and Google Maps directions.</p>
+            </div>
+            <div class="map-mode-switch">
+              <label class="toggle-chip">
+                <input id="mapApOnly" type="checkbox" checked>
+                <span data-i18n="apOnlyLabel">Andhra Pradesh Only</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <input id="mapSearch" type="search" placeholder="Search district or college (e.g. NTR, Vijayawada)…">
+            <select id="mapCity" aria-label="Filter map by city"></select>
+            <select id="mapType" aria-label="Filter map by college type"></select>
+            <select id="mapCourse" aria-label="Filter map by course"></select>
+            <button id="useLocationBtn" class="btn-primary" type="button">📍 <span data-i18n="nearbyBtn">Use My Location</span></button>
+            <select id="nearbyRefSelect" aria-label="Reference campus for nearby colleges"></select>
+          </div>
+
+          <div class="map-layout">
+            <div class="map-stage">
+              <div id="campusMap" class="campus-map" aria-label="Interactive college map"></div>
+              <div id="mapFallback" class="empty-state" hidden>
+                Map tiles could not load (check internet connection). College list, directions, and nearby discovery remain active.
+              </div>
+            </div>
+
+            <aside class="map-sidebar">
+              <div id="mapSelectedCard" class="map-detail-card">
+                <h3>Select a college marker</h3>
+                <p class="muted-text">Click any marker on the map to inspect address, verified links, directions, and nearby campuses.</p>
+              </div>
+              <div class="nearby-card">
+                <div class="nearby-head">
+                  <h4>Nearby Colleges</h4>
+                  <span id="nearbyOriginLabel" class="meta-badge">Vijayawada Center</span>
+                </div>
+                <div id="nearbyList" class="nearby-list"></div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- VIEW 4: SMART COLLEGE COMPARISON -->
+        <section id="view-compare" class="view-panel" hidden>
+          <div class="panel-header-card">
+            <div>
+              <h2>Smart College Comparison</h2>
+              <p>Compare up to 4 colleges side by side using verified official information and clear availability statuses.</p>
+            </div>
+            <div class="compare-presets">
+              <button type="button" class="btn-secondary" data-preset="ap-degree">Preset: AP Degree</button>
+              <button type="button" class="btn-secondary" data-preset="nit">Preset: NITs</button>
+              <button type="button" class="btn-secondary" data-preset="iit">Preset: IITs</button>
+              <button id="clearCompareBtn" type="button" class="btn-secondary">Clear</button>
+            </div>
+          </div>
+
+          <div class="compare-picker-bar">
+            <select id="compareAddSelect" aria-label="Choose a college to compare"></select>
+            <button id="compareAddBtn" class="btn-primary" type="button">+ Add to Compare</button>
+            <div id="compareSelectedChips" class="selected-chips"></div>
+          </div>
+
+          <div id="compareEmpty" class="empty-state">
+            Select 2 or more colleges above (or click "+ Compare" on any college card) to view a side-by-side comparison.
+          </div>
+
+          <div id="compareTableWrap" class="compare-table-wrap" hidden></div>
+        </section>
+
+        <!-- VIEW 5: CAREER GUIDANCE -->
+        <section id="view-career" class="view-panel" hidden>
+          <div class="panel-header-card">
+            <div>
+              <h2>AI Career Guidance</h2>
+              <p>Select your interests, preferred degree level, and skills to discover matched career pathways and institutions.</p>
+            </div>
+          </div>
+
+          <div class="career-form-card">
+            <div class="career-group">
+              <label>1. Choose your interests &amp; strengths</label>
+              <div id="careerInterestChips" class="interest-chips">
+                <button type="button" data-interest="coding">💻 Coding &amp; Software</button>
+                <button type="button" data-interest="ai">🤖 AI &amp; Technology</button>
+                <button type="button" data-interest="maths">📐 Maths &amp; Data</button>
+                <button type="button" data-interest="hardware">⚙️ Core Engineering &amp; Machines</button>
+                <button type="button" data-interest="finance">📊 Accounting &amp; Finance</button>
+                <button type="button" data-interest="business">💼 Business &amp; Management</button>
+                <button type="button" data-interest="writing">✍️ English, Teaching &amp; Media</button>
+              </div>
+            </div>
+
+            <div class="career-row">
+              <div>
+                <label for="careerLevel">2. Preferred Level</label>
+                <select id="careerLevel">
+                  <option value="all">Any Level (UG / PG)</option>
+                  <option value="UG">Undergraduate (UG)</option>
+                  <option value="PG">Postgraduate (PG)</option>
+                </select>
+              </div>
+              <div>
+                <label for="careerRegion">3. Region Preference</label>
+                <select id="careerRegion">
+                  <option value="all">Andhra Pradesh &amp; National</option>
+                  <option value="AP">Andhra Pradesh (Vijayawada)</option>
+                  <option value="national">National Institutes (NIT / IIT)</option>
+                </select>
+              </div>
+              <div>
+                <label for="careerGoalInput">4. Your Goal or Skill Note (optional)</label>
+                <input id="careerGoalInput" type="text" placeholder="e.g. Python, data analytics, banking, teaching…">
+              </div>
+            </div>
+
+            <button id="careerRecommendBtn" class="btn-primary" type="button">Generate Career &amp; Course Guidance ↗</button>
+          </div>
+
+          <div id="careerResults" class="career-results"></div>
+        </section>
+
+        <!-- VIEW 6: SCHOLARSHIP FINDER -->
+        <section id="view-scholarships" class="view-panel" hidden>
+          <div class="panel-header-card">
+            <div>
+              <h2>Verified Scholarship Finder</h2>
+              <p>State, National (NSP), and AICTE scholarship portals with official eligibility criteria and direct application links.</p>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <button type="button" class="pill-filter active" data-schol-cat="all">All Verified Schemes</button>
+            <button type="button" class="pill-filter" data-schol-cat="ap">Andhra Pradesh (Jnanabhumi)</button>
+            <button type="button" class="pill-filter" data-schol-cat="national">National Portal (NSP)</button>
+            <button type="button" class="pill-filter" data-schol-cat="engineering">Engineering / AICTE</button>
+            <button type="button" class="pill-filter" data-schol-cat="degree">Degree / UG / PG</button>
+            <button type="button" class="pill-filter" data-schol-cat="girls">Girl Students</button>
+            <button type="button" class="pill-filter" data-schol-cat="pwd">Specially-Abled</button>
+          </div>
+
+          <div id="scholarshipGrid" class="info-grid"></div>
+        </section>
+
+        <!-- VIEW 7: ADMISSION DEADLINE TRACKER -->
+        <section id="view-deadlines" class="view-panel" hidden>
+          <div class="panel-header-card">
+            <div>
+              <h2>Admission Deadline Tracker</h2>
+              <p>Officially published counselling timelines from APSCHE, JoSAA, and NSP. Unannounced dates are marked as awaiting official confirmation.</p>
+            </div>
+          </div>
+
+          <div class="notice-banner">
+            <strong>Official Verification Policy:</strong> Only verified 2026 timelines and official portals are listed. Upcoming 2027 admission dates will remain marked <em>"Awaiting official confirmation"</em> until published on the official portals.
+          </div>
+
+          <div class="filter-bar">
+            <button type="button" class="pill-filter active" data-deadline-scope="all">All Portals</button>
+            <button type="button" class="pill-filter" data-deadline-scope="ap-degree">AP Degree (OAMDC)</button>
+            <button type="button" class="pill-filter" data-deadline-scope="ap-engineering">AP EAPCET</button>
+            <button type="button" class="pill-filter" data-deadline-scope="national-iit-nit">JoSAA (IIT/NIT)</button>
+            <button type="button" class="pill-filter" data-deadline-scope="scholarships">Scholarships</button>
+          </div>
+
+          <div id="deadlineGrid" class="info-grid"></div>
+        </section>
+
+        <!-- VIEW 8: FAVOURITE COLLEGES -->
+        <section id="view-favourites" class="view-panel" hidden>
+          <div class="panel-header-card">
+            <div>
+              <h2>Favourite Colleges</h2>
+              <p>Saved colleges are stored locally for your account so you can revisit or compare them anytime.</p>
+            </div>
+            <button id="compareFavouritesBtn" class="btn-secondary" type="button">Compare Saved Colleges</button>
+          </div>
+
+          <div id="favouritesGrid" class="college-grid"></div>
+          <div id="favouritesEmpty" class="empty-state">
+            No favourite colleges saved yet. Click <strong>Save</strong> on any college card to add it here.
+          </div>
+        </section>
+
+        <!-- VIEW 9: AUTHORIZED ADMIN DASHBOARD -->
+        <section id="view-admin" class="view-panel" hidden>
+          <div class="panel-header-card">
+            <div>
+              <h2>Administrator Analytics &amp; ML Model Console</h2>
+              <p>Role-protected dashboard to monitor student questions, intent accuracy, feedback quality, unanswered queries, and dataset training.</p>
+            </div>
+            <div class="compare-presets">
+              <button id="adminRefreshBtn" class="btn-secondary" type="button" hidden>↻ Refresh</button>
+              <button id="adminSignOutBtn" class="btn-secondary" type="button" hidden>Sign out Admin</button>
+            </div>
+          </div>
+
+          <div id="adminLoginBox" class="career-form-card" style="max-width:480px">
+            <h3 style="margin:0;font:700 16px Manrope">Administrator Role Verification</h3>
+            <p class="muted-text">Requires administrator credentials verified by the EduNexaAI backend (<code>POST /api/admin/login</code>).</p>
+            <form id="adminLoginForm" style="display:grid;gap:12px">
+              <div>
+                <label for="adminEmailInput">Administrator Email</label>
+                <input id="adminEmailInput" type="email" placeholder="admin@edunexa.ai" required style="width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--input-bg)">
+              </div>
+              <div>
+                <label for="adminPassInput">Administrator Password</label>
+                <input id="adminPassInput" type="password" placeholder="Enter admin password" required style="width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--input-bg)">
+              </div>
+              <button class="btn-primary" type="submit">Verify Administrator Access ↗</button>
+              <p id="adminAuthMsg" class="muted-text" style="color:#e05260"></p>
+            </form>
+          </div>
+
+          <div id="adminDashboardBox" hidden>
+            <div class="admin-kpi-grid">
+              <div class="admin-kpi-card"><span>Total Student Questions</span><strong id="adminTotalQuestions">0</strong></div>
+              <div class="admin-kpi-card"><span>Positive Feedback 👍</span><strong id="adminPosFeedback">0</strong></div>
+              <div class="admin-kpi-card"><span>Negative Feedback 👎</span><strong id="adminNegFeedback">0</strong></div>
+              <div class="admin-kpi-card"><span>Unanswered Questions</span><strong id="adminUnansweredCount">0</strong></div>
+              <div class="admin-kpi-card"><span>Held-Out Accuracy / F1</span><strong id="adminAccuracy">—</strong></div>
+              <div class="admin-kpi-card"><span>Model Status</span><strong id="adminModelVersion" style="font-size:13px">—</strong></div>
+            </div>
+
+            <div class="admin-grid-2">
+              <article class="info-card">
+                <h3>Most Frequently Detected Intents</h3>
+                <div id="adminIntentChart" class="intent-bars"></div>
+              </article>
+
+              <article class="info-card">
+                <h3>Model Version &amp; Transformer Evaluation</h3>
+                <div id="adminModelEval" class="muted-text"></div>
+                <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+                  <button id="adminRetrainBtn" class="btn-primary" type="button">⚡ Retrain ML Model</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="admin-grid-2" style="margin-top:15px">
+              <article class="info-card">
+                <h3>Unanswered / Low-Confidence Questions</h3>
+                <div id="adminUnansweredList" class="admin-scroll-list"></div>
+              </article>
+
+              <article class="info-card">
+                <h3>Dataset Management &amp; Add Utterance</h3>
+                <form id="adminAddForm" style="display:grid;gap:8px;margin-bottom:10px">
+                  <select id="adminIntentSelect" aria-label="Select intent" style="padding:9px;border:1px solid var(--line);border-radius:9px;background:var(--input-bg)"></select>
+                  <input id="adminPatternInput" type="text" placeholder="Add new training question…" required style="padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--input-bg)">
+                  <button class="btn-secondary" type="submit">+ Add to Training Dataset</button>
+                </form>
+                <div id="adminDatasetList" class="admin-scroll-list"></div>
+              </article>
+            </div>
+
+            <article class="info-card" style="margin-top:15px">
+              <h3>Response Feedback Log (👍 / 👎)</h3>
+              <div id="adminFeedbackList" class="admin-scroll-list"></div>
+            </article>
+          </div>
+        </section>
+
+        <footer>EduNexaAI <span>·</span> Your Intelligent University Companion <span>·</span> Official sources &amp; local CSV integration</footer>
+      </main>
+    </div>
   </div>
+
+  <!-- College Profile Modal -->
+  <div id="collegeModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalCollegeName">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div id="modalLogoHost"></div>
+        <div class="modal-title-wrap">
+          <h2 id="modalCollegeName">College Name</h2>
+          <p id="modalCollegeSub" class="muted-text"></p>
+        </div>
+        <button id="closeModalBtn" class="icon-btn" type="button" aria-label="Close profile">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+      <div class="modal-footer">
+        <button id="modalFavBtn" class="btn-secondary" type="button">Save Favourite</button>
+        <button id="modalCompareBtn" class="btn-secondary" type="button">+ Add to Compare</button>
+        <button class="btn-primary" type="button" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Profile / Settings Modal -->
+  <div id="settingsModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+    <div class="modal-backdrop" data-close-settings></div>
+    <div class="modal-dialog" style="max-width:520px">
+      <div class="modal-header">
+        <div class="brand-icon" style="width:40px;height:40px;font-size:18px">E</div>
+        <div class="modal-title-wrap">
+          <h2 id="settingsModalTitle">Student Profile &amp; Preferences</h2>
+          <p class="muted-text" id="settingsEmailText"></p>
+        </div>
+        <button id="closeSettingsBtn" class="icon-btn" type="button" aria-label="Close settings">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Appearance &amp; Theme</h4>
+          <p class="muted-text" style="margin-bottom:10px">Switch between Light Mode (#FFFFFF) and Dark Mode (#161318). Preference persists across all pages.</p>
+          <button class="btn-secondary" type="button" data-theme-toggle>
+            <span data-theme-icon>🌙</span> <span data-theme-label>Dark Mode</span>
+          </button>
+        </div>
+        <div class="modal-section">
+          <h4>Language Preference</h4>
+          <p class="muted-text" style="margin-bottom:10px">Choose interface &amp; assistant default language.</p>
+          <div class="lang-switch" style="max-width:220px;margin:0">
+            <button type="button" data-lang-btn="en" class="active">English</button>
+            <button type="button" data-lang-btn="te">తెలుగు</button>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h4>Data &amp; Verification Standard</h4>
+          <p class="muted-text">EduNexaAI uses <code>data/college_course_dataset.csv</code> and official verified portals. Unavailable fees, seats, or placement details are clearly labeled and never invented.</p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-primary" type="button" data-close-settings>Done</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="theme.js"></script>
+  <script src="data/verified_metadata.js"></script>
+  <script src="i18n.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

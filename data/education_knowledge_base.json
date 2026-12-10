@@ -1,0 +1,622 @@
+{
+  "version": "1.0.0",
+  "last_verified": "2026-12-08",
+  "policy_note": "Verified official & previous-academic-year historical records compiled from official college portals, institutional prospectuses, and NIRF submissions. Current unverified year fields are never overwritten by historical numbers; historical records always show academic year and source.",
+  "college_historical_records": [
+    {
+      "college_id": "DEG001",
+      "college_name": "Andhra Loyola College",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "UG (B.A. / B.Sc. / B.Com / BBA / BCA) & PG (MCA / MBA / M.Sc.)",
+        "tuition_fee": "Aided UG: ~₹15,000–₹20,000/yr; Self-Financed UG: ~₹20,000–₹45,000/yr; PG (MBA/MCA/M.Sc): ~₹30,000–₹50,000/yr (subject to APHERMC / APSCHE norms)",
+        "hostel_fee": "On-campus hostels available (~98-acre campus); room & dividing/fixed mess charges revised annually — contact college office for current slab",
+        "fee_note": "Historical 2024–25 reported institutional fee range (varies significantly between Aided and Self-Financed tracks)."
+      },
+      "placements": {
+        "course_name": "UG 3-Year & PG 2-Year",
+        "median_package_lpa": "3.60 (UG 3-Year) / 3.80 (PG 2-Year)",
+        "average_package_lpa": "3.60",
+        "top_recruiters": "TCS, Infosys, Wipro, Accenture, Cognizant, ICICI Bank",
+        "nirf_rank": "NIRF College Participating (historically 101–200 band)",
+        "internship_info": "Departmental internship & campus placement cell drives with IT and BFSI recruiters; verified internship stipend counts not published."
+      },
+      "admissions": {
+        "course_name": "UG & PG Programs",
+        "eligibility": "UG: Pass in 10+2 (Intermediate) or equivalent recognized board via APSCHE OAMDC. PG MBA/MCA: Graduation + AP ICET.",
+        "entrance_exam": "APSCHE OAMDC (10+2 Merit for UG) / AP ICET / PGCET",
+        "admission_process": "Online registration & web options via APSCHE OAMDC (cap.apcfss.in); convener/minority seat allotment.",
+        "portal_url": "https://cap.apcfss.in/"
+      },
+      "source_name": "Andhra Loyola College Institutional & NIRF Disclosures",
+      "source_url": "https://www.andhraloyolacollege.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "DEG002",
+      "college_name": "KBN College",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "UG (B.Sc / B.Com / BBA / BCA) & PG (MBA / MCA)",
+        "tuition_fee": "UG total 3-yr range: ~₹26,400–₹1,00,000+ depending on aided vs specialized self-financed stream; MBA ~₹84,800 total program",
+        "hostel_fee": "Contact KBN College office regarding affiliated hostel availability and annual mess charges",
+        "fee_note": "Historical 2024–25 aided vs self-financed institutional range; APHERMC norms apply."
+      },
+      "placements": {
+        "course_name": "UG & PG",
+        "average_package_lpa": "3.50–4.00",
+        "top_recruiters": "Deloitte, Accenture, Wipro, TCS, Infosys",
+        "nirf_rank": "NAAC A+ / A++ Autonomous · NIRF Participating",
+        "internship_info": "Active Training & Placement Cell coordinating corporate drives and summer internships for final-year students."
+      },
+      "admissions": {
+        "course_name": "UG & PG",
+        "eligibility": "10+2 Intermediate merit via APSCHE OAMDC for UG; AP ICET for MBA/MCA.",
+        "entrance_exam": "APSCHE OAMDC / AP ICET",
+        "admission_process": "APSCHE OAMDC online degree admission portal (cap.apcfss.in)",
+        "portal_url": "https://cap.apcfss.in/"
+      },
+      "source_name": "KBN College Official Portal & NAAC/NIRF Submissions",
+      "source_url": "https://www.kbncollege.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "DEG003",
+      "college_name": "Maris Stella College",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "UG Aided, UG Self-Financed & MBA",
+        "tuition_fee": "Aided UG: ~₹25,000–₹28,000/yr; Self-Financed UG: ~₹37,000–₹45,000/yr; MBA: ~₹35,000/yr",
+        "hostel_fee": "Women's hostel facility on campus; annual room & mess charges subject to yearly revision — contact college office",
+        "fee_note": "Published 2024–25/2025–26 college fee disclosures (official college website)."
+      },
+      "placements": {
+        "course_name": "UG 3-Year",
+        "median_package_lpa": "2.28",
+        "average_package_lpa": "2.28",
+        "top_recruiters": "TCS, Infosys, Banking & Management Firms",
+        "nirf_rank": "NAAC A Grade Autonomous College · NIRF Participating",
+        "internship_info": "Career Guidance & Placement Cell organizes skill internships and campus drives."
+      },
+      "admissions": {
+        "course_name": "UG Women's Degree Programs",
+        "eligibility": "10+2 (Intermediate) pass; women candidates only via APSCHE OAMDC.",
+        "entrance_exam": "APSCHE OAMDC Merit",
+        "admission_process": "APSCHE OAMDC counselling + college admission verification.",
+        "portal_url": "https://cap.apcfss.in/"
+      },
+      "source_name": "Maris Stella College Official Website & NIRF",
+      "source_url": "https://www.marisstella.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "DEG004",
+      "college_name": "Parvathaneni Brahmayya Siddhartha College of Arts & Science",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "UG (BA / B.Com / B.Sc / BBA / BCA) & PG (MBA / MCA)",
+        "tuition_fee": "1st-year range ~₹15,000–₹60,000/yr depending on aided vs professional self-financed/PG stream",
+        "hostel_fee": "Contact PB Siddhartha administrative office for hostel availability and yearly fee structure",
+        "fee_note": "Historical reported range across traditional degree and professional streams."
+      },
+      "placements": {
+        "course_name": "UG & PG",
+        "average_package_lpa": "3.00–4.50",
+        "top_recruiters": "TCS, Wipro, Infosys, Deloitte, Cognizant",
+        "nirf_rank": "Autonomous College (Siddhartha Academy)",
+        "internship_info": "Dedicated placement & training cell facilitating IT/corporate internships."
+      },
+      "admissions": {
+        "course_name": "UG & PG",
+        "eligibility": "10+2 Intermediate for UG; Graduation + AP ICET for MBA/MCA.",
+        "entrance_exam": "APSCHE OAMDC / AP ICET",
+        "admission_process": "APSCHE OAMDC portal & institutional counselling.",
+        "portal_url": "https://cap.apcfss.in/"
+      },
+      "source_name": "PB Siddhartha College Official Disclosures",
+      "source_url": "https://www.pbsiddhartha.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "DEG005",
+      "college_name": "SRR & CVR Government Degree College",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "UG Degree Programs (Krishna University Affiliated)",
+        "tuition_fee": "Subsidized Andhra Pradesh Government Degree norms (nominal ~₹3,000–₹12,000/yr depending on lab/restructured stream)",
+        "hostel_fee": "Government BC/SC/ST welfare hostels available nearby in Vijayawada; contact college office",
+        "fee_note": "Historical government fee norms; eligible students qualify for AP state fee reimbursement."
+      },
+      "placements": {
+        "course_name": "UG Degree",
+        "top_recruiters": "Local IT/ITES, Retail, Banking & AP State Skill Development drives (APSSDC)",
+        "nirf_rank": "Government Autonomous College (Krishna University)",
+        "internship_info": "Mandatory AP community service / degree internship semester under APSCHE curriculum framework."
+      },
+      "admissions": {
+        "course_name": "UG Programs",
+        "eligibility": "Pass in 10+2 Intermediate; admissions strictly via APSCHE OAMDC.",
+        "entrance_exam": "APSCHE OAMDC (No entrance exam)",
+        "admission_process": "Online counselling via cap.apcfss.in",
+        "portal_url": "https://cap.apcfss.in/"
+      },
+      "source_name": "SRR & CVR Government Degree College Portal",
+      "source_url": "https://srrcvr.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "DEG006",
+      "college_name": "Nalanda Degree College",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Sc / B.Com / BBA / BCA",
+        "tuition_fee": "Total 3-yr B.Sc/B.Com: ~₹36,000–₹45,000 (~₹12,000–₹15,000/yr); BBA/BCA total: ~₹54,000 (~₹18,000/yr)",
+        "hostel_fee": "Private/affiliated student accommodation nearby in Vijayawada — contact college",
+        "fee_note": "Historical Krishna University affiliated fee range; verify current batch prospectus with college."
+      },
+      "placements": {
+        "course_name": "UG",
+        "top_recruiters": "Regional IT, Finance & Banking recruiters",
+        "internship_info": "Final-year APSCHE curriculum internship support."
+      },
+      "admissions": {
+        "course_name": "UG Degree",
+        "eligibility": "10+2 pass via APSCHE OAMDC.",
+        "entrance_exam": "APSCHE OAMDC",
+        "admission_process": "APSCHE OAMDC portal",
+        "portal_url": "https://cap.apcfss.in/"
+      },
+      "source_name": "Nalanda Degree College & Krishna University Affiliates",
+      "source_url": "https://ndc.edu.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "DEG007",
+      "college_name": "Sri Durga Malleswara Siddhartha Mahila Kalasala",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "UG Women's Programs (B.Com / B.Sc / BBA / B.A.)",
+        "tuition_fee": "3-yr total reported range: B.A./B.Sc ~₹9,000–₹45,000+; B.Com ~₹37,500–₹53,100 (up to ₹1,05,000 total for specialized tracks)",
+        "hostel_fee": "Contact SDMSMK Vijayawada office for campus women's hostel availability & fees",
+        "fee_note": "Historical Krishna University / OAMDC affiliated range."
+      },
+      "placements": {
+        "course_name": "UG Women",
+        "top_recruiters": "Wipro, Infosys, TCS, Banking Sector",
+        "internship_info": "Career guidance cell and mandatory UG degree internship semester."
+      },
+      "admissions": {
+        "course_name": "UG Women",
+        "eligibility": "10+2 Intermediate (women candidates).",
+        "entrance_exam": "APSCHE OAMDC",
+        "admission_process": "APSCHE OAMDC Counselling",
+        "portal_url": "https://cap.apcfss.in/"
+      },
+      "source_name": "SDMSMK & Krishna University Official Portal",
+      "source_url": "https://cap.apcfss.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "DEG008",
+      "college_name": "Aditya Degree College",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Sc / BBA / BCA / B.Com / MCA / MBA",
+        "tuition_fee": "Convener quota approx: B.Sc ~₹17,200/yr, BBA/BCA ~₹19,400/yr, B.Com ~₹12,000/yr, MCA/MBA ~₹35,000/yr; Management quota ~₹30,000–₹60,000/yr",
+        "hostel_fee": "Separate student hostels available; contact Vijayawada campus office for yearly room & mess fees",
+        "fee_note": "Historical convener vs management quota fee figures (eligible students may claim AP fee reimbursement)."
+      },
+      "placements": {
+        "course_name": "UG & PG",
+        "top_recruiters": "TCS, Infosys, Wipro, Capgemini, Tech Mahindra",
+        "internship_info": "Campus technical training, coding bootcamps, and mandatory UG internship semester."
+      },
+      "admissions": {
+        "course_name": "UG & PG",
+        "eligibility": "10+2 pass for UG; Graduation + AP ICET for MBA/MCA.",
+        "entrance_exam": "APSCHE OAMDC / AP ICET",
+        "admission_process": "APSCHE OAMDC convener quota or college management admission.",
+        "portal_url": "https://aditya.ac.in/"
+      },
+      "source_name": "Aditya Degree College Official Prospectus Disclosures",
+      "source_url": "https://aditya.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "DEG009",
+      "college_name": "Sarada College",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.A. / B.Com / B.Sc",
+        "tuition_fee": "Self-financed/aided science & commerce streams typically ~₹27,000+/yr (subject to APHERMC updates)",
+        "hostel_fee": "No unified published campus hostel fee; contact Gandhi Nagar, Vijayawada college office",
+        "fee_note": "Historical Krishna University affiliated fee range; AP JVD applicable for eligible candidates."
+      },
+      "placements": {
+        "course_name": "UG Degree",
+        "internship_info": "Mandatory degree curriculum internship; contact placement desk for batch stats."
+      },
+      "admissions": {
+        "course_name": "UG",
+        "eligibility": "10+2 Intermediate pass.",
+        "entrance_exam": "APSCHE OAMDC",
+        "admission_process": "APSCHE OAMDC portal",
+        "portal_url": "https://cap.apcfss.in/"
+      },
+      "source_name": "Sarada College / Krishna University",
+      "source_url": "https://cap.apcfss.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "DEG010",
+      "college_name": "Triveni Mahila Degree College",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "UG Women's Programs (B.Com / B.Sc)",
+        "tuition_fee": "Total 3-yr UG fee range ~₹26,040–₹42,000 (~₹8,680–₹14,000/yr)",
+        "hostel_fee": "Contact college office for women's hostel options and monthly mess charges",
+        "fee_note": "Historical Krishna University affiliated women's college fee structure."
+      },
+      "placements": {
+        "course_name": "UG Women",
+        "internship_info": "Mandatory UG internship semester per APSCHE guidelines."
+      },
+      "admissions": {
+        "course_name": "UG Women",
+        "eligibility": "10+2 pass (women candidates).",
+        "entrance_exam": "APSCHE OAMDC",
+        "admission_process": "APSCHE OAMDC counselling",
+        "portal_url": "https://cap.apcfss.in/"
+      },
+      "source_name": "Triveni Mahila Degree College / Krishna University",
+      "source_url": "https://cap.apcfss.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "NIT001",
+      "college_name": "National Institute of Technology Tiruchirappalli",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "125000",
+        "hostel_fee": "~₹30,000–₹45,000/yr (seat rent + establishment + mess charges)",
+        "fee_note": "₹1,25,000/yr full tuition (SC/ST/PwD & income < ₹1L receive 100% tuition waiver; ₹1L–₹5L receive 2/3 waiver)."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "14.35",
+        "average_package_lpa": "15.76",
+        "nirf_rank": "NIRF Engineering Rank #9 (2024 & 2025)",
+        "internship_info": "Mandatory 3rd-year summer internship pipeline with leading software, core, and analytics recruiters."
+      },
+      "admissions": {
+        "course_name": "B.Tech / M.Tech / M.Sc",
+        "eligibility": "B.Tech: 10+2 PCM + 75% aggregate (or top 20 percentile) + JEE Main rank via JoSAA/CSAB.",
+        "entrance_exam": "JEE Main (UG) / GATE (M.Tech) / IIT JAM (M.Sc)",
+        "admission_process": "JoSAA / CSAB Counselling (UG); CCMT (M.Tech); CCMN (M.Sc)",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "NIT Tiruchirappalli & NIRF 2024/2025 Engineering Reports",
+      "source_url": "https://www.nitt.edu/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "NIT002",
+      "college_name": "National Institute of Technology Rourkela",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "125000",
+        "hostel_fee": "~₹35,000–₹50,000/yr (hostel + mess advance)",
+        "fee_note": "₹1,25,000/yr standard NIT B.Tech tuition with GoI income/category waivers."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "15.25",
+        "average_package_lpa": "15.25",
+        "nirf_rank": "NIRF Engineering Rank #19 (2024) / #13 (2025)",
+        "internship_info": "Active Centre for Career Development facilitating corporate & industrial summer internships."
+      },
+      "admissions": {
+        "course_name": "B.Tech",
+        "eligibility": "10+2 PCM + JEE Main + JoSAA / CSAB eligibility.",
+        "entrance_exam": "JEE Main / GATE / IIT JAM",
+        "admission_process": "JoSAA / CSAB / CCMT",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "NIT Rourkela & NIRF 2024/2025 Engineering Reports",
+      "source_url": "https://www.nitrkl.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "NIT003",
+      "college_name": "National Institute of Technology Karnataka, Surathkal",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "125000",
+        "hostel_fee": "~₹35,000–₹55,000/yr (establishment, maintenance & mess advance)",
+        "fee_note": "₹1,25,000/yr full B.Tech tuition with GoI SC/ST/PwD/EWS waivers."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "14.00",
+        "average_package_lpa": "14.00",
+        "nirf_rank": "NIRF Engineering Rank #17 (2024 & 2025)",
+        "internship_info": "Centre for Career Development connects B.Tech/M.Tech students with Fortune 500 summer internships."
+      },
+      "admissions": {
+        "course_name": "B.Tech",
+        "eligibility": "10+2 PCM + JEE Main via JoSAA / CSAB.",
+        "entrance_exam": "JEE Main / GATE / IIT JAM",
+        "admission_process": "JoSAA / CSAB",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "NIT Surathkal & NIRF 2024/2025 Engineering Reports",
+      "source_url": "https://www.nitk.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "NIT004",
+      "college_name": "National Institute of Technology Calicut",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "125000",
+        "hostel_fee": "~₹36,000–₹45,000/yr (semester rent, establishment & mess advances)",
+        "fee_note": "₹1,25,000/yr NIT standard B.Tech tuition; category waivers apply."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "12.50",
+        "average_package_lpa": "12.50",
+        "nirf_rank": "NIRF Engineering Rank #25 (2024) / #21 (2025)",
+        "internship_info": "Centre for Career Placement and Training coordinates summer internships and pre-placement offers (PPOs)."
+      },
+      "admissions": {
+        "course_name": "B.Tech",
+        "eligibility": "10+2 PCM + JEE Main.",
+        "entrance_exam": "JEE Main / GATE / IIT JAM",
+        "admission_process": "JoSAA / CSAB",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "NIT Calicut & NIRF 2024/2025 Engineering Reports",
+      "source_url": "https://nitc.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "NIT005",
+      "college_name": "National Institute of Technology Warangal",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "125000",
+        "hostel_fee": "~₹43,000–₹64,000/yr (seat rent + establishment + semester mess advances)",
+        "fee_note": "₹1,25,000/yr tuition fee + historical hostel/mess annual component."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "14.20",
+        "average_package_lpa": "14.20",
+        "nirf_rank": "NIRF Engineering Rank #21 (2024) / #28 (2025)",
+        "internship_info": "Center for Career Planning & Development (CCPD) manages structured 6-month & summer internships."
+      },
+      "admissions": {
+        "course_name": "B.Tech",
+        "eligibility": "10+2 PCM + JEE Main + JoSAA.",
+        "entrance_exam": "JEE Main / GATE / IIT JAM",
+        "admission_process": "JoSAA / CSAB",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "NIT Warangal & NIRF 2024/2025 Reports",
+      "source_url": "https://www.nitw.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "IIT001",
+      "college_name": "Indian Institute of Technology Madras",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "200000",
+        "hostel_fee": "First-semester entry total ~₹1,41,402 (tuition ₹1,00,000/sem + hostel/establishment; mess billed separately)",
+        "fee_note": "₹1,00,000/semester tuition; full waiver for SC/ST/PwD & income < ₹1L; 2/3 remission for ₹1L–₹5L."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "16.00–18.00",
+        "average_package_lpa": "17.00",
+        "nirf_rank": "NIRF Engineering Rank #1",
+        "internship_info": "IITM Placement & Internship Office + Research Park ecosystem offer global & domestic summer internships."
+      },
+      "admissions": {
+        "course_name": "B.Tech",
+        "eligibility": "JEE Main qualify + JEE Advanced rank + 10+2 PCM (75% or top 20 percentile).",
+        "entrance_exam": "JEE Advanced / GATE / IIT JAM",
+        "admission_process": "JoSAA Counselling (josaa.nic.in)",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "IIT Madras Official Fee Circular & NIRF",
+      "source_url": "https://www.iitm.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "IIT002",
+      "college_name": "Indian Institute of Technology Delhi",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "200000",
+        "hostel_fee": "First-semester institutional total ~₹1,31,000 (hostel charges + refundable deposits; mess dues billed per semester)",
+        "fee_note": "₹1,00,000/semester B.Tech tuition with GoI income/category waivers."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "17.60–20.60",
+        "average_package_lpa": "19.00",
+        "nirf_rank": "NIRF Engineering Rank #2",
+        "internship_info": "Office of Career Services (OCS) IIT Delhi runs pre-final year internship season."
+      },
+      "admissions": {
+        "course_name": "B.Tech",
+        "eligibility": "JEE Main + JEE Advanced + 10+2 PCM.",
+        "entrance_exam": "JEE Advanced / GATE / IIT JAM",
+        "admission_process": "JoSAA Counselling",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "IIT Delhi OCS & NIRF Disclosures",
+      "source_url": "https://home.iitd.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "IIT003",
+      "college_name": "Indian Institute of Technology Bombay",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "200000",
+        "hostel_fee": "~₹13,000/semester hostel rent (first-semester inclusive total ~₹1,76,600 including deposits & mess advance)",
+        "fee_note": "₹1,00,000/semester tuition; GoI SC/ST/PwD & EWS fee waivers apply."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "19.61",
+        "average_package_lpa": "19.61",
+        "nirf_rank": "NIRF Engineering Rank #3",
+        "internship_info": "IIT Bombay Placement Cell coordinates domestic and international summer research/industry internships."
+      },
+      "admissions": {
+        "course_name": "B.Tech",
+        "eligibility": "JEE Main + JEE Advanced + JoSAA.",
+        "entrance_exam": "JEE Advanced / GATE / IIT JAM",
+        "admission_process": "JoSAA Counselling",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "IIT Bombay Academic Fee Structure & NIRF",
+      "source_url": "https://www.iitb.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "IIT004",
+      "college_name": "Indian Institute of Technology Kanpur",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "200000",
+        "hostel_fee": "First-semester total ~₹1,58,415 (tuition + hostel + utilities/mess advance)",
+        "fee_note": "₹1,00,000/semester tuition with full/partial income & category waivers."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "19.40",
+        "average_package_lpa": "19.40",
+        "nirf_rank": "NIRF Engineering Rank #4",
+        "internship_info": "Students' Placement Office (SPO) IIT Kanpur organizes SURGE research & industry internships."
+      },
+      "admissions": {
+        "course_name": "B.Tech",
+        "eligibility": "JEE Main + JEE Advanced.",
+        "entrance_exam": "JEE Advanced / GATE / IIT JAM",
+        "admission_process": "JoSAA Counselling",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "IIT Kanpur SPO & NIRF",
+      "source_url": "https://www.iitk.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "college_id": "IIT005",
+      "college_name": "Indian Institute of Technology Kharagpur",
+      "academic_year": "2024-25",
+      "fees": {
+        "course_name": "B.Tech",
+        "tuition_fee": "200000",
+        "hostel_fee": "First-semester total ~₹1,61,481 (tuition + hall establishment + mess advance)",
+        "fee_note": "₹1,00,000/semester tuition fee with GoI category & parental income waivers."
+      },
+      "placements": {
+        "course_name": "B.Tech (UG 4-Year)",
+        "median_package_lpa": "19.76",
+        "average_package_lpa": "19.76",
+        "nirf_rank": "NIRF Engineering Rank #5",
+        "internship_info": "Career Development Centre (CDC) IIT Kharagpur manages summer internships across core tech & finance."
+      },
+      "admissions": {
+        "course_name": "B.Tech",
+        "eligibility": "JEE Main + JEE Advanced.",
+        "entrance_exam": "JEE Advanced / GATE / IIT JAM",
+        "admission_process": "JoSAA Counselling",
+        "portal_url": "https://josaa.nic.in/"
+      },
+      "source_name": "IIT Kharagpur CDC & NIRF",
+      "source_url": "https://www.iitkgp.ac.in/",
+      "verification_status": "Historical Official",
+      "last_verified": "2026-12-08"
+    }
+  ],
+  "general_guidance_entries": [
+    {
+      "id": "kb_iit_remission",
+      "intent": "fee_waiver_remission",
+      "question": "What are the tuition fee waiver and income remission rules at IITs and NITs?",
+      "answer_en": "Under Government of India rules at IITs & NITs: SC/ST/PwD students and students with annual family income below ₹1,00,000 receive a 100% tuition fee waiver. Students with annual family income between ₹1,00,000 and ₹5,00,000 receive a 2/3rd tuition fee remission (paying ~₹33,333/semester at IITs or ~₹41,667/year at NITs). Hostel and mess charges still apply per institute norms.",
+      "answer_te": "భారత ప్రభుత్వ నిబంధనల ప్రకారం IITలు మరియు NITలలో SC/ST/PwD విద్యార్థులకు మరియు కుటుంబ వార్షిక ఆదాయం ₹1 లక్ష కంటే తక్కువ ఉన్నవారికి 100% ట్యూషన్ ఫీజు మినహాయింపు ఉంటుంది. ₹1 లక్ష–₹5 లక్షల మధ్య ఆదాయం ఉన్నవారికి 2/3 వంతు ట్యూషన్ ఫీజు రాయితీ లభిస్తుంది.",
+      "source_name": "Ministry of Education / JoSAA Institute Fee Norms",
+      "source_url": "https://josaa.nic.in/",
+      "academic_year": "2025-26",
+      "verification_status": "Officially Verified"
+    },
+    {
+      "id": "kb_ap_jvd",
+      "intent": "scholarships",
+      "question": "How do Jagananna Vidya Deevena and Vasathi Deevena work for Andhra Pradesh students?",
+      "answer_en": "Eligible Andhra Pradesh students admitted through convener quota in recognized degree, engineering, polytechnic, or PG programs can apply on the Jnanabhumi portal (jnanabhumi.ap.gov.in) for full tuition reimbursement (Vidya Deevena) and hostel/mess allowance support (Vasathi Deevena) subject to AP Government income & attendance criteria.",
+      "answer_te": "ఆంధ్రప్రదేశ్ కన్వీనర్ కోటా ద్వారా గుర్తింపు పొందిన డిగ్రీ లేదా ఇంజనీరింగ్ కళాశాలల్లో చేరిన అర్హులైన విద్యార్థులు జ్ఞానభూమి పోర్టల్ (jnanabhumi.ap.gov.in) ద్వారా విద్యా దీవెన (ట్యూషన్ ఫీజు) మరియు వసతి దీవెన (హాస్టల్ & మెస్ సహాయం) కోసం దరఖాస్తు చేసుకోవచ్చు.",
+      "source_name": "AP Jnanabhumi Official Portal",
+      "source_url": "https://jnanabhumi.ap.gov.in/",
+      "academic_year": "2025-26",
+      "verification_status": "Officially Verified"
+    },
+    {
+      "id": "kb_ap_oamdc",
+      "intent": "admissions",
+      "question": "How do admissions work for Vijayawada degree colleges via AP OAMDC?",
+      "answer_en": "All 10 Vijayawada degree colleges in EduNexaAI (affiliated with Krishna University or autonomous) admit UG students (B.Sc, B.Com, BBA, BCA, B.A.) through APSCHE's Online Admission Module for Degree Colleges (OAMDC) at cap.apcfss.in based purely on 10+2 / Intermediate marks — no separate state entrance exam is required.",
+      "answer_te": "విజయవాడలోని డిగ్రీ కళాశాలలలో (B.Sc, B.Com, BBA, BCA, B.A.) ప్రవేశాలు APSCHE OAMDC (cap.apcfss.in) ద్వారా 10+2 మార్కుల మెరిట్ ఆధారంగా జరుగుతాయి. ప్రత్యేక ప్రవేశ పరీక్ష అవసరం లేదు.",
+      "source_name": "APSCHE OAMDC Portal",
+      "source_url": "https://cap.apcfss.in/",
+      "academic_year": "2025-26",
+      "verification_status": "Officially Verified"
+    },
+    {
+      "id": "kb_internships_guide",
+      "intent": "internships",
+      "question": "Which internships and portals are available for Indian degree and B.Tech students?",
+      "answer_en": "Indian B.Tech students typically complete summer internships after 3rd year through Campus Placement Cells (IIT/NIT OCS/CCPD), while AP Degree students (Krishna University / APSCHE NEP-aligned curriculum) complete mandatory semester internships supported by APSCHE & college cells. Students can also apply on AICTE National Internship Portal (internship.aicte-india.org).",
+      "answer_te": "ఇంజనీరింగ్ (B.Tech) విద్యార్థులు క్యాంపస్ ప్లేస్‌మెంట్ సెల్ మరియు AICTE ఇంటర్న్‌షిప్ పోర్టల్ ద్వారా ఇంటర్న్‌షిప్‌లు పొందవచ్చు. ఆంధ్రప్రదేశ్ డిగ్రీ విద్యార్థులకు APSCHE పాఠ్యప్రణాళికలో తప్పనిసరి ఇంటర్న్‌షిప్ ఉంటుంది.",
+      "source_name": "AICTE National Internship Portal & APSCHE",
+      "source_url": "https://internship.aicte-india.org/",
+      "academic_year": "2025-26",
+      "verification_status": "Officially Verified"
+    }
+  ]
+}

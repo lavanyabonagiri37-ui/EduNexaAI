@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>EduNexaAI — Administrator Control Center</title>
+  <script>
+    (function(){try{var t=localStorage.getItem('campusCompassTheme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='dark';document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <!-- ROLE-BASED ADMIN LOGIN GATE -->
+  <section id="adminAuthGate" class="admin-auth-shell">
+    <div class="admin-auth-card">
+      <div class="brand-row">
+        <a class="brand" href="index.html">
+          <span class="brand-icon">E</span>
+          <span class="brand-text"><b>EduNexaAI</b><small>ADMIN CONTROL CENTER</small></span>
+        </a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme"><span data-theme-icon>🌙</span></button>
+      </div>
+      <h1>Administrator Sign In</h1>
+      <p class="muted" style="margin-bottom:18px">Protected university administration portal. Only authorized administrators may manage colleges, courses, AI knowledge, or student analytics.</p>
+      <form id="adminLoginForm">
+        <div class="form-field">
+          <label for="adminEmail">Administrator Email</label>
+          <input id="adminEmail" type="email" placeholder="admin@edunexa.ai" required>
+        </div>
+        <div class="form-field">
+          <label for="adminPassword">Password</label>
+          <input id="adminPassword" type="password" placeholder="Enter administrator password" required>
+        </div>
+        <button id="adminSignInBtn" class="btn-primary" type="submit" style="width:100%;padding:12px">Sign In to Control Center ↗</button>
+        <p id="adminAuthError" class="muted" style="color:var(--pink);margin-top:10px"></p>
+      </form>
+      <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center">
+        <a class="btn-secondary" href="index.html">← Back to Student Portal</a>
+        <small class="muted">Role-Verified Session</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHENTICATED ADMIN DASHBOARD SHELL -->
+  <div id="adminAppShell" class="admin-shell" hidden>
+    <div id="sidebarBackdrop" class="sidebar-backdrop" hidden></div>
+
+    <aside id="adminSidebar" class="admin-sidebar" aria-label="Administrator navigation">
+      <div class="brand-row">
+        <a class="brand" href="#overview" data-admin-view="overview">
+          <span class="brand-icon">E</span>
+          <span class="brand-text"><b>EduNexaAI</b><small>ADMIN CONTROL CENTER</small></span>
+        </a>
+        <button id="collapseSidebarBtn" class="icon-btn desktop-only" type="button" aria-label="Collapse sidebar">☰</button>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Close sidebar">✕</button>
+      </div>
+
+      <div class="nav-group-title">MAIN</div>
+      <button type="button" class="nav-btn active" data-admin-view="overview"><span class="nav-ico">📊</span><span class="nav-label">Overview</span></button>
+      <button type="button" class="nav-btn" data-admin-view="live-intel"><span class="nav-ico">🌐</span><span class="nav-label">Live College Intelligence</span></button>
+      <button type="button" class="nav-btn" data-admin-view="colleges"><span class="nav-ico">🏛️</span><span class="nav-label">College Management</span></button>
+      <button type="button" class="nav-btn" data-admin-view="courses"><span class="nav-ico">📚</span><span class="nav-label">Course Management</span></button>
+      <button type="button" class="nav-btn" data-admin-view="locations"><span class="nav-ico">📍</span><span class="nav-label">Location Management</span></button>
+
+      <div class="nav-group-title">AI MANAGEMENT</div>
+      <button type="button" class="nav-btn" data-admin-view="chatbot"><span class="nav-ico">🤖</span><span class="nav-label">Chatbot Control Center</span></button>
+      <button type="button" class="nav-btn" data-admin-view="intents"><span class="nav-ico">🎯</span><span class="nav-label">Intent Management</span></button>
+      <button type="button" class="nav-btn" data-admin-view="knowledge"><span class="nav-ico">💡</span><span class="nav-label">Knowledge Base</span></button>
+      <button type="button" class="nav-btn" data-admin-view="datasets"><span class="nav-ico">🗂️</span><span class="nav-label">Dataset Management</span></button>
+      <button type="button" class="nav-btn" data-admin-view="training"><span class="nav-ico">⚡</span><span class="nav-label">ML Model Training</span></button>
+
+      <div class="nav-group-title">STUDENT MANAGEMENT</div>
+      <button type="button" class="nav-btn" data-admin-view="students"><span class="nav-ico">🎓</span><span class="nav-label">Student Accounts</span></button>
+      <button type="button" class="nav-btn" data-admin-view="conversations"><span class="nav-ico">💬</span><span class="nav-label">Conversations</span></button>
+      <button type="button" class="nav-btn" data-admin-view="feedback"><span class="nav-ico">👍</span><span class="nav-label">Response Feedback</span></button>
+      <button type="button" class="nav-btn" data-admin-view="unanswered"><span class="nav-ico">❓</span><span class="nav-label">Unanswered Questions</span></button>
+
+      <div class="nav-group-title">SYSTEM</div>
+      <button type="button" class="nav-btn" data-admin-view="analytics"><span class="nav-ico">📈</span><span class="nav-label">Analytics &amp; Reports</span></button>
+      <button type="button" class="nav-btn" data-admin-view="logs"><span class="nav-ico">🛡️</span><span class="nav-label">Admin Activity Logs</span></button>
+      <button type="button" class="nav-btn" data-admin-view="settings"><span class="nav-ico">⚙️</span><span class="nav-label">Settings</span></button>
+      <button type="button" class="nav-btn" data-admin-view="profile"><span class="nav-ico">👤</span><span class="nav-label">Profile</span></button>
+      <button type="button" id="adminLogoutBtn" class="nav-btn danger"><span class="nav-ico">↪</span><span class="nav-label">Logout</span></button>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Open menu">☰</button>
+          <div>
+            <small>EDUNEXAAI ADMINISTRATOR PORTAL</small>
+            <h1 id="adminPageTitle">Overview</h1>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <a class="btn-secondary" href="index.html">← Student Portal</a>
+          <button id="refreshAllBtn" class="btn-secondary" type="button">↻ Refresh</button>
+          <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme"><span data-theme-icon>🌙</span></button>
+        </div>
+      </header>
+
+      <!-- 1. OVERVIEW -->
+      <section id="panel-overview" class="admin-panel">
+        <div class="kpi-grid">
+          <div class="kpi-card kpi-pink"><div class="kpi-top"><span>Registered Students</span><span>🎓</span></div><strong id="kpiStudents">0</strong><small id="kpiStudentsSub">Active accounts</small></div>
+          <div class="kpi-card kpi-coral"><div class="kpi-top"><span>Total Colleges</span><span>🏛️</span></div><strong id="kpiColleges">0</strong><small id="kpiCollegesSub">Active institutions</small></div>
+          <div class="kpi-card kpi-peach"><div class="kpi-top"><span>Total Courses</span><span>📚</span></div><strong id="kpiCourses">0</strong><small>Stored in SQLite</small></div>
+          <div class="kpi-card kpi-sage"><div class="kpi-top"><span>Total Conversations</span><span>💬</span></div><strong id="kpiConversations">0</strong><small>Student queries</small></div>
+          <div class="kpi-card kpi-coral"><div class="kpi-top"><span>Chatbot Responses</span><span>🤖</span></div><strong id="kpiResponses">0</strong><small>Logged replies</small></div>
+          <div class="kpi-card kpi-sage"><div class="kpi-top"><span>Positive Feedback</span><span>👍</span></div><strong id="kpiPosFb">0</strong><small>Helpful ratings</small></div>
+          <div class="kpi-card kpi-pink"><div class="kpi-top"><span>Negative Feedback</span><span>👎</span></div><strong id="kpiNegFb">0</strong><small>Needs review</small></div>
+          <div class="kpi-card kpi-peach"><div class="kpi-top"><span>Unanswered Queries</span><span>❓</span></div><strong id="kpiUnanswered">0</strong><small>Flagged for review</small></div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head"><h3>Daily Chatbot Usage (Last 7 Days)</h3><span class="badge badge-sage">Live DB</span></div>
+            <div id="dailyUsageChart" class="chart-bars chart-usage"></div>
+          </article>
+          <article class="card">
+            <div class="card-head"><h3>Student Registrations (Last 7 Days)</h3><span class="badge badge-type">Live DB</span></div>
+            <div id="studentActivityChart" class="chart-bars chart-students"></div>
+          </article>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head"><h3>Most Searched Colleges</h3></div>
+            <div id="mostSearchedColleges" class="h-bars"></div>
+          </article>
+          <article class="card">
+            <div class="card-head"><h3>Most Popular Courses</h3></div>
+            <div id="mostPopularCourses" class="h-bars"></div>
+          </article>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head"><h3>Recent Student Questions</h3></div>
+            <div id="recentStudentQuestions" class="list-stack"></div>
+          </article>
+          <article class="card">
+            <div class="card-head"><h3>Recent Administrator Activities</h3></div>
+            <div id="recentAdminLogs" class="list-stack"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. COLLEGE MANAGEMENT -->
+      <section id="panel-colleges" class="admin-panel" hidden>
+        <div class="toolbar">
+          <input id="colSearch" type="search" placeholder="Search college name, ID, city, district, or course…">
+          <select id="colTypeFilter">
+            <option value="">All Types</option>
+            <option value="Degree">Degree</option>
+            <option value="NIT">NIT</option>
+            <option value="IIT">IIT</option>
+            <option value="Engineering">Engineering</option>
+            <option value="University">University</option>
+          </select>
+          <select id="colStatusFilter">
+            <option value="">All Statuses</option>
+            <option value="active">Active</option>
+            <option value="archived">Archived</option>
+          </select>
+          <select id="colSortSelect">
+            <option value="name_asc">Sort: Name (A–Z)</option>
+            <option value="name_desc">Sort: Name (Z–A)</option>
+            <option value="courses_desc">Sort: Most Courses</option>
+          </select>
+          <button id="toggleColViewBtn" class="btn-secondary" type="button">⊞ Cards View</button>
+          <label class="btn-secondary" style="cursor:pointer">
+            ⬆ Import CSV
+            <input id="csvImportInput" type="file" accept=".csv" hidden>
+          </label>
+          <button id="exportCollegesBtn" class="btn-secondary" type="button">⬇ Export CSV</button>
+          <button id="openAddCollegeBtn" class="btn-primary" type="button">+ Add New College</button>
+        </div>
+
+        <div id="collegeTableView" class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>College</th>
+                <th>ID</th>
+                <th>City &amp; District</th>
+                <th>Type</th>
+                <th>Courses</th>
+                <th>Official Website</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="collegeTableBody"></tbody>
+          </table>
+        </div>
+        <div id="collegeCardsView" class="college-cards-grid" hidden></div>
+        <div id="collegePagination" class="pagination"></div>
+      </section>
+
+      <!-- 3. COURSE MANAGEMENT -->
+      <section id="panel-courses" class="admin-panel" hidden>
+        <div class="toolbar">
+          <select id="courseCollegeFilter"><option value="">All Colleges</option></select>
+          <input id="courseSearchInput" type="search" placeholder="Search course name or specialization…">
+          <button id="openAddCourseBtn" class="btn-primary" type="button">+ Add Course</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>College</th>
+                <th>Level</th>
+                <th>Course &amp; Branch</th>
+                <th>Duration</th>
+                <th>Tuition Fee</th>
+                <th>Intake</th>
+                <th>Avg Package</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="courseTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. LOCATION MANAGEMENT -->
+      <section id="panel-locations" class="admin-panel" hidden>
+        <div class="card" style="margin-bottom:14px">
+          <div class="card-head">
+            <h3>Campus Geolocation &amp; Coordinate Explorer</h3>
+            <span class="muted">Click any college marker or edit coordinates in College Management</span>
+          </div>
+          <div id="adminLocationsMap" class="admin-map-full"></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>College</th><th>State</th><th>District</th><th>City</th><th>Coordinates</th><th>Precision</th><th>Action</th></tr>
+            </thead>
+            <tbody id="locationsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 5. CHATBOT CONTROL CENTER -->
+      <section id="panel-chatbot" class="admin-panel" hidden>
+        <div class="kpi-grid">
+          <div class="kpi-card kpi-coral"><div class="kpi-top"><span>ML Model Version</span><span>🤖</span></div><strong id="cbModelVersion" style="font-size:15px">—</strong><small id="cbTrainStatus">Ready</small></div>
+          <div class="kpi-card kpi-sage"><div class="kpi-top"><span>Held-Out Accuracy</span><span>🎯</span></div><strong id="cbAccuracy">—</strong><small id="cbMacroF1">Macro F1 —</small></div>
+          <div class="kpi-card kpi-peach"><div class="kpi-top"><span>Knowledge Entries</span><span>💡</span></div><strong id="cbKbCount">0</strong><small>Active immediately (no retrain)</small></div>
+          <div class="kpi-card kpi-pink"><div class="kpi-top"><span>Intent Classes</span><span>🗂️</span></div><strong id="cbIntentCount">19</strong><small>Bilingual EN + TE</small></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Quick Actions</h3></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button type="button" class="btn-primary" data-admin-view="knowledge">+ Add Verified Knowledge Q&amp;A</button>
+            <button type="button" class="btn-secondary" data-admin-view="unanswered">Review Unanswered Questions</button>
+            <button type="button" class="btn-secondary" data-admin-view="training">Retrain &amp; Evaluate ML Model</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. INTENT MANAGEMENT -->
+      <section id="panel-intents" class="admin-panel" hidden>
+        <div class="card" style="margin-bottom:15px">
+          <div class="card-head"><h3>Add Training Pattern to Intent</h3></div>
+          <form id="intentAddForm" class="form-grid-3" style="align-items:end">
+            <div class="form-field" style="margin:0"><label for="intentSelect">Target Intent</label><select id="intentSelect"></select></div>
+            <div class="form-field" style="margin:0"><label for="intentPatternInput">Question / Pattern</label><input id="intentPatternInput" type="text" placeholder="Enter student question phrasing…" required></div>
+            <button class="btn-primary" type="submit" style="height:40px">+ Add Training Pattern</button>
+          </form>
+        </div>
+        <div id="intentDirectoryList" class="college-cards-grid"></div>
+      </section>
+
+      <!-- 7. KNOWLEDGE BASE (IMMEDIATE CHATBOT UPDATES) -->
+      <section id="panel-knowledge" class="admin-panel" hidden>
+        <div class="card" style="margin-bottom:15px">
+          <div class="card-head">
+            <h3 id="kbFormTitle">Add Verified Knowledge Entry (Live Immediately)</h3>
+            <span class="badge badge-active">Instant Chatbot Sync</span>
+          </div>
+          <form id="kbForm">
+            <input id="kbEditId" type="hidden">
+            <div class="form-grid-2">
+              <div class="form-field"><label for="kbPattern">Student Question / Pattern *</label><input id="kbPattern" type="text" required placeholder="e.g. What is the AP OAMDC helpline email?"></div>
+              <div class="form-field"><label for="kbIntent">Intent Category</label><select id="kbIntent"></select></div>
+            </div>
+            <div class="form-grid-2">
+              <div class="form-field"><label for="kbAnswerEn">Verified Answer (English) *</label><textarea id="kbAnswerEn" rows="3" required placeholder="Enter official English answer…"></textarea></div>
+              <div class="form-field"><label for="kbAnswerTe">Verified Answer (Telugu — తెలుగు)</label><textarea id="kbAnswerTe" rows="3" placeholder="తెలుగు సమాధానం (ఐచ్ఛికం)…"></textarea></div>
+            </div>
+            <div class="form-grid-2">
+              <div class="form-field"><label for="kbSourceUrl">Official Source URL</label><input id="kbSourceUrl" type="url" placeholder="https://..."></div>
+              <div class="form-field"><label for="kbStatus">Verification Status</label>
+                <select id="kbStatus">
+                  <option value="Officially Verified">Officially Verified</option>
+                  <option value="Officially Published">Officially Published</option>
+                  <option value="Secondary Source">Secondary Source</option>
+                  <option value="Historical">Historical</option>
+                  <option value="Needs Review">Needs Review</option>
+                </select>
+              </div>
+            </div>
+            <div style="display:flex;gap:8px">
+              <button class="btn-primary" type="submit">Save Knowledge Entry</button>
+              <button id="kbCancelEditBtn" class="btn-secondary" type="button" hidden>Cancel Edit</button>
+            </div>
+          </form>
+        </div>
+        <div id="kbEntriesList" class="list-stack" style="max-height:none"></div>
+      </section>
+
+      <!-- 8. DATASET MANAGEMENT (KAGGLE & HISTORICAL DATASETS) -->
+      <section id="panel-datasets" class="admin-panel" hidden>
+        <div class="kpi-grid">
+          <div class="kpi-card kpi-coral"><div class="kpi-top"><span>Cataloged Kaggle Sources</span><span>🔍</span></div><strong id="dsCatalogCount">0</strong><small id="dsCredStatus">Checking Kaggle credentials…</small></div>
+          <div class="kpi-card kpi-pink"><div class="kpi-top"><span>Imported Datasets</span><span>🗂️</span></div><strong id="dsImportedCount">0</strong><small>CSV &amp; JSON merges</small></div>
+          <div class="kpi-card kpi-sage"><div class="kpi-top"><span>Approved Historical</span><span>✓</span></div><strong id="dsApprovedHist">0</strong><small>Live in student fallback</small></div>
+          <div class="kpi-card kpi-peach"><div class="kpi-top"><span>Pending Review</span><span>⏳</span></div><strong id="dsPendingHist">0</strong><small>Requires admin validation</small></div>
+        </div>
+
+        <div class="card" style="margin-bottom:15px">
+          <div class="card-head">
+            <h3>Import &amp; Preview Education Dataset (CSV / JSON)</h3>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button id="dsRefreshResearchBtn" class="btn-secondary" type="button">↻ Refresh Kaggle Research</button>
+              <button id="dsRetrainBtn" class="btn-secondary" type="button">⚡ Retrain ML Model</button>
+            </div>
+          </div>
+          <form id="dsImportForm" style="display:grid;gap:12px">
+            <div class="form-grid-3">
+              <div class="form-field" style="margin:0"><label for="dsFileInput">Select CSV or JSON File *</label><input id="dsFileInput" type="file" accept=".csv,.json" required></div>
+              <div class="form-field" style="margin:0"><label for="dsNameInput">Dataset Name</label><input id="dsNameInput" type="text" placeholder="e.g. NIRF 2025 Engineering Subset"></div>
+              <div class="form-field" style="margin:0"><label for="dsAcadYearInput">Academic Year</label><input id="dsAcadYearInput" type="text" value="2024-25" placeholder="e.g. 2024-25"></div>
+            </div>
+            <div class="form-grid-3">
+              <div class="form-field" style="margin:0"><label for="dsSourceNameInput">Source Name *</label><input id="dsSourceNameInput" type="text" value="Kaggle Supporting Dataset" placeholder="e.g. Kaggle / NIRF / Official" required></div>
+              <div class="form-field" style="margin:0"><label for="dsSourceUrlInput">Source Reference URL</label><input id="dsSourceUrlInput" type="url" placeholder="https://www.kaggle.com/datasets/..."></div>
+              <div class="form-field" style="margin:0"><label for="dsSourceTierSelect">Source Classification Tier</label>
+                <select id="dsSourceTierSelect">
+                  <option value="kaggle_supporting">Kaggle Supporting Dataset (Pending Review)</option>
+                  <option value="official">Official College Disclosure (Auto-Approved)</option>
+                  <option value="government_nirf">Government / NIRF Report (Auto-Approved)</option>
+                </select>
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+              <button id="dsPreviewBtn" class="btn-secondary" type="button">👁 Preview &amp; Validate Rows</button>
+              <button id="dsConfirmImportBtn" class="btn-primary" type="submit">⬆ Import Validated Dataset</button>
+            </div>
+          </form>
+          <div id="dsPreviewBox" class="form-section" hidden style="margin-top:14px"></div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:15px">
+          <article class="card">
+            <div class="card-head"><h3>Evaluated Kaggle Dataset Catalog</h3><span class="badge badge-type">Supporting Sources</span></div>
+            <div id="dsKaggleSourcesList" class="list-stack" style="max-height:360px"></div>
+          </article>
+          <article class="card">
+            <div class="card-head"><h3>Imported Datasets &amp; Import Logs</h3><span class="badge badge-sage">SQLite Tracking</span></div>
+            <div id="dsImportedDatasetsList" class="list-stack" style="max-height:175px;margin-bottom:10px"></div>
+            <h4 style="margin:8px 0 6px;font:700 12.5px Manrope">Dataset Import Audit Log</h4>
+            <div id="dsImportLogsList" class="list-stack" style="max-height:155px"></div>
+          </article>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>Historical College Records Validation Queue</h3><span class="muted">Approve, Reject, or Delete imported historical fee, placement &amp; admission entries</span></div>
+          <div class="toolbar" style="margin-bottom:12px">
+            <input id="histSearch" type="search" placeholder="Search college, year, or summary…">
+            <select id="histStatusFilter">
+              <option value="">All Approval Statuses</option>
+              <option value="pending_review">Pending Review</option>
+              <option value="approved">Approved</option>
+              <option value="rejected">Rejected</option>
+            </select>
+            <select id="histCatFilter">
+              <option value="">All Categories</option>
+              <option value="fees_and_hostel">Fees &amp; Hostel</option>
+              <option value="placements_and_nirf">Placements &amp; NIRF</option>
+              <option value="admissions_and_eligibility">Admissions &amp; Eligibility</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>College</th><th>Year</th><th>Category</th><th>Summary &amp; Source</th><th>Tier / Status</th><th>Actions</th></tr></thead>
+              <tbody id="histRecordsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2B. LIVE ALL-COLLEGE INTELLIGENCE & DATA MONITOR -->
+      <section id="panel-live-intel" class="admin-panel" hidden>
+        <div class="kpi-grid" id="liveIntelKpis">
+          <div class="kpi-card kpi-coral"><div class="kpi-top"><span>Colleges Monitored</span><span>🏛️</span></div><strong id="liTotalColleges">0</strong><small id="liResearchedSub">0 researched</small></div>
+          <div class="kpi-card kpi-sage"><div class="kpi-top"><span>Fee &amp; Hostel Records</span><span>💳</span></div><strong id="liFeeHostelCount">0</strong><small id="liInternPlaceSub">0 internship · 0 placement</small></div>
+          <div class="kpi-card kpi-peach"><div class="kpi-top"><span>Historical / Needs Review</span><span>⚖️</span></div><strong id="liHistReviewCount">0</strong><small id="liMissingFailedSub">0 missing · 0 failed checks</small></div>
+          <div class="kpi-card kpi-pink"><div class="kpi-top"><span>Stale (&gt;30d) / Missing</span><span>⏱️</span></div><strong id="liStaleMissingCount">0</strong><small>Auto-tracked per schedule</small></div>
+        </div>
+
+        <div class="card" style="margin-bottom:15px">
+          <div class="card-head">
+            <h3>All-College Live Data Retrieval &amp; Scheduler</h3>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button id="liResearchAllBtn" class="btn-primary" type="button">↻ Research All Colleges Now</button>
+              <button id="liExportCsvBtn" class="btn-secondary" type="button">⬇ Export Live Intel CSV</button>
+            </div>
+          </div>
+          <div id="liSchedulesBar" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px"></div>
+        </div>
+
+        <div class="card" style="margin-bottom:15px">
+          <div class="card-head">
+            <h3>All-College Live Coverage Matrix</h3>
+            <input id="liSearchInput" type="search" placeholder="Filter by college name or ID…" style="max-width:260px">
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>College</th>
+                  <th>Fees</th>
+                  <th>Hostel</th>
+                  <th>Admissions</th>
+                  <th>Internships</th>
+                  <th>Placements</th>
+                  <th>Last Updated</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="liMatrixBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head"><h3>Conflicts &amp; Needs Review Queue</h3><span class="badge badge-type" id="liConflictCountBadge">0</span></div>
+            <div id="liConflictsList" class="list-stack" style="max-height:360px"></div>
+          </article>
+          <article class="card">
+            <div class="card-head"><h3>Recent Source Fetch Logs</h3><span class="badge badge-sage">HTTP &amp; PDF Crawl</span></div>
+            <div class="table-wrap" style="max-height:360px;overflow:auto">
+              <table>
+                <thead><tr><th>College</th><th>Source URL</th><th>Status</th><th>Detail</th></tr></thead>
+                <tbody id="liLogsBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 9. ML MODEL TRAINING -->
+      <section id="panel-training" class="admin-panel" hidden>
+        <div class="card" style="margin-bottom:15px">
+          <div class="card-head">
+            <h3>EduNexaAI Intent Classification Engine &amp; 5-Model Benchmark</h3>
+            <button id="retrainModelBtn" class="btn-primary" type="button">⚡ Retrain ML Model Now</button>
+          </div>
+          <div id="trainingMetricsBox" class="muted" style="line-height:1.7"></div>
+          <div id="mlComparisonTableWrap" class="table-wrap" style="margin-top:14px"></div>
+        </div>
+
+        <div class="card" style="margin-bottom:15px">
+          <div class="card-head"><h3>Evaluation Visualizations (Leakage-Free Untouched Group Test)</h3><span class="badge badge-sage">Matplotlib PNG/SVG</span></div>
+          <div id="mlChartsGrid" class="college-cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))"></div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head"><h3>Training Candidates Review Queue</h3><span class="badge badge-type">Human-in-the-Loop</span></div>
+            <form id="candidateQueueForm" class="form-grid-3" style="margin-bottom:12px;align-items:end">
+              <div class="form-field" style="margin:0"><label for="candQueryInput">New Student Phrasing</label><input id="candQueryInput" type="text" placeholder="e.g. kbn placement recruiters 2026" required></div>
+              <div class="form-field" style="margin:0"><label for="candIntentSelect">Suggested Intent</label><select id="candIntentSelect"></select></div>
+              <button class="btn-secondary" type="submit" style="height:40px">+ Queue Candidate</button>
+            </form>
+            <div id="trainingCandidatesList" class="list-stack" style="max-height:320px"></div>
+          </article>
+
+          <article class="card">
+            <div class="card-head"><h3>Saved Model Versions &amp; Rollback</h3><span class="badge badge-active">Version Archive</span></div>
+            <div class="table-wrap" style="max-height:360px;overflow:auto">
+              <table>
+                <thead><tr><th>Version ID</th><th>Algorithm</th><th>Accuracy</th><th>Trained</th><th>Action</th></tr></thead>
+                <tbody id="modelVersionsBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 9. STUDENT ACCOUNTS -->
+      <section id="panel-students" class="admin-panel" hidden>
+        <div class="toolbar">
+          <input id="stuSearch" type="search" placeholder="Search student email or name…">
+          <select id="stuStatusFilter">
+            <option value="">All Account Statuses</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Student Email</th><th>Name</th><th>Status</th><th>Registered</th><th>Last Login</th><th>Conversations</th><th>Action</th></tr></thead>
+            <tbody id="studentsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 10. CONVERSATIONS -->
+      <section id="panel-conversations" class="admin-panel" hidden>
+        <div class="toolbar">
+          <input id="convSearch" type="search" placeholder="Search question, answer, or student…">
+          <select id="convIntentFilter"><option value="">All Intents</option></select>
+          <input id="convDateFrom" type="date" aria-label="Date from">
+          <select id="convFbFilter">
+            <option value="">All Feedback</option>
+            <option value="up">👍 Positive</option>
+            <option value="down">👎 Negative</option>
+          </select>
+          <label class="btn-secondary"><input id="convUnansweredOnly" type="checkbox"> Unanswered Only</label>
+          <button id="exportConvBtn" class="btn-secondary" type="button">⬇ Export CSV</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Student</th><th>Question</th><th>Response</th><th>Intent &amp; Conf.</th><th>Feedback</th><th>Time</th></tr></thead>
+            <tbody id="conversationsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 11. RESPONSE FEEDBACK -->
+      <section id="panel-feedback" class="admin-panel" hidden>
+        <div class="kpi-grid">
+          <div class="kpi-card kpi-sage"><div class="kpi-top"><span>Positive Feedback</span><span>👍</span></div><strong id="fbPosTotal">0</strong></div>
+          <div class="kpi-card kpi-pink"><div class="kpi-top"><span>Negative Feedback</span><span>👎</span></div><strong id="fbNegTotal">0</strong></div>
+          <div class="kpi-card kpi-peach"><div class="kpi-top"><span>Helpful Rate</span><span>✨</span></div><strong id="fbHelpfulPct">0%</strong></div>
+        </div>
+        <div class="grid-2">
+          <article class="card"><div class="card-head"><h3>Frequently Misunderstood Intents (👎)</h3></div><div id="fbMisunderstoodChart" class="h-bars"></div></article>
+          <article class="card"><div class="card-head"><h3>Most Negatively Rated Questions</h3></div><div id="fbNegList" class="list-stack"></div></article>
+        </div>
+      </section>
+
+      <!-- 12. UNANSWERED QUESTIONS -->
+      <section id="panel-unanswered" class="admin-panel" hidden>
+        <div class="card">
+          <div class="card-head"><h3>Unanswered &amp; Low-Confidence Questions Queue</h3><span class="muted">Convert directly into verified Knowledge Base answers or Intent samples</span></div>
+          <div id="unansweredQueueList" class="list-stack" style="max-height:none"></div>
+        </div>
+      </section>
+
+      <!-- 13. ANALYTICS & REPORTS -->
+      <section id="panel-analytics" class="admin-panel" hidden>
+        <div class="card">
+          <div class="card-head"><h3>Downloadable University &amp; AI Reports</h3></div>
+          <p class="muted" style="margin-bottom:14px">Export real database snapshots directly from SQLite.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button id="repExportColleges" class="btn-primary" type="button">⬇ Export Colleges &amp; Courses CSV</button>
+            <button id="repExportConversations" class="btn-secondary" type="button">⬇ Export Conversations &amp; Feedback CSV</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 14. ADMIN ACTIVITY LOGS -->
+      <section id="panel-logs" class="admin-panel" hidden>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Time</th><th>Administrator</th><th>Action</th><th>Target</th><th>Details</th></tr></thead>
+            <tbody id="adminLogsBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 15. SETTINGS -->
+      <section id="panel-settings" class="admin-panel" hidden>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head"><h3>Control Center Appearance &amp; System Info</h3></div>
+            <div class="form-field">
+              <label>Theme Mode</label>
+              <button class="btn-secondary" type="button" data-theme-toggle><span data-theme-icon>🌙</span> <span data-theme-label>Toggle Theme</span></button>
+            </div>
+            <p class="muted">Database: SQLite (<code>data/edunexa.db</code>) · Logo Storage: <code>uploads/logos/</code> · Auth: PBKDF2 + HMAC-SHA256 Role Token.</p>
+          </div>
+          <div class="card">
+            <div class="card-head">
+              <h3>Database &amp; Backend Health</h3>
+              <button id="refreshHealthBtn" class="btn-secondary" type="button">↻ Check Health</button>
+            </div>
+            <div id="systemHealthBox" class="muted" style="line-height:1.75">Loading live SQLite status…</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 16. PROFILE -->
+      <section id="panel-profile" class="admin-panel" hidden>
+        <div class="card" style="max-width:520px">
+          <div class="card-head"><h3>Administrator Profile</h3></div>
+          <p><strong>Signed-in Email:</strong> <span id="adminProfileEmail">—</span></p>
+          <p><strong>Role:</strong> <span class="badge badge-active">Administrator</span></p>
+          <p class="muted">Authorized to manage colleges, logos, courses, student accounts, knowledge base, and ML training.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ADD / EDIT COLLEGE MULTI-SECTION MODAL -->
+  <div id="collegeFormModal" class="modal" hidden role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-college-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="collegeModalTitle">Add New College</h2>
+        <button type="button" class="icon-btn" data-close-college-modal>✕</button>
+      </div>
+      <form id="collegeForm" class="modal-body">
+        <input id="cfMode" type="hidden" value="create">
+
+        <div class="form-section">
+          <h4>1. Basic Information</h4>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfId">Unique College ID *</label><input id="cfId" required placeholder="e.g. DEG011"></div>
+            <div class="form-field"><label for="cfName">College Name *</label><input id="cfName" required placeholder="Official college name"></div>
+            <div class="form-field"><label for="cfType">College Type *</label>
+              <select id="cfType"><option>Degree</option><option>Engineering</option><option>NIT</option><option>IIT</option><option>University</option></select>
+            </div>
+          </div>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfAffiliation">University Affiliation</label><input id="cfAffiliation" placeholder="e.g. Krishna University"></div>
+            <div class="form-field"><label for="cfEstYear">Establishment Year</label><input id="cfEstYear" placeholder="e.g. 1953"></div>
+            <div class="form-field"><label for="cfWebsite">Official Website</label><input id="cfWebsite" type="url" placeholder="https://..."></div>
+          </div>
+          <div class="form-field" style="margin:0"><label for="cfDescription">College Description</label><textarea id="cfDescription" rows="2" placeholder="Verified overview…"></textarea></div>
+        </div>
+
+        <div class="form-section">
+          <h4>2. College Branding (JPG, PNG, WebP)</h4>
+          <div class="logo-uploader">
+            <div id="cfLogoPreview" class="logo-preview-lg">CL</div>
+            <div style="display:grid;gap:8px">
+              <input id="cfLogoFile" type="file" accept="image/jpeg,image/png,image/webp">
+              <div style="display:flex;gap:8px">
+                <button id="cfRemoveLogoBtn" type="button" class="btn-secondary">Remove Logo</button>
+                <small class="muted">Uploaded logos are stored on the server and reflected immediately in Student Discovery.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h4>3. Location Details &amp; Map Location Picker</h4>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfState">State *</label><input id="cfState" required placeholder="Andhra Pradesh"></div>
+            <div class="form-field"><label for="cfDistrict">District *</label><input id="cfDistrict" required placeholder="NTR"></div>
+            <div class="form-field"><label for="cfCity">City *</label><input id="cfCity" required placeholder="Vijayawada"></div>
+          </div>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfAddress">Full Address</label><input id="cfAddress" placeholder="Street, area, PIN code"></div>
+            <div class="form-field"><label for="cfLat">Latitude</label><input id="cfLat" type="number" step="any" placeholder="16.5062"></div>
+            <div class="form-field"><label for="cfLng">Longitude</label><input id="cfLng" type="number" step="any" placeholder="80.6480"></div>
+          </div>
+          <small class="muted">Click on the map below to pick Latitude &amp; Longitude automatically:</small>
+          <div id="pickerMap" class="mini-map"></div>
+        </div>
+
+        <div id="cfInitialCourseSection" class="form-section">
+          <h4>4. Academic Information (Initial Course Record)</h4>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfDegreeProg">Degree Programme</label><select id="cfDegreeProg"><option value="UG">UG</option><option value="PG">PG</option></select></div>
+            <div class="form-field"><label for="cfCourseName">Course Name</label><input id="cfCourseName" placeholder="e.g. B.Sc or B.Tech"></div>
+            <div class="form-field"><label for="cfBranch">Branch / Specialization</label><input id="cfBranch" placeholder="e.g. Computer Science"></div>
+          </div>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfEligibility">Eligibility Criteria</label><input id="cfEligibility" placeholder="e.g. 10+2 PCM / Intermediate"></div>
+            <div class="form-field"><label for="cfAdmProcess">Admission Process</label><input id="cfAdmProcess" placeholder="e.g. APSCHE OAMDC / JoSAA"></div>
+            <div class="form-field"><label for="cfExams">Entrance Examinations</label><input id="cfExams" placeholder="e.g. AP EAPCET / JEE Main"></div>
+          </div>
+          <div class="form-grid-2">
+            <div class="form-field" style="margin:0"><label for="cfSeatIntake">Published Seat Intake</label><input id="cfSeatIntake" placeholder="Leave blank if unverified"></div>
+            <div class="form-field" style="margin:0"><label for="cfCourseDuration">Course Duration</label><input id="cfCourseDuration" placeholder="e.g. 3 Years / 4 Years"></div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h4>5. Admission, Financial &amp; Hostel Information</h4>
+          <div class="form-grid-2" style="margin-bottom:11px">
+            <div class="form-field" style="margin:0"><label for="cfAdmPortalName">Admission Portal Name</label><input id="cfAdmPortalName" placeholder="e.g. APSCHE OAMDC / JoSAA"></div>
+            <div class="form-field" style="margin:0"><label for="cfAdmPortalUrl">Official Admission Portal URL</label><input id="cfAdmPortalUrl" type="url" placeholder="https://..."></div>
+          </div>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfTuition">Tuition Fee (Annual INR)</label><input id="cfTuition" placeholder="Only if officially published"></div>
+            <div class="form-field"><label for="cfHostelFee">Hostel Fee (Annual INR)</label><input id="cfHostelFee" placeholder="Only if officially published"></div>
+            <div class="form-field"><label for="cfMessFee">Mess Fee (Annual INR)</label><input id="cfMessFee" placeholder="Only if officially published"></div>
+          </div>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfOtherCharges">Other Charges</label><input id="cfOtherCharges" placeholder="Exam / lab charges"></div>
+            <div class="form-field"><label for="cfAcadYear">Academic Year</label><input id="cfAcadYear" placeholder="2026"></div>
+            <div class="form-field"><label for="cfFeeUrl">Official Fee Source URL</label><input id="cfFeeUrl" type="url" placeholder="https://..."></div>
+          </div>
+          <div class="form-grid-2" style="margin-bottom:11px">
+            <div class="form-field" style="margin:0"><label for="cfFeeNote">Verified Fee Summary</label><input id="cfFeeNote" placeholder="Summary or 'Contact college'"></div>
+            <div class="form-field" style="margin:0"><label for="cfFeeStatus">Fee Verification Status</label>
+              <select id="cfFeeStatus"><option value="Officially Verified">Officially Verified</option><option value="Officially Published">Officially Published</option><option value="Secondary Source">Secondary Source</option><option value="Historical">Historical</option><option value="Needs Review">Needs Review</option><option value="Not Found">Not Found</option></select>
+            </div>
+          </div>
+          <div class="form-grid-3">
+            <div class="form-field" style="margin:0"><label for="cfHostelAvailable">Hostel Availability</label><input id="cfHostelAvailable" placeholder="e.g. Yes / Girls & Boys"></div>
+            <div class="form-field" style="margin:0"><label for="cfHostelNote">Hostel Details Note</label><input id="cfHostelNote" placeholder="Hostel fee or campus summary"></div>
+            <div class="form-field" style="margin:0"><label for="cfHostelStatus">Hostel Verification Status</label>
+              <select id="cfHostelStatus"><option value="Officially Verified">Officially Verified</option><option value="Officially Published">Officially Published</option><option value="Secondary Source">Secondary Source</option><option value="Historical">Historical</option><option value="Needs Review">Needs Review</option><option value="Not Found">Not Found</option></select>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h4>6. Placement, Internship &amp; Verification Records</h4>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfPlaceStat">Placement Statistics</label><input id="cfPlaceStat" placeholder="Only if officially published"></div>
+            <div class="form-field"><label for="cfAvgPkg">Average / Median Package (LPA)</label><input id="cfAvgPkg" placeholder="e.g. 14.20"></div>
+            <div class="form-field"><label for="cfHighPkg">Highest Package (LPA)</label><input id="cfHighPkg" placeholder="Only if officially published"></div>
+          </div>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfPlaceYear">Placement Year</label><input id="cfPlaceYear" placeholder="e.g. NIRF 2025"></div>
+            <div class="form-field"><label for="cfIntern">Internship Opportunities</label><input id="cfIntern" placeholder="Official internship summary"></div>
+            <div class="form-field"><label for="cfNirfRank">NIRF Rank / Band</label><input id="cfNirfRank" placeholder="e.g. NIRF Band 101-150"></div>
+          </div>
+          <div class="form-grid-3">
+            <div class="form-field"><label for="cfSourceName">Source Organization</label><input id="cfSourceName" placeholder="e.g. Official Website &amp; NIRF"></div>
+            <div class="form-field"><label for="cfSourceUrl">Official Source URL</label><input id="cfSourceUrl" type="url" placeholder="https://..."></div>
+            <div class="form-field"><label for="cfPlaceStatus">Placement Verification</label>
+              <select id="cfPlaceStatus"><option value="Officially Verified">Officially Verified</option><option value="Officially Published">Officially Published</option><option value="Secondary Source">Secondary Source</option><option value="Historical">Historical</option><option value="Needs Review">Needs Review</option><option value="Not Found">Not Found</option></select>
+            </div>
+          </div>
+          <div class="form-field" style="margin:0"><label for="cfPlaceNote">Placement / NIRF Note</label><input id="cfPlaceNote" placeholder="e.g. NIRF Rank & median summary"></div>
+        </div>
+
+        <div class="modal-footer" style="padding:12px 0 0;background:transparent;border-top:0">
+          <button type="button" class="btn-secondary" data-close-college-modal>Cancel</button>
+          <button id="saveCollegeBtn" type="submit" class="btn-primary">Save College ↗</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ADD / EDIT COURSE MODAL -->
+  <div id="courseFormModal" class="modal" hidden role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-course-modal></div>
+    <div class="modal-dialog" style="max-width:660px">
+      <div class="modal-header">
+        <h2 id="courseModalTitle">Add Course</h2>
+        <button type="button" class="icon-btn" data-close-course-modal>✕</button>
+      </div>
+      <form id="courseForm" class="modal-body">
+        <input id="crId" type="hidden">
+        <div class="form-grid-2">
+          <div class="form-field"><label for="crCollege">College *</label><select id="crCollege" required></select></div>
+          <div class="form-field"><label for="crLevel">Level *</label><select id="crLevel"><option>UG</option><option>PG</option></select></div>
+        </div>
+        <div class="form-grid-3">
+          <div class="form-field"><label for="crName">Course Name *</label><input id="crName" required placeholder="e.g. B.Tech"></div>
+          <div class="form-field"><label for="crSpec">Branch / Specialization</label><input id="crSpec" placeholder="e.g. Computer Science"></div>
+          <div class="form-field"><label for="crDuration">Duration</label><input id="crDuration" placeholder="e.g. 4 Years / 3 Years"></div>
+        </div>
+        <div class="form-grid-3">
+          <div class="form-field"><label for="crTuition">Tuition Fee (INR)</label><input id="crTuition" placeholder="e.g. 125000"></div>
+          <div class="form-field"><label for="crIntake">Seat Intake</label><input id="crIntake" placeholder="e.g. 60"></div>
+          <div class="form-field"><label for="crAvgPkg">Avg / Median Package (LPA)</label><input id="crAvgPkg" placeholder="e.g. 12.50"></div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-field"><label for="crAdm">Admission Process</label><input id="crAdm" placeholder="e.g. JoSAA / OAMDC"></div>
+          <div class="form-field"><label for="crElig">Eligibility</label><input id="crElig" placeholder="e.g. 10+2 PCM"></div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-field"><label for="crSource">Official Source URL</label><input id="crSource" type="url" placeholder="https://..."></div>
+          <div class="form-field"><label for="crStatus">Verification Status</label><select id="crStatus"><option value="Officially Verified">Officially Verified</option><option value="Officially Published">Officially Published</option><option value="Secondary Source">Secondary Source</option><option value="Historical">Historical</option><option value="Needs Review">Needs Review</option><option value="Not Found">Not Found</option></select></div>
+        </div>
+        <div class="modal-footer" style="padding:10px 0 0;background:transparent;border-top:0">
+          <button type="button" class="btn-secondary" data-close-course-modal>Cancel</button>
+          <button type="submit" class="btn-primary">Save Course ↗</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- VIEW COLLEGE PROFILE MODAL -->
+  <div id="viewCollegeModal" class="modal" hidden role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-view-modal></div>
+    <div class="modal-dialog" style="max-width:740px">
+      <div class="modal-header">
+        <h2 id="viewColTitle">College Profile</h2>
+        <button type="button" class="icon-btn" data-close-view-modal>✕</button>
+      </div>
+      <div id="viewColBody" class="modal-body"></div>
+      <div class="modal-footer"><button type="button" class="btn-primary" data-close-view-modal>Close</button></div>
+    </div>
+  </div>
+
+  <!-- LIVE INTEL INSPECTOR & ADD OFFICIAL SOURCE MODAL -->
+  <div id="liveIntelInspectModal" class="modal" hidden role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-li-modal></div>
+    <div class="modal-dialog" style="max-width:860px">
+      <div class="modal-header">
+        <h2 id="liInspectTitle">Live College Intelligence Inspector</h2>
+        <button type="button" class="icon-btn" data-close-li-modal>✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="liAddSourceForm" class="form-grid-3" style="margin-bottom:14px;align-items:end">
+          <input id="liSourceCid" type="hidden">
+          <div class="form-field" style="margin:0"><label for="liSourceCategory">Category</label>
+            <select id="liSourceCategory">
+              <option value="fees">Fees</option><option value="hostel">Hostel</option><option value="admissions">Admissions</option>
+              <option value="internships">Internships</option><option value="placements">Placements</option><option value="scholarships">Scholarships</option><option value="notifications">Notifications</option><option value="general">General Portal</option>
+            </select>
+          </div>
+          <div class="form-field" style="margin:0"><label for="liSourceUrlInput">Add Official Source URL / PDF</label><input id="liSourceUrlInput" type="url" placeholder="https://college.edu.in/fees.pdf" required></div>
+          <button type="submit" class="btn-primary" style="height:40px">+ Add &amp; Track URL</button>
+        </form>
+        <div id="liInspectBody"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="liModalRefreshColBtn" type="button" class="btn-secondary">↻ Refresh This College Now</button>
+        <button type="button" class="btn-primary" data-close-li-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONFIRMATION MODAL -->
+  <div id="confirmModal" class="modal" hidden role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-confirm></div>
+    <div class="modal-dialog" style="max-width:420px">
+      <div class="modal-header"><h2 id="confirmTitle">Confirm Action</h2></div>
+      <div class="modal-body"><p id="confirmMsg" class="muted"></p></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" data-close-confirm>Cancel</button>
+        <button id="confirmOkBtn" type="button" class="btn-danger">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="theme.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,401 @@
+{
+  "model_version": "edunexa-logreg-v3.1-20261209-040719",
+  "champion_algorithm": "TF-IDF + Logistic Regression",
+  "trained_at": "2026-12-09T04:07:19.599990+00:00",
+  "status": "Trained & Ready",
+  "dataset": {
+    "primary_dataset": "data\\intent_training_dataset.json",
+    "dataset_version": "3.0.0",
+    "kaggle_merged": false,
+    "kaggle_stats": {
+      "files_found": 0,
+      "raw_patterns": 0,
+      "mapped_patterns": 0,
+      "unique_added": 0
+    },
+    "approved_feedback_candidates_added": 0,
+    "total_samples": 1318,
+    "unique_groups": 541,
+    "num_intents": 26
+  },
+  "split": {
+    "strategy": "Leakage-Free StratifiedGroupKFold (60% Train / 20% Validation / 20% Untouched Test)",
+    "train_samples": 789,
+    "validation_samples": 265,
+    "test_samples": 264,
+    "group_leakage_guaranteed_zero": true
+  },
+  "confidence_thresholds": {
+    "high": 0.5,
+    "medium": 0.32,
+    "low": 0.22,
+    "validation_accuracy_at_high": 0.9391
+  },
+  "held_out_metrics": {
+    "accuracy": 0.9091,
+    "macro_precision": 0.9119,
+    "macro_recall": 0.9073,
+    "macro_f1": 0.9052,
+    "weighted_precision": 0.9146,
+    "weighted_recall": 0.9091,
+    "weighted_f1": 0.9071
+  },
+  "cross_validation_5fold_macro_f1": {
+    "mean": 0.8601,
+    "std": 0.0295
+  },
+  "baseline_comparison": {
+    "tfidf_logreg": {
+      "label": "TF-IDF + Logistic Regression",
+      "accuracy": 0.9091,
+      "macro_precision": 0.9119,
+      "macro_recall": 0.9073,
+      "macro_f1": 0.9052,
+      "weighted_f1": 0.9071,
+      "train_time_ms": 1070.1,
+      "avg_inference_ms": 0.088,
+      "params": {
+        "C": 12.0
+      }
+    },
+    "tfidf_linearsvc": {
+      "label": "TF-IDF + Calibrated LinearSVC",
+      "accuracy": 0.8939,
+      "macro_precision": 0.8963,
+      "macro_recall": 0.8942,
+      "macro_f1": 0.8911,
+      "weighted_f1": 0.8928,
+      "train_time_ms": 472.5,
+      "avg_inference_ms": 0.081,
+      "params": {
+        "C": 1.5
+      }
+    },
+    "tfidf_complement_nb": {
+      "label": "TF-IDF + Complement NB",
+      "accuracy": 0.8409,
+      "macro_precision": 0.8556,
+      "macro_recall": 0.8469,
+      "macro_f1": 0.8422,
+      "weighted_f1": 0.8377,
+      "train_time_ms": 72.2,
+      "avg_inference_ms": 0.075,
+      "params": {
+        "alpha": 0.7
+      }
+    },
+    "tfidf_random_forest": {
+      "label": "TF-IDF + Random Forest",
+      "accuracy": 0.7689,
+      "macro_precision": 0.805,
+      "macro_recall": 0.7656,
+      "macro_f1": 0.7618,
+      "weighted_f1": 0.7602,
+      "train_time_ms": 736.1,
+      "avg_inference_ms": 0.278,
+      "params": {}
+    },
+    "tfidf_hist_gb": {
+      "label": "TF-IDF (SVD) + HistGradientBoosting",
+      "accuracy": 0.7841,
+      "macro_precision": 0.8036,
+      "macro_recall": 0.7827,
+      "macro_f1": 0.7874,
+      "weighted_f1": 0.7829,
+      "train_time_ms": 7465.0,
+      "avg_inference_ms": 0.248,
+      "params": {}
+    }
+  },
+  "transformer_evaluation": {
+    "justified_currently": false,
+    "environment_note": "PyTorch CPU is present, while HuggingFace transformers weights are absent locally (no external HF download required).",
+    "reason": "Across 1318 bilingual EN/TE/mixed utterances and 26 intents under strict group-aware evaluation, TF-IDF + Logistic Regression reaches 90.91% test accuracy in <0.088ms/query without heavy transformer RAM overhead or cloud weight downloads."
+  },
+  "chart_urls": [
+    "/ml/artifacts/charts/model_comparison.png",
+    "/ml/artifacts/charts/confusion_matrix.png",
+    "/ml/artifacts/charts/per_intent_f1.png",
+    "/ml/artifacts/charts/dataset_distribution.png"
+  ],
+  "per_class_metrics": {
+    "admission_deadlines": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1_score": 0.9474,
+      "support": 10
+    },
+    "admissions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 12
+    },
+    "btech_mtech_courses": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 14
+    },
+    "career_guidance": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1_score": 0.9474,
+      "support": 10
+    },
+    "college_comparisons": {
+      "precision": 0.8889,
+      "recall": 1.0,
+      "f1_score": 0.9412,
+      "support": 8
+    },
+    "college_discovery": {
+      "precision": 1.0,
+      "recall": 0.7692,
+      "f1_score": 0.8696,
+      "support": 13
+    },
+    "college_fees": {
+      "precision": 0.9333,
+      "recall": 1.0,
+      "f1_score": 0.9655,
+      "support": 14
+    },
+    "college_locations": {
+      "precision": 0.8182,
+      "recall": 1.0,
+      "f1_score": 0.9,
+      "support": 9
+    },
+    "cutoffs_allotment": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1_score": 0.875,
+      "support": 8
+    },
+    "degree_courses": {
+      "precision": 0.7778,
+      "recall": 1.0,
+      "f1_score": 0.875,
+      "support": 14
+    },
+    "eligibility": {
+      "precision": 0.8889,
+      "recall": 0.8,
+      "f1_score": 0.8421,
+      "support": 10
+    },
+    "entrance_examinations": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1_score": 0.875,
+      "support": 8
+    },
+    "faculty_infrastructure": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1_score": 0.9474,
+      "support": 9
+    },
+    "fee_waiver_remission": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1_score": 0.9474,
+      "support": 9
+    },
+    "follow_up_questions": {
+      "precision": 1.0,
+      "recall": 0.6364,
+      "f1_score": 0.7778,
+      "support": 11
+    },
+    "general_student_questions": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1_score": 0.9474,
+      "support": 10
+    },
+    "greetings_small_talk": {
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1_score": 0.9524,
+      "support": 10
+    },
+    "historical_fees_placements": {
+      "precision": 0.8889,
+      "recall": 0.8,
+      "f1_score": 0.8421,
+      "support": 10
+    },
+    "hostel_availability": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1_score": 0.8,
+      "support": 10
+    },
+    "hostel_fees": {
+      "precision": 0.7143,
+      "recall": 0.625,
+      "f1_score": 0.6667,
+      "support": 8
+    },
+    "internships": {
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1_score": 0.9524,
+      "support": 10
+    },
+    "nearby_colleges": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 8
+    },
+    "nirf_rankings": {
+      "precision": 0.8889,
+      "recall": 0.8,
+      "f1_score": 0.8421,
+      "support": 10
+    },
+    "placements": {
+      "precision": 0.8333,
+      "recall": 0.9091,
+      "f1_score": 0.8696,
+      "support": 11
+    },
+    "recruiting_companies": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 8
+    },
+    "scholarships": {
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1_score": 0.9524,
+      "support": 10
+    }
+  },
+  "misclassified_test_examples": [
+    {
+      "text": "ఇక్కడ ఉన్న కళాశాలలు చూపించు college",
+      "true_intent": "college_discovery",
+      "predicted_intent": "college_locations"
+    },
+    {
+      "text": "కళాశాలల జాబితా చూపించు college",
+      "true_intent": "college_discovery",
+      "predicted_intent": "college_locations"
+    },
+    {
+      "text": "manchi autonomous degree college show",
+      "true_intent": "college_discovery",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "boys hostel yearly charges at __college__",
+      "true_intent": "hostel_fees",
+      "predicted_intent": "hostel_availability"
+    },
+    {
+      "text": "total annual residential expense at __college__",
+      "true_intent": "hostel_fees",
+      "predicted_intent": "college_fees"
+    },
+    {
+      "text": "hostel fee concession for sc st students",
+      "true_intent": "hostel_fees",
+      "predicted_intent": "fee_waiver_remission"
+    },
+    {
+      "text": "on campus hostel rooms",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "faculty_infrastructure"
+    },
+    {
+      "text": "hostel sharing room capacity and mess allotment rules at __college__",
+      "true_intent": "hostel_availability",
+      "predicted_intent": "hostel_fees"
+    },
+    {
+      "text": "am i eligible",
+      "true_intent": "eligibility",
+      "predicted_intent": "greetings_small_talk"
+    },
+    {
+      "text": "డిగ్రీ కోర్సులకు కనీస మార్కులు ఎంత? eligibility degree courses how much",
+      "true_intent": "eligibility",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "does __college__ have campus placements",
+      "true_intent": "placements",
+      "predicted_intent": "hostel_availability"
+    },
+    {
+      "text": "i like coding and ai what degree is best",
+      "true_intent": "career_guidance",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "do degree colleges need eapcet",
+      "true_intent": "entrance_examinations",
+      "predicted_intent": "degree_courses"
+    },
+    {
+      "text": "deadline for aicte pragati scholarship",
+      "true_intent": "admission_deadlines",
+      "predicted_intent": "scholarships"
+    },
+    {
+      "text": "define four pillars of oops",
+      "true_intent": "general_student_questions",
+      "predicted_intent": "nirf_rankings"
+    },
+    {
+      "text": "and eligibility",
+      "true_intent": "follow_up_questions",
+      "predicted_intent": "eligibility"
+    },
+    {
+      "text": "compare it with __college__",
+      "true_intent": "follow_up_questions",
+      "predicted_intent": "college_comparisons"
+    },
+    {
+      "text": "and its hostel charges",
+      "true_intent": "follow_up_questions",
+      "predicted_intent": "hostel_fees"
+    },
+    {
+      "text": "does it offer paid summer internships?",
+      "true_intent": "follow_up_questions",
+      "predicted_intent": "internships"
+    },
+    {
+      "text": "give past placement percentage and package",
+      "true_intent": "historical_fees_placements",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "last year average package at __college__",
+      "true_intent": "historical_fees_placements",
+      "predicted_intent": "placements"
+    },
+    {
+      "text": "show nirf 2024 and 2025 ranks",
+      "true_intent": "nirf_rankings",
+      "predicted_intent": "historical_fees_placements"
+    },
+    {
+      "text": "what is __college__ engineering rank",
+      "true_intent": "nirf_rankings",
+      "predicted_intent": "cutoffs_allotment"
+    },
+    {
+      "text": "ఈఏపీసెట్ సీటు ఎలా వస్తుంది entrance exam",
+      "true_intent": "cutoffs_allotment",
+      "predicted_intent": "entrance_examinations"
+    }
+  ]
+}

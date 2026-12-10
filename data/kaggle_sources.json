@@ -1,0 +1,898 @@
+{
+  "catalog_version": "1.0.0",
+  "researched_at": "2026-12-08T14:01:38.634133+00:00",
+  "research_method": "Live Kaggle API v1 public dataset metadata search",
+  "credentials_present": false,
+  "note": "Metadata fetched from https://www.kaggle.com/api/v1/datasets/list. Archive ZIP downloads require valid Kaggle API credentials (~/.kaggle/kaggle.json or KAGGLE_USERNAME/KAGGLE_KEY). Kaggle datasets are supporting data sources only and require administrator validation against official portals.",
+  "datasets": [
+    {
+      "id": "kaggle_nirf_top100_2025",
+      "slug": "venkatagirigowda/nirf-2025-top-100-engineering-colleges-in-india",
+      "title": "NIRF 2025 - Top 100 Engineering Colleges in India",
+      "url": "https://www.kaggle.com/datasets/venkatagirigowda/nirf-2025-top-100-engineering-colleges-in-india",
+      "categories": [
+        "nirf_rankings",
+        "engineering_colleges"
+      ],
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "last_updated": "2025-10-30T09:03:30.193Z",
+      "total_bytes": 4551,
+      "usability_rating": 0.7059,
+      "ap_relevance": "Covers IITs and NITs nationwide including AP/South India engineering context",
+      "quality_evaluation": "High source alignment (NIRF 2025); CC BY 4.0 permits academic attribution reuse",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_nirf_2016_2025",
+      "slug": "iitanshravan/nirf-rankings-dataset-20162025",
+      "title": "NIRF Rankings Dataset 2016-2025",
+      "url": "https://www.kaggle.com/datasets/iitanshravan/nirf-rankings-dataset-20162025",
+      "categories": [
+        "nirf_rankings",
+        "historical_college_info"
+      ],
+      "license": "Apache 2.0",
+      "last_updated": "2025-11-05T02:36:49.03Z",
+      "total_bytes": 44040,
+      "usability_rating": 1.0,
+      "ap_relevance": "Multi-year longitudinal NIRF historical rankings across India",
+      "quality_evaluation": "Usability 1.0, Apache 2.0 permissive license, clean historical time-series",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_nirf_universities",
+      "slug": "nilesh2042/nirf-indian-university-rankings",
+      "title": "NIRF Indian University Rankings by Gov. of India",
+      "url": "https://www.kaggle.com/datasets/nilesh2042/nirf-indian-university-rankings",
+      "categories": [
+        "nirf_rankings",
+        "degree_colleges_universities"
+      ],
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "last_updated": "2025-07-25T15:53:21.143Z",
+      "total_bytes": 3058,
+      "usability_rating": 0.7059,
+      "ap_relevance": "University-level NIRF metrics applicable to AP universities and central institutes",
+      "quality_evaluation": "Compact verified Gov. of India NIRF subset; CC BY 4.0 license",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_ap_eamcet_2025",
+      "slug": "tr1n1rayabharapu/2025-eamcet-allotment-data",
+      "title": "2025 EAMCET Allotment Data",
+      "url": "https://www.kaggle.com/datasets/tr1n1rayabharapu/2025-eamcet-allotment-data",
+      "categories": [
+        "admissions",
+        "entrance_exams",
+        "andhra_pradesh"
+      ],
+      "license": "MIT",
+      "last_updated": "2025-12-30T05:14:54.347Z",
+      "total_bytes": 1717615,
+      "usability_rating": 1.0,
+      "ap_relevance": "Directly relevant to Andhra Pradesh & Telangana EAMCET/EAPCET branch-wise allotments",
+      "quality_evaluation": "MIT license, Usability 1.0, rich AP/TS engineering cutoff and branch coverage",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_ap_eapcet_2022",
+      "slug": "lokeshmadiga/apeamcet-2022-ranks-cutoff",
+      "title": "APEAMCET 2022 Ranks Cutoff Data",
+      "url": "https://www.kaggle.com/datasets/lokeshmadiga/apeamcet-2022-ranks-cutoff",
+      "categories": [
+        "admissions",
+        "entrance_exams",
+        "andhra_pradesh"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2023-10-22T08:30:22.903Z",
+      "total_bytes": 2231407,
+      "usability_rating": 1.0,
+      "ap_relevance": "Andhra Pradesh AP EAMCET college-branch-category cutoff benchmark dataset",
+      "quality_evaluation": "CC0 Public Domain, Usability 1.0; historical AP cutoff reference only",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_iit_nit_cutoff",
+      "slug": "rumbleftw/iit-nit-data",
+      "title": "IIT-NIT category-wise cutoff data",
+      "url": "https://www.kaggle.com/datasets/rumbleftw/iit-nit-data",
+      "categories": [
+        "engineering_colleges",
+        "admissions",
+        "cutoffs"
+      ],
+      "license": "Community Data License Agreement - Sharing - Version 1.0",
+      "last_updated": "2022-07-16T16:05:02.567Z",
+      "total_bytes": 385875,
+      "usability_rating": 1.0,
+      "ap_relevance": "Covers all 5 IITs and 5 NITs in EduNexaAI (IITM, IITD, IITB, IITK, IITKGP, NITT, NITR, NITK, NITC, NITW)",
+      "quality_evaluation": "Usability 1.0; useful historical JoSAA category cutoff baseline",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_top100_eng_fees_pkgs",
+      "slug": "alanyt/top-100-engineering-colleges-in-india",
+      "title": "TOP 100 ENGINEERING COLLEGES IN INDIA",
+      "url": "https://www.kaggle.com/datasets/alanyt/top-100-engineering-colleges-in-india",
+      "categories": [
+        "fees",
+        "placements",
+        "engineering_colleges"
+      ],
+      "license": "Apache 2.0",
+      "last_updated": "2024-07-24T15:13:11.623Z",
+      "total_bytes": 14718,
+      "usability_rating": 0.4118,
+      "ap_relevance": "Includes IITs/NITs with fees, placement rates, average packages, and accepted exams",
+      "quality_evaluation": "Apache 2.0 license; third-party web scrape — treat strictly as supporting reference requiring official verification",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_eng_colleges_india",
+      "slug": "shrirangmhalgi/engineering-colleges-in-india",
+      "title": "Engineering Colleges In India",
+      "url": "https://www.kaggle.com/datasets/shrirangmhalgi/engineering-colleges-in-india",
+      "categories": [
+        "engineering_colleges",
+        "courses_branches",
+        "fees"
+      ],
+      "license": "Other (specified in description)",
+      "last_updated": "2020-02-25T13:19:51.573Z",
+      "total_bytes": 586384,
+      "usability_rating": 0.8235,
+      "ap_relevance": "Directory of Indian engineering colleges with courses, facilities, and fees (older 2020 snapshot)",
+      "quality_evaluation": "Older historical snapshot (2020) — must always be marked historical/supporting",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_admission_chatbot_intents",
+      "slug": "prthmeshsalunkhe/admission-enquiry-chatbot",
+      "title": "Admission Enquiry Chatbot",
+      "url": "https://www.kaggle.com/datasets/prthmeshsalunkhe/admission-enquiry-chatbot",
+      "categories": [
+        "chatbot_intents",
+        "admissions",
+        "fees",
+        "hostel"
+      ],
+      "license": "MIT",
+      "last_updated": "2024-06-20T08:41:20.347Z",
+      "total_bytes": 8367,
+      "usability_rating": 0.8125,
+      "ap_relevance": "English student intent phrasing patterns for fees, hostel, admissions, placements, scholarships",
+      "quality_evaluation": "MIT license; use only question patterns (do not copy institution-specific MMCOE answers)",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_college_admission_india",
+      "slug": "kundanbedmutha/college-admission-dataset-india",
+      "title": "College Admission Dataset (India)",
+      "url": "https://www.kaggle.com/datasets/kundanbedmutha/college-admission-dataset-india",
+      "categories": [
+        "admissions",
+        "scholarships",
+        "entrance_exams"
+      ],
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "last_updated": "2025-11-17T15:37:34.59Z",
+      "total_bytes": 388194,
+      "usability_rating": 1.0,
+      "ap_relevance": "Multi-state Indian college admission eligibility, entrance tests (JEE/CET), and scholarship patterns",
+      "quality_evaluation": "CC BY 4.0, updated Nov 2025; useful for scholarship/admission pattern analysis",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_india_scholarships",
+      "slug": "naveenpradhaph/india-scholarship-data",
+      "title": "Indian Scholarship Data",
+      "url": "https://www.kaggle.com/datasets/naveenpradhaph/india-scholarship-data",
+      "categories": [
+        "scholarships"
+      ],
+      "license": "Unknown",
+      "last_updated": "2023-08-22T08:37:45.787Z",
+      "total_bytes": 24546187,
+      "usability_rating": 0.4706,
+      "ap_relevance": "Covers Indian national/state scholarship schemes and eligibility",
+      "quality_evaluation": "Requires license review and verification against scholarships.gov.in / jnanabhumi.ap.gov.in",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_eng_placement",
+      "slug": "chandhurubaskar/campus-placement-data-for-engineering-colleges",
+      "title": "Campus placement data for engineering colleges",
+      "url": "https://www.kaggle.com/datasets/chandhurubaskar/campus-placement-data-for-engineering-colleges",
+      "categories": [
+        "placements",
+        "internships"
+      ],
+      "license": "Other (specified in description)",
+      "last_updated": "2023-08-29T08:01:47.78Z",
+      "total_bytes": 102103,
+      "usability_rating": 0.8235,
+      "ap_relevance": "Benchmark engineering campus placement & internship conversion features",
+      "quality_evaluation": "Supporting dataset only; never substitute for official college NIRF placement data",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_satyajeet69_top_engineering_colleges_in_india_2025",
+      "slug": "satyajeet69/top-engineering-colleges-in-india-2025",
+      "title": "Top Engineering Colleges in India (2025)",
+      "url": "https://www.kaggle.com/datasets/satyajeet69/top-engineering-colleges-in-india-2025",
+      "categories": [
+        "nirf_rankings",
+        "engineering_colleges",
+        "admissions"
+      ],
+      "license": "CC BY-SA 4.0",
+      "last_updated": "2025-05-29T05:02:19.78Z",
+      "total_bytes": 2465,
+      "usability_rating": 0.5294,
+      "ap_relevance": "Medium — covers Indian education (india)",
+      "quality_evaluation": "Usability 0.53; License: CC BY-SA 4.0. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_ramram234_jee_cutoff_2018_2025_round_1to6",
+      "slug": "ramram234/jee-cutoff-2018-2025-round-1to6",
+      "title": "JoSAA Cutoff (2018-2025) (Round 1-6)",
+      "url": "https://www.kaggle.com/datasets/ramram234/jee-cutoff-2018-2025-round-1to6",
+      "categories": [
+        "admissions"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2025-12-12T09:13:24.133Z",
+      "total_bytes": 4664025,
+      "usability_rating": 0.6471,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.65; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_prateekkhandelwal18_indian_college_reviews",
+      "slug": "prateekkhandelwal18/indian-college-reviews",
+      "title": "Indian college reviews",
+      "url": "https://www.kaggle.com/datasets/prateekkhandelwal18/indian-college-reviews",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2023-07-04T06:58:55.023Z",
+      "total_bytes": 7935501,
+      "usability_rating": 0.8824,
+      "ap_relevance": "Medium — covers Indian education (india, indian)",
+      "quality_evaluation": "Usability 0.88; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_shambhurajejagadale_student_placement_and_career_success_dataset_2026",
+      "slug": "shambhurajejagadale/student-placement-and-career-success-dataset-2026",
+      "title": "Student Placement & Career Success Dataset 2026",
+      "url": "https://www.kaggle.com/datasets/shambhurajejagadale/student-placement-and-career-success-dataset-2026",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2026-05-27T10:25:16.853Z",
+      "total_bytes": 1410717,
+      "usability_rating": 1.0,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 1.0; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_sinofpride07_nirf_engineering_college_ranking_2020_india",
+      "slug": "sinofpride07/nirf-engineering-college-ranking-2020-india",
+      "title": "NIRF Engineering College Ranking 2020 India",
+      "url": "https://www.kaggle.com/datasets/sinofpride07/nirf-engineering-college-ranking-2020-india",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "Other (specified in description)",
+      "last_updated": "2020-06-16T10:46:11.717Z",
+      "total_bytes": 9394,
+      "usability_rating": 1.0,
+      "ap_relevance": "High — covers IIT/NIT & NIRF Indian institutions",
+      "quality_evaluation": "Usability 1.0; License: Other (specified in description). Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_shambhurajejagadale_indian_fresher_job_market_who_gets_hired_and_why",
+      "slug": "shambhurajejagadale/indian-fresher-job-market-who-gets-hired-and-why",
+      "title": "Indian Fresher Job Market: Who Gets Hired & Why?",
+      "url": "https://www.kaggle.com/datasets/shambhurajejagadale/indian-fresher-job-market-who-gets-hired-and-why",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2026-05-24T14:28:49.14Z",
+      "total_bytes": 273608,
+      "usability_rating": 1.0,
+      "ap_relevance": "Medium — covers Indian education (india, indian)",
+      "quality_evaluation": "Usability 1.0; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_manishkc06_engineering_graduate_salary_prediction",
+      "slug": "manishkc06/engineering-graduate-salary-prediction",
+      "title": "Engineering Graduate Salary Prediction",
+      "url": "https://www.kaggle.com/datasets/manishkc06/engineering-graduate-salary-prediction",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "Unknown",
+      "last_updated": "2020-09-13T19:24:18.157Z",
+      "total_bytes": 176121,
+      "usability_rating": 0.5882,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.59; License: Unknown. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_anmolgargnsut_nsut_cutoff_for_b_tech_admission",
+      "slug": "anmolgargnsut/nsut-cutoff-for-b-tech-admission",
+      "title": "NSUT cutoff for B.Tech admission",
+      "url": "https://www.kaggle.com/datasets/anmolgargnsut/nsut-cutoff-for-b-tech-admission",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2024-02-25T17:45:11.96Z",
+      "total_bytes": 2726,
+      "usability_rating": 1.0,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 1.0; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_nagarshivam_india_colleges_and_cities",
+      "slug": "nagarshivam/india-colleges-and-cities",
+      "title": "India Schools, Colleges  and Cities",
+      "url": "https://www.kaggle.com/datasets/nagarshivam/india-colleges-and-cities",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2026-08-10T06:13:48.08Z",
+      "total_bytes": 105409,
+      "usability_rating": 1.0,
+      "ap_relevance": "Medium — covers Indian education (india)",
+      "quality_evaluation": "Usability 1.0; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_divyanshukunwar_josaa_engineering_schools_seat_allocation_jee",
+      "slug": "divyanshukunwar/josaa-engineering-schools-seat-allocation-jee",
+      "title": "JOSAA Engineering Schools Seat Allocation (JEE)",
+      "url": "https://www.kaggle.com/datasets/divyanshukunwar/josaa-engineering-schools-seat-allocation-jee",
+      "categories": [
+        "engineering_colleges",
+        "admissions"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2022-12-28T04:29:39.753Z",
+      "total_bytes": 3306824,
+      "usability_rating": 0.9706,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.97; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_notcostheta_engineering_colleges_in_maharashtra",
+      "slug": "notcostheta/engineering-colleges-in-maharashtra",
+      "title": "Engineering Colleges In Maharashtra 2022",
+      "url": "https://www.kaggle.com/datasets/notcostheta/engineering-colleges-in-maharashtra",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+      "last_updated": "2023-06-05T14:51:37.277Z",
+      "total_bytes": 8675837,
+      "usability_rating": 1.0,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 1.0; License: Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0). Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_ranirathore_enginering_placement",
+      "slug": "ranirathore/enginering-placement",
+      "title": "Indian_Engineering_Colleges",
+      "url": "https://www.kaggle.com/datasets/ranirathore/enginering-placement",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "Unknown",
+      "last_updated": "2023-06-30T17:06:08.587Z",
+      "total_bytes": 89309,
+      "usability_rating": 0.4706,
+      "ap_relevance": "Medium — covers Indian education (india, indian)",
+      "quality_evaluation": "Usability 0.47; License: Unknown. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_deaneshtakkallapati_india_engineering_seats_based_on_jee_rank_analysis",
+      "slug": "deaneshtakkallapati/india-engineering-seats-based-on-jee-rank-analysis",
+      "title": "India-Engineering-Seats-Based-On-JEE-Rank-Analysis",
+      "url": "https://www.kaggle.com/datasets/deaneshtakkallapati/india-engineering-seats-based-on-jee-rank-analysis",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "Apache 2.0",
+      "last_updated": "2026-02-18T11:08:12.377Z",
+      "total_bytes": 335482,
+      "usability_rating": 1.0,
+      "ap_relevance": "Medium — covers Indian education (india)",
+      "quality_evaluation": "Usability 1.0; License: Apache 2.0. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_nehaprabhavalkar_indian_universities_rankings_2020",
+      "slug": "nehaprabhavalkar/indian-universities-rankings-2020",
+      "title": "Indian Universities Rankings [2020]",
+      "url": "https://www.kaggle.com/datasets/nehaprabhavalkar/indian-universities-rankings-2020",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "Other (specified in description)",
+      "last_updated": "2020-09-20T06:01:50.627Z",
+      "total_bytes": 19798,
+      "usability_rating": 1.0,
+      "ap_relevance": "Medium — covers Indian education (india, indian)",
+      "quality_evaluation": "Usability 1.0; License: Other (specified in description). Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_siddrastogi_nirf_india_rankings_from_2019_by_category",
+      "slug": "siddrastogi/nirf-india-rankings-from-2019-by-category",
+      "title": "NIRF India Rankings from 2019 by Category",
+      "url": "https://www.kaggle.com/datasets/siddrastogi/nirf-india-rankings-from-2019-by-category",
+      "categories": [
+        "engineering_colleges"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2023-06-05T19:42:35.543Z",
+      "total_bytes": 95421,
+      "usability_rating": 1.0,
+      "ap_relevance": "High — covers IIT/NIT & NIRF Indian institutions",
+      "quality_evaluation": "Usability 1.0; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_ashishsahani_hospital_admissions_data",
+      "slug": "ashishsahani/hospital-admissions-data",
+      "title": "Hospital Admissions Data",
+      "url": "https://www.kaggle.com/datasets/ashishsahani/hospital-admissions-data",
+      "categories": [
+        "admissions"
+      ],
+      "license": "CC BY-NC-SA 4.0",
+      "last_updated": "2022-01-21T02:17:27.383Z",
+      "total_bytes": 522833,
+      "usability_rating": 0.9412,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.94; License: CC BY-NC-SA 4.0. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_satyampandey4229_iit_and_nit_colleges_admission_criteria",
+      "slug": "satyampandey4229/iit-and-nit-colleges-admission-criteria",
+      "title": "IIT and NIT Colleges Admission Criteria",
+      "url": "https://www.kaggle.com/datasets/satyampandey4229/iit-and-nit-colleges-admission-criteria",
+      "categories": [
+        "admissions"
+      ],
+      "license": "Unknown",
+      "last_updated": "2023-02-07T09:03:33.03Z",
+      "total_bytes": 811789,
+      "usability_rating": 0.8235,
+      "ap_relevance": "Medium — covers Indian education (nit, iit)",
+      "quality_evaluation": "Usability 0.82; License: Unknown. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_rahulkumarnitw_josaa_opening_and_closing_rank_dataset_2024",
+      "slug": "rahulkumarnitw/josaa-opening-and-closing-rank-dataset-2024",
+      "title": "JoSAA Opening and Closing Rank Dataset 2024",
+      "url": "https://www.kaggle.com/datasets/rahulkumarnitw/josaa-opening-and-closing-rank-dataset-2024",
+      "categories": [
+        "admissions"
+      ],
+      "license": "Apache 2.0",
+      "last_updated": "2024-08-15T14:36:45.42Z",
+      "total_bytes": 3847728,
+      "usability_rating": 0.7647,
+      "ap_relevance": "Medium — covers Indian education (nit)",
+      "quality_evaluation": "Usability 0.76; License: Apache 2.0. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_skaman_college_admission_prediction",
+      "slug": "skaman/college-admission-prediction",
+      "title": "college admission prediction.",
+      "url": "https://www.kaggle.com/datasets/skaman/college-admission-prediction",
+      "categories": [
+        "admissions"
+      ],
+      "license": "Unknown",
+      "last_updated": "2020-06-30T12:58:55.957Z",
+      "total_bytes": 2551,
+      "usability_rating": 0.2353,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.24; License: Unknown. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_omapar_2025_dataset_csvexcel_ai_and_mh",
+      "slug": "omapar/2025-dataset-csvexcel-ai-and-mh",
+      "title": "MHTCET 2025 Engineering Cutoff Dataset (AI & MH) ",
+      "url": "https://www.kaggle.com/datasets/omapar/2025-dataset-csvexcel-ai-and-mh",
+      "categories": [
+        "admissions"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2026-02-09T12:17:40.167Z",
+      "total_bytes": 6607989,
+      "usability_rating": 0.7647,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.76; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_dharshinisanapureddy_indian_engineering_college_admissions_dataset",
+      "slug": "dharshinisanapureddy/indian-engineering-college-admissions-dataset",
+      "title": "INDIAN ENGINEERING COLLEGE ADMISSIONS DATASET",
+      "url": "https://www.kaggle.com/datasets/dharshinisanapureddy/indian-engineering-college-admissions-dataset",
+      "categories": [
+        "admissions"
+      ],
+      "license": "Apache 2.0",
+      "last_updated": "2026-10-22T13:47:03.76Z",
+      "total_bytes": 57683,
+      "usability_rating": 0.2353,
+      "ap_relevance": "Medium — covers Indian education (india, indian)",
+      "quality_evaluation": "Usability 0.24; License: Apache 2.0. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_ishita1singh_josaa_college_predictor",
+      "slug": "ishita1singh/josaa-college-predictor",
+      "title": "Josaa college predictor",
+      "url": "https://www.kaggle.com/datasets/ishita1singh/josaa-college-predictor",
+      "categories": [
+        "admissions"
+      ],
+      "license": "Apache 2.0",
+      "last_updated": "2026-04-18T13:13:33.087Z",
+      "total_bytes": 369151,
+      "usability_rating": 0.4706,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.47; License: Apache 2.0. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_harinarayanan5_students_performance",
+      "slug": "harinarayanan5/students-performance",
+      "title": "MODEL STUDENTS DATASET ",
+      "url": "https://www.kaggle.com/datasets/harinarayanan5/students-performance",
+      "categories": [
+        "admissions"
+      ],
+      "license": "MIT",
+      "last_updated": "2025-03-19T17:18:47.637Z",
+      "total_bytes": 905842,
+      "usability_rating": 0.9412,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.94; License: MIT. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_edufarming_cuet_ug_cutoffs",
+      "slug": "edufarming/cuet-ug-cutoffs",
+      "title": "CUET UG Cut-offs 2024-2026 (Official Lists)",
+      "url": "https://www.kaggle.com/datasets/edufarming/cuet-ug-cutoffs",
+      "categories": [
+        "admissions"
+      ],
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "last_updated": "2026-09-30T05:58:05.18Z",
+      "total_bytes": 1356503,
+      "usability_rating": 0.8235,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.82; License: Attribution 4.0 International (CC BY 4.0). Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_sowmithns_kcet_college_admission_and_cutoff_trends_2023_2024",
+      "slug": "sowmithns/kcet-college-admission-and-cutoff-trends-2023-2024",
+      "title": "KCET College Admission & Cutoff Trends (2023-2025)",
+      "url": "https://www.kaggle.com/datasets/sowmithns/kcet-college-admission-and-cutoff-trends-2023-2024",
+      "categories": [
+        "admissions"
+      ],
+      "license": "CC BY-SA 4.0",
+      "last_updated": "2026-03-10T15:20:23.2Z",
+      "total_bytes": 2960708,
+      "usability_rating": 0.5294,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.53; License: CC BY-SA 4.0. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_jyotirautela_depaul_university_dataser",
+      "slug": "jyotirautela/depaul-university-dataser",
+      "title": "DePaul University DataSet",
+      "url": "https://www.kaggle.com/datasets/jyotirautela/depaul-university-dataser",
+      "categories": [
+        "admissions"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2026-06-15T16:31:39.26Z",
+      "total_bytes": 582112,
+      "usability_rating": 0.7647,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.76; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_dipakjadar_child_education_and_retention_report_analysis",
+      "slug": "dipakjadar/child-education-and-retention-report-analysis",
+      "title": "Child education and retention Report Analysis",
+      "url": "https://www.kaggle.com/datasets/dipakjadar/child-education-and-retention-report-analysis",
+      "categories": [
+        "scholarships"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2026-05-06T16:15:38.1Z",
+      "total_bytes": 49477974,
+      "usability_rating": 0.7647,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.76; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_xixama_year_wise_grant_to_school_students_of_class_6_10",
+      "slug": "xixama/year-wise-grant-to-school-students-of-class-6-10",
+      "title": "Year-wise grant to school students of class (6-10)",
+      "url": "https://www.kaggle.com/datasets/xixama/year-wise-grant-to-school-students-of-class-6-10",
+      "categories": [
+        "scholarships"
+      ],
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "last_updated": "2025-06-11T19:23:07.187Z",
+      "total_bytes": 200613,
+      "usability_rating": 0.7647,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.76; License: Attribution 4.0 International (CC BY 4.0). Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_samyakrajbayar_comprehensive_global_student_passout_rates",
+      "slug": "samyakrajbayar/comprehensive-global-student-passout-rates",
+      "title": "Comprehensive Global Student Passout Rates",
+      "url": "https://www.kaggle.com/datasets/samyakrajbayar/comprehensive-global-student-passout-rates",
+      "categories": [
+        "scholarships"
+      ],
+      "license": "MIT",
+      "last_updated": "2026-06-17T15:29:30.43Z",
+      "total_bytes": 116418,
+      "usability_rating": 1.0,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 1.0; License: MIT. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_aryansingh2000_durgakund_varanasi_catching_dataset",
+      "slug": "aryansingh2000/durgakund-varanasi-catching-dataset",
+      "title": "Durgakund_varanasi_catching_dataset",
+      "url": "https://www.kaggle.com/datasets/aryansingh2000/durgakund-varanasi-catching-dataset",
+      "categories": [
+        "scholarships"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2026-08-30T14:48:50.657Z",
+      "total_bytes": 5490,
+      "usability_rating": 0.6471,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.65; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_judicialcollege_indonesia_contempt_of_court_research_2026",
+      "slug": "judicialcollege/indonesia-contempt-of-court-research-2026",
+      "title": "Indonesia Contempt of Court Research (2026)",
+      "url": "https://www.kaggle.com/datasets/judicialcollege/indonesia-contempt-of-court-research-2026",
+      "categories": [
+        "scholarships"
+      ],
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "last_updated": "2026-12-01T01:46:44.15Z",
+      "total_bytes": 22054,
+      "usability_rating": 1.0,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 1.0; License: Attribution 4.0 International (CC BY 4.0). Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_codermillat_indian_university_guidance_for_bd_students_dataset",
+      "slug": "codermillat/indian-university-guidance-for-bd-students-dataset",
+      "title": "Indian University Guidance for BD Students Dataset",
+      "url": "https://www.kaggle.com/datasets/codermillat/indian-university-guidance-for-bd-students-dataset",
+      "categories": [
+        "scholarships"
+      ],
+      "license": "MIT",
+      "last_updated": "2025-08-30T21:20:05.167Z",
+      "total_bytes": 860774,
+      "usability_rating": 0.75,
+      "ap_relevance": "Medium — covers Indian education (india, indian)",
+      "quality_evaluation": "Usability 0.75; License: MIT. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_gangadhar2k3_indian_university_erp_dataset",
+      "slug": "gangadhar2k3/indian-university-erp-dataset",
+      "title": "Indian University ERP Dataset",
+      "url": "https://www.kaggle.com/datasets/gangadhar2k3/indian-university-erp-dataset",
+      "categories": [
+        "scholarships"
+      ],
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "last_updated": "2026-07-29T11:15:55.513Z",
+      "total_bytes": 1717596,
+      "usability_rating": 0.5294,
+      "ap_relevance": "Medium — covers Indian education (india, indian)",
+      "quality_evaluation": "Usability 0.53; License: Attribution 4.0 International (CC BY 4.0). Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_subhrajyotisarkar_scholarships_data_for_matching",
+      "slug": "subhrajyotisarkar/scholarships-data-for-matching",
+      "title": "Scholarships_Data_for_Matching",
+      "url": "https://www.kaggle.com/datasets/subhrajyotisarkar/scholarships-data-for-matching",
+      "categories": [
+        "scholarships"
+      ],
+      "license": "Apache 2.0",
+      "last_updated": "2025-03-28T05:07:30.307Z",
+      "total_bytes": 7152,
+      "usability_rating": 0.1176,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.12; License: Apache 2.0. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_shambhurajejagadale_campus_placement_prediction_dataset_2026",
+      "slug": "shambhurajejagadale/campus-placement-prediction-dataset-2026",
+      "title": "Campus Placement Prediction Dataset 2026",
+      "url": "https://www.kaggle.com/datasets/shambhurajejagadale/campus-placement-prediction-dataset-2026",
+      "categories": [
+        "placements"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2026-05-28T16:31:36.483Z",
+      "total_bytes": 481597,
+      "usability_rating": 1.0,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 1.0; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_tejashvi14_engineering_placements_prediction",
+      "slug": "tejashvi14/engineering-placements-prediction",
+      "title": "Engineering Placements Prediction",
+      "url": "https://www.kaggle.com/datasets/tejashvi14/engineering-placements-prediction",
+      "categories": [
+        "placements"
+      ],
+      "license": "CC0: Public Domain",
+      "last_updated": "2021-10-16T06:32:07.667Z",
+      "total_bytes": 10259,
+      "usability_rating": 0.7647,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.76; License: CC0: Public Domain. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_sakharebharat_indian_student_placement_dataset_2025",
+      "slug": "sakharebharat/indian-student-placement-dataset-2025",
+      "title": "Indian_Student_Placement_Dataset_2025",
+      "url": "https://www.kaggle.com/datasets/sakharebharat/indian-student-placement-dataset-2025",
+      "categories": [
+        "placements"
+      ],
+      "license": "MIT",
+      "last_updated": "2025-12-20T06:51:15.29Z",
+      "total_bytes": 170690,
+      "usability_rating": 0.7647,
+      "ap_relevance": "Medium — covers Indian education (india, indian)",
+      "quality_evaluation": "Usability 0.76; License: MIT. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_abhikgoswami24_campus_placement_dataset",
+      "slug": "abhikgoswami24/campus-placement-dataset",
+      "title": "Engineering Campus Placement Dataset",
+      "url": "https://www.kaggle.com/datasets/abhikgoswami24/campus-placement-dataset",
+      "categories": [
+        "placements"
+      ],
+      "license": "Unknown",
+      "last_updated": "2023-08-25T18:17:51.647Z",
+      "total_bytes": 12064,
+      "usability_rating": 0.7059,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 0.71; License: Unknown. Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    },
+    {
+      "id": "kaggle_ameythakur20_placement_data",
+      "slug": "ameythakur20/placement-data",
+      "title": "Student Placement Dataset",
+      "url": "https://www.kaggle.com/datasets/ameythakur20/placement-data",
+      "categories": [
+        "placements"
+      ],
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "last_updated": "2022-04-30T10:59:33.757Z",
+      "total_bytes": 4615,
+      "usability_rating": 1.0,
+      "ap_relevance": "Supporting general Indian higher-education dataset",
+      "quality_evaluation": "Usability 1.0; License: Attribution 4.0 International (CC BY 4.0). Treat as supporting reference.",
+      "download_status": "requires_kaggle_credentials",
+      "records_imported": 0
+    }
+  ]
+}
