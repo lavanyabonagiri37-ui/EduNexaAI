@@ -40,7 +40,7 @@ Choosing a college means juggling fees, courses, placements, locations, scholars
 
 | | |
 |---|---|
-| Deployed service | `https://<your-service>.onrender.com` (add your confirmed URL) |
+| Deployed service | `https://edunexaai.onrender.com` |
 | Health check | `https://<your-service>.onrender.com/api/health` |
 | Interactive API docs | `https://<your-service>.onrender.com/docs` |
 | Source code | <https://github.com/lavanyabonagiri37-ui/EduNexaAI> (branch `main`) |
